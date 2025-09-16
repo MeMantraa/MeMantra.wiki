@@ -1,6 +1,6 @@
 # MeMantra Wiki
 
-## 📑 Contents
+## Table of Contents
 - [[Meeting Minutes]]
 - [[Risks]]
 - [[User Consent & EULA]]
