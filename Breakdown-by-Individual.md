@@ -1,7 +1,7 @@
 # Breakdown by Individual
 
 Each contributor describes their personal work.  
-⚠️ Note: If you do not have commits or links here, you will get **zero** for that iteration.
+Note: If you do not have commits or links here, you will get **zero** for that iteration.
 
 ---
 
