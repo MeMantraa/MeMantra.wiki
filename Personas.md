@@ -25,7 +25,7 @@
     - Use and find personalized mantras for unavoidable academic stress
     - Find effective mantras that bring calmness and positivity
 - Pain Points:
-    - Experience frequent importer syndrome, when talking to peers especially
+    - Experience frequent imposter syndrome, when talking to peers especially
     - Struggles to maintain consistent wellness habits
     - Gets easily distracted when stressed, and due to this, procrastinates
 - Usage Context:
@@ -33,6 +33,42 @@
     - Finds mantras by rating, to select the most effective ones
     - Engages with mantra in depth explanations to better understand and internalize the affirmation
 - Success Criteria:
-    - Feels more in control when negative thoughts on self-esteem start to com through
+    - Feels more in control when negative thoughts on self-esteem start to come through
     - Able to ground himself when overwhelmed, and in turn, reduce procrastination.
     - Has lower anxiety levels during times of high academic stress or anxiety
+
+## Persona 3: Kian Arvelo -- Stay at home father
+- Role: Takes care of two young children during the day. 32 years old. Cooks, cleans, educates children. 
+- Goals:
+    - Relax when overwhelmed
+    - Learn how to manage stress
+    - Strengthen patience
+- Pain Points:
+    - Easily gets overwhelmed
+    - Often tired so looses patience
+    - Increased anxiety due to lack of rest and constant stimulation
+- Usage Context:
+    - Starts the morning by reciting bookmarked mantras
+    - Browses each night for new mantras to recite in the morning or when stressed
+    - Checks phone's lock screen widget for mantra reminder
+- Success Criteria: 
+    - Is able to stay calm when patience is running low
+    - Is able to manage anxiety when feeling tired and unrested 
+    - Is able to maintain some tranquility when being overstimulated
+
+## Persona 4: Adrian Maren -- Yoga Teacher
+- Role: Teaches yoga and meditation classes daily. 52 years old. 
+- Goals: 
+    - Find inspiration for her teachings
+    - Deepen her relationship with Buddhist teachings
+- Pain Points:
+    - Sometimes looses inspiration for new material in her classes
+    - Finds it difficult to remember certain mantras or keep track of the ones she likes
+- Usage Context: 
+    - Browses for new mantras to include in her teachings/classes
+    - Reviews bookmarked mantras in order to recall the ones she liked
+    - Browses mantras for inspiration on what Buddhist subject she wants to learn more about to deepen her spiritual relationship
+- Success Criteria:
+    - Is able to recall liked mantras
+    - Finds new material to teach 
+    - Is able to keep her classes new and interesting for regular clients
