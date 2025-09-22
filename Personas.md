@@ -37,7 +37,7 @@
     - Able to ground himself when overwhelmed, and in turn, reduce procrastination.
     - Has lower anxiety levels during times of high academic stress or anxiety
 
-## Persona 3: Kian Arvelo -- Stay at home father
+## Persona 3: Kian Arvelo -- Stay at Home Father
 - Role: Takes care of two young children during the day. 32 years old. Cooks, cleans, educates children. 
 - Goals:
     - Relax when overwhelmed
