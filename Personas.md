@@ -72,3 +72,21 @@
     - Is able to recall liked mantras
     - Finds new material to teach 
     - Is able to keep her classes new and interesting for regular clients
+
+## Persona 5: Jordan Kim -- Project Manager with Color Vision Deficiency
+- Role: Senior project manager at a tech startup, 29, has deuteranopia (red-green color blindness)
+- Goals: 
+    - Use mantras to manage high-pressure deadlines and team conflicts
+    - Find grounding techniques for decision-making moments
+    - Build resilience mantras for navigating workplace challenges
+- Pain Points:
+    - Many wellness apps use red/green color coding for categories, progress, or emotional states that he cannot distinguish
+    - Feels frustrated when he can't quickly identify different types of content due to poor color contrast
+- Usage Context: 
+    - Quickly scans app during brief breaks between meetings
+    - Needs to rapidly identify different mantra categories (stress, confidence, focus) without relying on color alone
+    - Often multitasks while listening, so visual clarity is crucial for quick interaction
+- Success Criteria:
+    - Can easily distinguish between all interactive elements and content categories through patterns, icons, or text labels—not just color
+    - High contrast ratios make text readable in various lighting conditions
+    - Feels confident navigating the app without second-guessing whether he's missing important visual information
