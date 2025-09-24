@@ -80,7 +80,7 @@
     - Find grounding techniques for decision-making moments
     - Build resilience mantras for navigating workplace challenges
 - Pain Points:
-    - Many wellness apps use red/green color coding for categories, progress, or emotional states that he cannot distinguish
+    - Many wellness apps use red/green colour coding for categories, progress, or emotional states that he cannot distinguish
     - Feels frustrated when he can't quickly identify different types of content due to poor color contrast
 - Usage Context: 
     - Quickly scans app during brief breaks between meetings
@@ -90,3 +90,40 @@
     - Can easily distinguish between all interactive elements and content categories through patterns, icons, or text labels—not just color
     - High contrast ratios make text readable in various lighting conditions
     - Feels confident navigating the app without second-guessing whether he's missing important visual information
+
+## Persona 6: Amy Morales -- Paramedic with PTSD
+- Role: Responds to medical emergencies daily. 35 years old. Has been struggling with PTSD for the past year
+- Goals: 
+    - Use mantras to help reinforce work done in therapy
+    - Use mantras to stay present when ptsd symptoms are surfacing
+    - Use mantras to help prevent ptsd attacks
+- Pain Points: 
+    - Many apps do not have quick ways to calm mental state
+    - Often struggles with easily being triggered at job and has no immediate quick assitance
+    - Has a hard time detaching her own experiences from the he work
+- Usage Context:
+    - When triggered at work, goes and checks bookmarked mantras to reground herself
+    - In the morning, takes the time to scroll mantras to stabilize herself and get ready for the work day
+- Success Criteria:
+    - Is able to filter for mantras that are tailored to her needs
+    - Feels like the mantras are tailored to her needs as someone struggling with PTSD
+    - is able to navigate through the app easily in a time of crisis
+
+Persona 7: Daniel Cardinal -- Psychology Student 
+- Role: First year psychology student, 21 years old
+- Goals: 
+    - Wants to learn more about Mantras 
+    - Wants to experiment with daily affirmations
+    - wants to learn more about how mantras can relate to her psychology field
+- Pain Points: 
+    - Feels like there are not enough easy access and user friendly tools for learning about mantras
+    - Balancing coursework, part-time work, and social life leaves little room for experimenting with mindfulness tools
+    - Overwhelmed by information and finds that resources on mantras and affirmations are scattered
+- Usage Context:
+    - In the morning, do experiment with daily affirmations 
+    - in Psychology coursework, as a way of applying theory to coursework
+    - during free time, the scroll and discover difference mantras and their meaning 
+- Success Criteria: 
+    - The platform is intuitive, easy to navigate, and doesn’t require technical expertise
+    - Can quickly access credible information about mantras and their psychological basis without digging through dense academic papers
+    - Can view mantras and practice daily affirmations with reminders that fit into her busy student schedule
