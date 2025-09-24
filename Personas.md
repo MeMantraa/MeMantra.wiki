@@ -109,7 +109,7 @@
     - Feels like the mantras are tailored to her needs as someone struggling with PTSD
     - is able to navigate through the app easily in a time of crisis
 
-Persona 7: Daniel Cardinal -- Psychology Student 
+## Persona 7: Daniel Cardinal -- Psychology Student 
 - Role: First year psychology student, 21 years old
 - Goals: 
     - Wants to learn more about Mantras 
