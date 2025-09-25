@@ -1,4 +1,4 @@
-### Legal & Ethical Issues
+# Legal & Ethical Issues
 
 ## - Privacy & data handling
 
