@@ -45,7 +45,7 @@ We follow a **Conventional Commits** style to keep history clean, consistent, an
 - `feat` → new feature  
 - `fix` → bug fix  
 - `test` → adding or modifying tests  
-- `refactor` → restructuring code without behavior change  
+- `refactor` → restructuring code without behaviour change  
 - `devops` → CI/CD, infrastructure, or tooling changes  
 - `docs` → documentation changes  
 - `chore` → maintenance, configs, or cleanup  
@@ -58,3 +58,6 @@ We follow a **Conventional Commits** style to keep history clean, consistent, an
 * `devops(#23): add env variable setup step`
 * `docs(#50): update README setup instructions`
 * `chore(#5): update dependencies`
+
+### Other resources
+* [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript)
