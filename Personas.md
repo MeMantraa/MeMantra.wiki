@@ -127,3 +127,22 @@
     - The platform is intuitive, easy to navigate, and doesn’t require technical expertise
     - Can quickly access credible information about mantras and their psychological basis without digging through dense academic papers
     - Can view mantras and practice daily affirmations with reminders that fit into her busy student schedule
+
+## Persona 7: Eleanor Paten -- Retired Nurse
+- Role: 73 year old retired nurse that lives alone in an apartment complex
+- Goals: 
+    - Wants to add positivity and structure to her day to day
+    - Keep her mind engaged with meaningful, reflective hobbies
+    - Enjoy a simple and straightforward mantra experience that can be easily navigated
+- Pain Points: 
+    - Many wellness apps are designed for younger users or are overwhelming
+    - Wants reminders that feel supportive
+- Usage Context:
+    - Reads mantra at morning breakfast, to start her day positively
+    - Shares what she learned and mantra with friends
+    - Sets up evening reminders to reread a favourite mantra to unwind before bed
+- Success Criteria: 
+    - App feels welcoming and straightforward (readable text, simple user interface)
+    - Daily reminders give her a routine she looks forward to 
+    - understand mantras in depth as she has time to read and understand thoroughly
+   
