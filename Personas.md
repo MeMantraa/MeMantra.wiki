@@ -128,7 +128,7 @@
     - Can quickly access credible information about mantras and their psychological basis without digging through dense academic papers
     - Can view mantras and practice daily affirmations with reminders that fit into her busy student schedule
 
-## Persona 7: Eleanor Paten -- Retired Nurse
+## Persona 8: Eleanor Paten -- Retired Nurse
 - Role: 73 year old retired nurse that lives alone in an apartment complex
 - Goals: 
     - Wants to add positivity and structure to her day to day
