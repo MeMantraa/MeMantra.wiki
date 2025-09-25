@@ -8,7 +8,7 @@ These are the most significant risks that could derail the project.
   If CBT principles behind the mantras are oversimplified or too shallow, users will not use the app nor find it beneficial over competitor applications. 
 
   Mitigation: 
-****User stories (refs #issue / PR link) were prioritized to make sure each mantra includes CBT based explanations, making them more impactful that simply the mantra.
+User stories (refs #issue / PR link) were prioritized to make sure each mantra includes CBT based explanations, making them more impactful that simply the mantra.
 - Risk 2: Content Scalability
 
   If not enough mantras can be curated with high quality explanations, the library will feel repetitive and lose value
