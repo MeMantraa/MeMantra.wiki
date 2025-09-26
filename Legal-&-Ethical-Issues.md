@@ -1,6 +1,6 @@
 ## - Privacy, data handling and transparency
-- Personal Information Protection and Electronic Documents Act (PIPEDA)
-- Require meaningful consent, must limit data use to stated purposes, ensure safeguards against unauthorized access
+- Must follow Personal Information Protection and Electronic Documents Act (PIPEDA) 
+- Must require meaningful consent, limit data use to stated purposes, ensure safeguards against unauthorized access
 - Depending on the nature of the mantras, if they are framed around mental health, data may be considered sensitive health information, requiring stricter handling.
 - Users should know when recommendations come from our algorithm and how their data shapes their suggestions.
 ## - Consumer Protection
