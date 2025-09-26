@@ -5,7 +5,7 @@
 - [ ] Describe layers/components.
 
 ## Class Diagram
-- [ ] Add a class diagrams that shows the important and essential details.
+- [ ] Add a class diagram that shows the important and essential details.
 
 ## Change Log
 - Only document what changed from previous iteration.
