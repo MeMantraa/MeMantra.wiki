@@ -4,4 +4,4 @@
 ## - Accessibility and discrimination prevention
 ## - Environmental considerations
 ## - Potential disruption to jobs/careers
-## - Links: IP Opt-out, [License](https://github.com/YFrancis10/MeMantra/blob/main/LICENSE), NDA
+## - IP Opt-out, [License](https://github.com/YFrancis10/MeMantra?tab=MIT-1-ov-file#readme), NDA
