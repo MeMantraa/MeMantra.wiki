@@ -1,6 +1,5 @@
 # Risks
 
-These are the most significant risks that could derail the project.
 
 ## Top Risks
 - Risk 1: Quality of CBT Content
@@ -22,7 +21,6 @@ User stories (refs #issue / PR link) were prioritized to make sure each mantra i
 
   Mitigation: 
 ## Fatal Risks
-**List the “project-killer” risks explicitly.**
 
 - Fatal Risk: No Demonstrable Differentiation
 
