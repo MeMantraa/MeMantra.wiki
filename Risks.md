@@ -7,17 +7,17 @@
   If CBT principles behind the mantras are oversimplified or too shallow, users will not use the app nor find it beneficial over competitor applications. 
 
   Mitigation: 
-User stories (refs #issue / PR link) were prioritized to make sure each mantra includes CBT based explanations, making them more impactful that simply the mantra.
+User stories were prioritized to make sure each mantra includes CBT based explanations, making them more impactful that simply the mantra.
 - Risk 2: Content Scalability
 
   If not enough mantras can be curated with high quality explanations, the library will lose value
 
-  Mitigation: This issue is addressed by creating a mantra template early on, making it easier for Jamie (or any allowed user) to generate in depth mantras (refs #issue / PR link). Each mantra is assured to include in depth explanations, background, CBT principles and more, to go beyond simple affirmations. We recognize that this is an app to understand few mantras in depth, rather than as many mantras read as possible.
+  Mitigation: This issue is addressed by creating a mantra template early on, making it easier for Jamie (or any allowed user) to generate in depth mantras. Each mantra is assured to include in depth explanations, background, CBT principles and more, to go beyond simple affirmations. We recognize that this is an app to understand few mantras in depth, rather than as many mantras read as possible.
 - Risk 3: Weak Personalized Recommendations
 
   If bookmarked and liked based recommendation algorithm suggests repetitive or irrelevant mantras, users may feel app is not personalized.
   
-  Mitigation: The recommendation system combines user likes/scores with genre/category tags (ISSUE #). This provides basic personalization while promoting related categories to the users, while preventing repetition.
+  Mitigation: The recommendation system combines user likes/scores with genre/category tags. This provides basic personalization while promoting related categories to the users, while preventing repetition.
 
   Mitigation: 
 ## Fatal Risks
