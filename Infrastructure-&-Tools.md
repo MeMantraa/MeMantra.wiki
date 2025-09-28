@@ -3,17 +3,17 @@
 | Area           | Choice                                            | Notes                                                                 |
 |----------------|---------------------------------------------------|-----------------------------------------------------------------------|
 | Frontend       | React Native + Expo (TypeScript), NativeWind (Tailwind)     | Cross-platform mobile app, utility-first styling.                     |
-| State Management    | React Query, Redux Toolkit                        | Manages server-state sync and global session management.                      |
+| State Management    | React Query + Zustand                        | Manages separating server and client state.                    |
 | Forms          | React Hook Form + Zod                             | Handles user input, form submission, and schema validation.                                  |
 | Backend        | Node.js (LTS 22) + Express (TypeScript)           | Backend REST API framework.                                           |
 | Validation     | Zod                                               | Input validation for API requests.                                    |
-| Auth           | JWT + Passport.js                                 | Local auth + OAuth (Google/Apple).                                    |
+| Auth           | JWT + OAuth Library                                | Local auth + OAuth (Google/Apple).                                    |
 | Database       | PostgreSQL                                        | Relational DB for users, mantras, tags, ratings, collections.         |
-| ORM            | Prisma (optional)                                 | Type-safe DB queries and migrations (or raw SQL).                     |
+| ORM            | Kysely                                 | Lightweight and sql-based with type safety .                     |
 | Caching/Jobs   | Redis + BullMQ                                    | Queue management, caching, and scheduling notifications.              |
 | Storage        | MinIO                                             | S3-compatible object storage for user-uploaded images.                |
 | Notifications  | APNs (Apple) & FCM (Google), Redis + BullMQ       | External push delivery (unavoidable); Redis handles scheduling logic. |
-| Analytics      | PostHog, Postgres event logging                   | Engagement tracking + custom event logging table.                     |
+| Analytics      | PostHog, Postgres event logging , Sentry                  | Engagement tracking + custom event logging table + error tracking.                     |
 | Quality        | SonarQube, ESLint, Prettier, Jest Coverage        | Code quality, linting, formatting, and test coverage.                 |
 | Security       | Helmet, CORS, express-rate-limit, Zod             | Security headers, rate limiting, input validation, OWASP checklist.   |
 | Monitoring     | Prometheus + Grafana                              | Metrics collection and dashboards for API performance and DB health.  |
@@ -24,24 +24,24 @@
 ## Frontend (Mobile App)
 - **React Native + Expo (TypeScript)** – Cross-platform mobile framework.  
 - **NativeWind (Tailwind)** – Utility-first styling.  
-- **React Query + Redux Toolkit** – Manages server-state synchronization and global session state.  
+- **React Query + Zustand** – Manages server-state synchronization and global session state.  
 - **React Hook Form + Zod** – Form handling and schema validation.  
 - **Testing:** Jest, React Native Testing Library, Detox (end-to-end device tests).  
 
 ## Backend (API & Services)
 - **Node.js + Express (TypeScript)** – REST API framework.  
 - **Zod** – Request validation and runtime type checking.  
-- **JWT + Passport.js** – Local authentication plus OAuth flows (Google/Apple).  
+- **JWT + OAuth Libraries** – Local authentication plus OAuth flows (Google/Apple).  
 - **Testing:** Jest (unit), Supertest (integration), nock (mocking).  
 
 ## Database & Caching
 - **PostgreSQL** – Relational database for users, mantras, tags, ratings, and collections.  
 - **Redis + BullMQ** – Handles caching, job queues, and scheduling of notifications.  
-- **Prisma ORM (optional)** – Type-safe DB queries and migrations.  
+- **Kysely ORM** – Type-safe DB queries and migrations.  
 
 ## Storage
 - **MinIO** – Self-hosted, S3-compatible object storage for images/pictures.  
-- **Amanzon S3 (optional)** - External cloud service 
+- **Amazon S3 (optional)** - External cloud service 
 
 ## Notifications
 - **Redis + BullMQ** – Scheduling logic for reminders and daily/weekly notifications.  
@@ -50,7 +50,8 @@
 ## Analytics
 - **PostHog** – Open-source product analytics tool for engagement tracking, funnels, and retention.  
 - **Postgres event logging (user_events table)** – Custom lightweight tracking of user actions.  
-- **Jest Coverage Reports** – Ensures test quality and code coverage metrics.  
+- **Jest Coverage Reports** – Ensures test quality and code coverage metrics.
+- **Sentry** - Error tracking.  
 
 ## Quality & Security
 - **SonarQube** – Code quality and maintainability checks.  
