@@ -10,9 +10,9 @@
 User stories (refs #issue / PR link) were prioritized to make sure each mantra includes CBT based explanations, making them more impactful that simply the mantra.
 - Risk 2: Content Scalability
 
-  If not enough mantras can be curated with high quality explanations, the library will feel repetitive and lose value
+  If not enough mantras can be curated with high quality explanations, the library will lose value
 
-  Mitigation: <how we addressed it> (refs #issue / PR link)
+  Mitigation: This issue is addressed by creating a mantra template early on, making it easier for Jamie (or any allowed user) to generate in depth mantras (refs #issue / PR link). Each mantra is assured to include in depth explanations, background, CBT principles and more, to go beyond simple affirmations. We recognize that this is an app to understand few mantras in depth, rather than as many mantras read as possible.
 - Risk 3: Weak Personalized Recommendations
 
   If bookmarked and liked based recommendation algorithm suggests repetitive or irrelevant mantras, users may feel app is not personalized.
