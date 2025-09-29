@@ -17,8 +17,8 @@
 - [[Performance]]
 - [[Deployment Plan & Infrastructure]]
 - [[Missing Knowledge & Independent Learning]]
-- [[Iteration & Release Notes]] (later in project)
+- [[Iteration & Release Notes]]
 - [[Overall Summary]] (later in project)
 - [[Velocity & Contractor Estimate]] (later in project)
-- [[Retrospective]] (later in project)
-- [[Breakdown by Individual]] (later in project)
+- [[Retrospective]] 
+- [[Breakdown by Individual]] 
