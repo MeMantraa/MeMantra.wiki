@@ -48,8 +48,7 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 ### @SoniaMarrocco
 - Communicated with stakeholder for legal documentation.
 - Created 4 Personas to target user group
-- 
-- Created Figma Board: https://www.figma.com/design/MKmunYJjd3tyU4pzGbL3El/Me-Mantra---Mockup?node-id=2432-32&t=f3BjmwXk8zkcbWPG-1
+- Created Figma Board: [Figma Board](https://www.figma.com/design/MKmunYJjd3tyU4pzGbL3El/Me-Mantra---Mockup?node-id=2432-32&t=f3BjmwXk8zkcbWPG-1)
     - Brainstorm design ideas
     - Create Logo Ideas
     - Create application color scheme
