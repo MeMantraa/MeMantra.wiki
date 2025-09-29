@@ -45,8 +45,15 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 * [9b2cd2f](https://github.com/YFrancis10/MeMantra/commit/9b2cd2f36b0f1e94e3d1e354f150b3b87268900c)
 
 
-### @username3
-- …
+### @SoniaMarrocco
+- Communicated with stakeholder for legal documentation.
+- Created 4 Personas to target user group
+- 
+- Created Figma Board: https://www.figma.com/design/MKmunYJjd3tyU4pzGbL3El/Me-Mantra---Mockup?node-id=2432-32&t=f3BjmwXk8zkcbWPG-1
+    - Brainstorm design ideas
+    - Create Logo Ideas
+    - Create application color scheme
+    - Prototype Mantra focus mode
 
 ---
 
