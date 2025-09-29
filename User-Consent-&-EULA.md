@@ -7,5 +7,5 @@
 ---
 
 ## 📄 Legal Documents
-- [Annex A – Student Project Sponsorship Acknowledgement for Companies (PDF)](https://github.com/YFrancis10/MeMantra/blob/main/docs/legal/AnnexA-Student-Project-Sponsorship.pdf)
-- [Stakeholder Responsibilities & Liability Limitation (PDF)](https://github.com/YFrancis10/MeMantra/blob/main/docs/legal/Stakeholder-Responsibilities-Liability.pdf)
+- [Annex A – Student Project Sponsorship Acknowledgement for Companies (PDF)](https://github.com/YFrancis10/MeMantra/blob/main/docs/legal/Annex%20A%20-%20Student%20Project%20Sponsorship%20Acknowledgement%20for%20Companies.pdf)
+- [Stakeholder Responsibilities & Liability Limitation (PDF)](https://github.com/YFrancis10/MeMantra/blob/main/docs/legal/Stakeholder%20responsibilities%20and%20liability%20limtation.pdf)
