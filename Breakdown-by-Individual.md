@@ -10,6 +10,7 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 ### @YFrancis10
 
 - Led the project as team leader, coordinating team activities, meetings and deliverables.
+- Set up the Wiki.
 - Managed and documented meeting minutes for the team.
 - Set up the deployment frameworks and ensured infrastructure readiness for the project.
 - Took care of the legal documentation with the stakeholder.
