@@ -34,8 +34,16 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 
 **Screenshots/demo:** _(add if available)_
 
-### @username2
-- …
+
+### @MCSTEVE1000
+- Created the initial architecture diagram with an initial data flow [Doc](https://github.com/YFrancis10/MeMantra/wiki/Overall-Architecture-%26-Class-Diagrams)
+
+**Issues:** [#21: Construct an Architecture diagram ](https://github.com/YFrancis10/MeMantra/issues/21)  
+
+**Commits:**  
+* [24b0bdc](https://github.com/YFrancis10/MeMantra/commit/24b0bdc4ba2e8d5130a0333abc4a03261c62fb18)
+* [9b2cd2f](https://github.com/YFrancis10/MeMantra/commit/9b2cd2f36b0f1e94e3d1e354f150b3b87268900c)
+
 
 ### @username3
 - …
