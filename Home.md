@@ -21,4 +21,5 @@
 - [[Overall Summary]] (later in project)
 - [[Velocity & Contractor Estimate]] (later in project)
 - [[Retrospective]] 
-- [[Breakdown by Individual]] 
+- [[Breakdown by Individual]]
+- [[Designs & Mockups]]
