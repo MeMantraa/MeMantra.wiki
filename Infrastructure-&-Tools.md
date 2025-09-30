@@ -26,7 +26,7 @@
 - **NativeWind (Tailwind)** – Utility-first styling.  
 - **React Query + Zustand** – Manages server-state synchronization and global session state.  
 - **React Hook Form + Zod** – Form handling and schema validation.  
-- **Testing:** Jest, React Native Testing Library, Detox (end-to-end device tests).  
+- **Testing:** Jest, React Native Testing Library, Maestro (end-to-end device tests).  
 
 ## Backend (API & Services)
 - **Node.js + Express (TypeScript)** – REST API framework.  
