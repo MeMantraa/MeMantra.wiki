@@ -1,7 +1,69 @@
 # Security
 
-- Authentication & authorization approach
-- Data protection: encryption in transit / at rest
-- Input validation & sanitization
-- Dependency scanning (Dependabot)
-- Code review security checklist
+This section explains how *MeMantra* ensures robust security through strong authentication, data protection, input validation, secure dependency management, and thorough code reviews.
+
+---
+
+## Authentication & Authorization
+**Definition:** Managing who accesses the system and their permissions.
+
+Our token-based approach includes:
+- Secure password hashing with **argon2**.
+- User authentication via short-lived **JWTs**; refresh tokens are regularly rotated.
+- OAuth sign-in using **Google and Apple** with PKCE for mobile security.
+- Tokens securely stored in **Expo SecureStore** (device keystore), never in plain text.
+- Role-based access (`user`, `moderator`, `admin`) enforced on **Express** routes and database queries.
+
+These methods protect credentials, reduce token theft risk, and enable precise access control.
+
+---
+
+## Data Protection
+**Definition:** Safeguarding data in transit and at rest.
+
+Our data protection includes:
+- Encrypting all API traffic with **HTTPS/TLS** and secure headers.
+- Securing database connections with TLS.
+- Encrypted volumes for **PostgreSQL, Redis, and MinIO**; MinIO buckets are private and accessed via pre-signed URLs.
+- Validating and sanitizing uploaded files before storage.
+- Storing sensitive local data in **Expo SecureStore**.
+- Encrypting and routinely testing backups for recovery.
+
+These measures prevent data leaks and block unauthorized access.
+
+---
+
+## Input Validation & Sanitization
+**Definition:** Ensuring all user and external input is safe and properly formatted.
+
+We:
+- Validate requests with **Zod** schemas.
+- Restrict and sanitize file uploads by MIME type and size, removing metadata.
+- Use middleware for secure headers, brute-force rate limiting, and CORS restrictions.
+
+These safeguards reduce injection, spam, and denial-of-service risks.
+
+---
+
+## Dependency Scanning
+**Definition:** Regularly checking third-party libraries for vulnerabilities.
+
+Our practices include:
+- **Dependabot** for scanning npm packages and GitHub Actions.
+- Running `pnpm audit` in CI to block high-risk issues.
+- Enforcing **branch protection** so only reviewed code reaches `main`.
+
+These steps reduce supply-chain risks and accelerate vulnerability patching.
+
+---
+
+## Code Review Security Checklist
+All pull requests are checked for:
+- Proper authentication and access control.
+- Safe handling of user input and files.
+- No secrets or personal data in code/logs.
+- Approved, monitored dependencies.
+- Up-to-date tests.
+- Code quality, linting, and type checks.
+
+This process embeds security in our workflow and prevents issues from reaching production.
