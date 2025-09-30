@@ -45,4 +45,4 @@ Our approach to closing these knowledge gaps is structured and evidence-based. W
 
 6. POC: Monitoring & Alerting from Day One
 - Resources: Prometheus Node.js client library documentation and Grafana's "Getting Started" tutorials.
-- Evidence of POCs / Spikes: We will instrument a simple "hello world" Express server with Prometheus metrics. We will then set up a Grafana dashboard to display these metrics and, most importantly, configure a single, functional alert (e.g., "high error rate") that sends a notification to our team's Discord channel. This proves our entire monitoring stack is operational.
+- Evidence of POCs / Spikes: We will instrument a simple "hello world" Express server with Prometheus metrics. We will then set up a Grafana dashboard to display these metrics and, most importantly, configure a single, functional alert ("high error rate") that sends a notification to our team's Discord channel. This proves our entire monitoring stack is operational.
