@@ -18,8 +18,8 @@ The left mockups show the initial implementation of home screen and mantra mode.
 The right mockups are an updated attempt. The mantra will include many definitions including definition, key takeaways and CBT description. Hence when. user clicks on a mantra, the mantra is taken into focus mode, and user uses the carousel to flip through definitions.
 
 <p align="center">
-  <img width="620" alt="image" src="https://github.com/user-attachments/assets/2bb2b19f-a107-4f9f-9fef-37b8f1f04ebe" />
-  <img width="465" height="736" alt="image" src="https://github.com/user-attachments/assets/6aa43854-7dd4-48ef-b382-243094334dc8" />
+  <img height="500" alt="image" src="https://github.com/user-attachments/assets/2bb2b19f-a107-4f9f-9fef-37b8f1f04ebe" />
+  <img height="500" alt="image" src="https://github.com/user-attachments/assets/6aa43854-7dd4-48ef-b382-243094334dc8" />
 
 </p>
 
