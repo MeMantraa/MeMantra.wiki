@@ -88,7 +88,24 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 - Composed [Diversity statement](https://github.com/YFrancis10/MeMantra/wiki/Diversity-Statement), with the help of @Valentino514
   
 **Commits:**  
-* [5b78df4](https://github.com/YFrancis10/MeMantra/commit/5b78df4c3a2a1586612165ef27821659a1e03f34) 
+* [5b78df4](https://github.com/YFrancis10/MeMantra/commit/5b78df4c3a2a1586612165ef27821659a1e03f34)
+
+### @MomoG221
+
+- Set up Jest testing framework for unit tests.
+- Set up Maestro for end-to-end mobile testing.
+- Completed the Testing Plan in the [Testing Plan & Continuous Integration
+](https://github.com/YFrancis10/MeMantra/wiki/Testing-Plan-%26-Continuous-Integration) Wiki page.
+  
+**Issues:**
+- [#13: Set Up Jest Unit Testing Framework ](https://github.com/YFrancis10/MeMantra/issues/13)
+- [#14: Set Up Maestro E2E Testing Framework ](https://github.com/YFrancis10/MeMantra/issues/14)
+
+**Commits:**
+* [da6168b](https://github.com/YFrancis10/MeMantra/commit/da6168b857cc79e292f552db66ad57c2352f53eb)
+* [22b9a58](https://github.com/YFrancis10/MeMantra/commit/22b9a58184940c5ac58185bb6d39a30a5449ee4f)
+* [175fb28](https://github.com/YFrancis10/MeMantra/commit/175fb28f7458f6d129d3abd7840faabddf4ecb68)
+* [8cadb2f](https://github.com/YFrancis10/MeMantra/commit/8cadb2ffa69b123c8ca234036881848e6ad3b65d)
 
 ## Iteration 2
 (same structure)
