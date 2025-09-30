@@ -153,9 +153,10 @@ Commits
 - Created 4 issues #2, 3, 16, 17
 - Created 4 personas in order to target user groups: [Personas](https://github.com/YFrancis10/MeMantra/wiki/Personas)
 - Composed Economic Model in Wiki Section 
-- Created Figma Board: [Figma Board](https://www.figma.com/design/MKmunYJjd3tyU4pzGbL3El/Me-Mantra---Mockup?node-id=2432-32&t=f3BjmwXk8zkcbWPG-1)
-     - brainstormed design ideas and potential UI for application
-     - prototyped Mantra Card Format 
+- Worked on Figma Board: [Figma Board](https://www.figma.com/design/MKmunYJjd3tyU4pzGbL3El/Me-Mantra---Mockup?node-id=2432-32&t=f3BjmwXk8zkcbWPG-1)
+     - Brainstormed design ideas and potential UI for application
+     - Made initial wireframes 
+     - Prototyped Mantra Card Format 
 
 **Commits:**  
 - [729cbf7](https://github.com/YFrancis10/MeMantra/commit/729cbf7a8c2733dcd30cc165aad43f9f0819376f)
