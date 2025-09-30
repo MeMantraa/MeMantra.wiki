@@ -54,7 +54,7 @@ Note: If you do not have commits or links here, you will get **zero** for that i
     - Create application color scheme
     - Prototype Mantra focus mode
 
-**Issues**
+**Issues:**
 [#1: Design MeMantra Logo ](https://github.com/YFrancis10/MeMantra/issues/1)
 
 **Commits:**
