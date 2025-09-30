@@ -24,25 +24,25 @@ Setting up Prometheus and Grafana is a great start, but its real value is in pro
 Our approach to closing these knowledge gaps is structured and evidence-based. We believe in "learning by building" and will de-risk complex technologies by creating small, focused Proof-of-Concepts (POCs) before integrating them into our main codebase.
 
 1. POC: Local Development Environment & Service Communication
--Resources: Official Docker & Docker Compose documentation, specifically the "Networking in Compose" guide.
--Evidence of POCs / Spikes: We will create a simplified docker-compose.poc.yml file that spins up only our core infrastructure: PostgreSQL, Redis, and MinIO. The success of this spike will be a standalone Node.js script that can connect to all three services, perform a basic operation (insert, cache, upload), and tear down cleanly. This will validate our local development setup and isolate networking issues.
+- Resources: Official Docker & Docker Compose documentation, specifically the "Networking in Compose" guide.
+- Evidence of POCs / Spikes: We will create a simplified docker-compose.poc.yml file that spins up only our core infrastructure: PostgreSQL, Redis, and MinIO. The success of this spike will be a standalone Node.js script that can connect to all three services, perform a basic operation (insert, cache, upload), and tear down cleanly. This will validate our local development setup and isolate networking issues.
 
 2. POC: State Management Convention & Data Flow
--Resources: Official React Query documentation ("Does this replace client state?"), Zustand documentation, and community blog posts on combining the two effectively.
--Evidence of POCs / Spikes: We will build a prototype feature, such as a user settings page, that demonstrates the clear separation of concerns. It will use React Query to fetch user data, React Hook Form for local form state, and Zustand for a global UI state like a theme preference. The deliverable will be a documented pattern in our CONTRIBUTING.md file for the whole team to follow.
+- Resources: Official React Query documentation ("Does this replace client state?"), Zustand documentation, and community blog posts on combining the two effectively.
+- Evidence of POCs / Spikes: We will build a prototype feature, such as a user settings page, that demonstrates the clear separation of concerns. It will use React Query to fetch user data, React Hook Form for local form state, and Zustand for a global UI state like a theme preference. The deliverable will be a documented pattern in our CONTRIBUTING.md file for the whole team to follow.
 
 3. POC: Reliable Notification Queue
--Resources: BullMQ "Guide" and "Bull Board" documentation for queue visualization.
--Evidence of POCs / Spikes: We will build a simple queue system that schedules a job to log a message after a delay. We will then extend this POC to simulate job failures and implement retry logic. Finally, we will integrate the Bull Board UI into our development backend to prove we can visually monitor our queues. This gives us confidence in the reliability of our background processing.
+- Resources: BullMQ "Guide" and "Bull Board" documentation for queue visualization.
+- Evidence of POCs / Spikes: We will build a simple queue system that schedules a job to log a message after a delay. We will then extend this POC to simulate job failures and implement retry logic. Finally, we will integrate the Bull Board UI into our development backend to prove we can visually monitor our queues. This gives us confidence in the reliability of our background processing.
 
 4. POC: Detox E2E Test Pipeline
--Resources: The official Expo and Detox guides for E2E testing, and community resources on configuring Detox within GitHub Actions.
--Evidence of POCs / Spikes: This is a critical spike. We will focus on getting a single E2E test (e.g., "user can log in") to run reliably not just on one developer's machine, but within our GitHub Actions CI/CD pipeline. The success metric is a passing E2E test in a pull request, which validates our entire mobile testing infrastructure.
+- Resources: The official Expo and Detox guides for E2E testing, and community resources on configuring Detox within GitHub Actions.
+- Evidence of POCs / Spikes: This is a critical spike. We will focus on getting a single E2E test (e.g., "user can log in") to run reliably not just on one developer's machine, but within our GitHub Actions CI/CD pipeline. The success metric is a passing E2E test in a pull request, which validates our entire mobile testing infrastructure.
 
 5. POC: Security & Secrets Audit
--Resources: OWASP Top 10, documentation for helmet and express-rate-limit, and articles on JWT best practices.
--Evidence of POCs / Spikes: This spike takes the form of a collaborative audit. We will assign team members to review all security configurations and secrets management against a checklist we create from the OWASP guidelines. The outcome will be a list of actionable tasks to harden our application before any production deployment.
+- Resources: OWASP Top 10, documentation for helmet and express-rate-limit, and articles on JWT best practices.
+- Evidence of POCs / Spikes: This spike takes the form of a collaborative audit. We will assign team members to review all security configurations and secrets management against a checklist we create from the OWASP guidelines. The outcome will be a list of actionable tasks to harden our application before any production deployment.
 
 6. POC: Monitoring & Alerting from Day One
--Resources: Prometheus Node.js client library documentation and Grafana's "Getting Started" tutorials.
--Evidence of POCs / Spikes: We will instrument a simple "hello world" Express server with Prometheus metrics. We will then set up a Grafana dashboard to display these metrics and, most importantly, configure a single, functional alert (e.g., "high error rate") that sends a notification to our team's Discord channel. This proves our entire monitoring stack is operational.
+- Resources: Prometheus Node.js client library documentation and Grafana's "Getting Started" tutorials.
+- Evidence of POCs / Spikes: We will instrument a simple "hello world" Express server with Prometheus metrics. We will then set up a Grafana dashboard to display these metrics and, most importantly, configure a single, functional alert (e.g., "high error rate") that sends a notification to our team's Discord channel. This proves our entire monitoring stack is operational.
