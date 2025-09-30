@@ -61,6 +61,17 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 * [39b3781](https://github.com/YFrancis10/MeMantra/commit/39b3781faa55240d4fb3a09f05aa605d08d2c8c7)
 * [e4812be](https://github.com/YFrancis10/MeMantra/commit/e4812be6387ee33d542507372cc88edf45736a8c)
 
+### @11aman11
+- Created and documented the Infrastructure & Tools section in the Wiki, defining the complete tech stack  
+- Worked alongside @nicpuertas to review and verify the proposed Infrastructure & Tools  
+- Suggested updates for the class diagram and infrastructure diagram, ensuring consistency with the finalized tech stack  
+
+**Commits:**  
+* [b8d71d1](https://github.com/YFrancis10/MeMantra/wiki/Infrastructure-&-Tools/b8d71d1bd96d95d820e15f8713412f938a496c54)  
+
+**Issues:**  
+* [#20: Construct a class diagram](https://github.com/YFrancis10/MeMantra/issues/20) (reopened and provided feedback for alignment with Infra & Tools)
+
 ### @nicpuertas
 - Created 1 Persona to target user group focusing on diversity and inclusivity. [Personas](https://github.com/YFrancis10/MeMantra/wiki/Personas)
 - Brainstormed and researched Infrastructure & Tools to support project development.
