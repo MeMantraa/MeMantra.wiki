@@ -138,6 +138,11 @@ Commits
 
 ***
 
+### @omar-haha
+- Composed [Missing Knowledge & Independent Learning](https://github.com/YFrancis10/MeMantra/wiki/Missing-Knowledge-&-Independent-Learning)
+
+***
+
 ## Iteration 2
 (same structure)
 
