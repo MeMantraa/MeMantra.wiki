@@ -64,7 +64,7 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 ### @11aman11
 - Created and documented the Infrastructure & Tools section in the Wiki, defining the complete tech stack  
 - Worked alongside @nicpuertas to review and verify the proposed Infrastructure & Tools  
-- Suggested updates for the class diagram and infrastructure diagram, ensuring consistency with the finalized tech stack  
+- Suggested updates for the Class, Architecture, and Deployment  diagram, ensuring consistency with the finalized tech stack  
 
 **Commits:**  
 * [b8d71d1](https://github.com/YFrancis10/MeMantra/wiki/Infrastructure-&-Tools/b8d71d1bd96d95d820e15f8713412f938a496c54)  
