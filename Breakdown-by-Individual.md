@@ -46,8 +46,8 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 
 
 ### @SoniaMarrocco
-- Communicated with stakeholder for legal documentation.
-- Created 4 Personas to target user group
+- Communicated with stakeholder for legal documents.
+- Created 4 Personas to target user group. [Personas](https://github.com/YFrancis10/MeMantra/wiki/Personas)
 - Created Figma Board: [Figma Board](https://www.figma.com/design/MKmunYJjd3tyU4pzGbL3El/Me-Mantra---Mockup?node-id=2432-32&t=f3BjmwXk8zkcbWPG-1)
     - Brainstorm design ideas
     - Create Logo Ideas
@@ -59,6 +59,7 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 
 **Commits:**
 * [39b3781](https://github.com/YFrancis10/MeMantra/commit/39b3781faa55240d4fb3a09f05aa605d08d2c8c7)
+* [e4812be](https://github.com/YFrancis10/MeMantra/commit/e4812be6387ee33d542507372cc88edf45736a8c)
 
 ## Iteration 2
 (same structure)
