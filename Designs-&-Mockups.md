@@ -3,7 +3,7 @@
 This page tracks design and mockup progress across iterations.
 
 ## Iteration 1
-**Color Scheme and Logo Ideas**  
+### Color Scheme and Logo Ideas
 Initial color scheme, based on the website *Where I Thrive*. As well as logo brainstorm ideas.
 
 <p align="center">
@@ -12,6 +12,18 @@ Initial color scheme, based on the website *Where I Thrive*. As well as logo bra
 </p>
 
 ### Mockups
+Home Page and Mantra:
+
+The left mockups show the initial implementation of home screen and mantra mode. User flips between mantra and definition.
+The right mockups are an updated attempt. The mantra will include many definitions including definition, key takeaways and CBT description. Hence when. user clicks on a mantra, the mantra is taken into focus mode, and user uses the carousel to flip through definitions.
+
+<p align="center">
+  <img width="620" alt="image" src="https://github.com/user-attachments/assets/2bb2b19f-a107-4f9f-9fef-37b8f1f04ebe" />
+  <img width="465" height="736" alt="image" src="https://github.com/user-attachments/assets/6aa43854-7dd4-48ef-b382-243094334dc8" />
+
+</p>
+
+
 
 ## Iteration 2
 ### Designs
