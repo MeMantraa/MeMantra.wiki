@@ -86,6 +86,7 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 - Brainstormed and researched Infrastructure & Tools to support project development.
 - Discussed planned flow of the app and role of the Tools in this flow.
 - Completed the Infrastructure & Tools Wiki page. [Infrastructure & Tools](https://github.com/YFrancis10/MeMantra/wiki/Infrastructure-%26-Tools)
+- Reviews PRs with comments and possible changes.
 
 **Commits:**
 * [50a1721](https://github.com/YFrancis10/MeMantra/commit/50a1721803f37824bc301701c1b3b033c4b570f0)
