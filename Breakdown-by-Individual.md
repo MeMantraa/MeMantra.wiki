@@ -81,6 +81,14 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 **Commits:**
 * [50a1721](https://github.com/YFrancis10/MeMantra/commit/50a1721803f37824bc301701c1b3b033c4b570f0)
 
+### @Cheese5teak
+
+- Composed [Legal and Ethical issues](https://github.com/YFrancis10/MeMantra/wiki/Legal-%26-Ethical-Issues) for wiki
+- Composed [Diversity statement](https://github.com/YFrancis10/MeMantra/wiki/Diversity-Statement), with the help of @Valentino514
+  
+**Commits:**  
+* [5b78df4](https://github.com/YFrancis10/MeMantra/commit/5b78df4c3a2a1586612165ef27821659a1e03f34) 
+
 ## Iteration 2
 (same structure)
 
