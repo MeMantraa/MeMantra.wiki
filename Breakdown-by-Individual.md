@@ -34,6 +34,8 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 
 **Screenshots/demo:** _(add if available)_
 
+***
+
 
 ### @MCSTEVE1000
 - Created the initial architecture diagram with an initial data flow [Doc](https://github.com/YFrancis10/MeMantra/wiki/Overall-Architecture-%26-Class-Diagrams)
@@ -44,6 +46,8 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 * [24b0bdc](https://github.com/YFrancis10/MeMantra/commit/24b0bdc4ba2e8d5130a0333abc4a03261c62fb18)
 * [9b2cd2f](https://github.com/YFrancis10/MeMantra/commit/9b2cd2f36b0f1e94e3d1e354f150b3b87268900c)
 * [b3f194d](https://github.com/YFrancis10/MeMantra/commit/b3f194dc89544c72e4fc284c8d46c75fca1a50d0)
+
+***
 
 
 ### @SoniaMarrocco
@@ -62,6 +66,8 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 * [39b3781](https://github.com/YFrancis10/MeMantra/commit/39b3781faa55240d4fb3a09f05aa605d08d2c8c7)
 * [e4812be](https://github.com/YFrancis10/MeMantra/commit/e4812be6387ee33d542507372cc88edf45736a8c)
 
+***
+
 ### @11aman11
 - Created and documented the Infrastructure & Tools section in the Wiki, defining the complete tech stack  
 - Worked alongside @nicpuertas to review and verify the proposed Infrastructure & Tools  
@@ -73,6 +79,8 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 **Issues:**  
 * [#20: Construct a class diagram](https://github.com/YFrancis10/MeMantra/issues/20) (reopened and provided feedback for alignment with Infra & Tools)
 
+***
+
 ### @nicpuertas
 - Created 1 Persona to target user group focusing on diversity and inclusivity. [Personas](https://github.com/YFrancis10/MeMantra/wiki/Personas)
 - Brainstormed and researched Infrastructure & Tools to support project development.
@@ -82,6 +90,8 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 **Commits:**
 * [50a1721](https://github.com/YFrancis10/MeMantra/commit/50a1721803f37824bc301701c1b3b033c4b570f0)
 
+***
+
 ### @Cheese5teak
 
 - Composed [Legal and Ethical issues](https://github.com/YFrancis10/MeMantra/wiki/Legal-%26-Ethical-Issues) for wiki
@@ -89,6 +99,8 @@ Note: If you do not have commits or links here, you will get **zero** for that i
   
 **Commits:**  
 * [5b78df4](https://github.com/YFrancis10/MeMantra/commit/5b78df4c3a2a1586612165ef27821659a1e03f34)
+
+***
 
 ### @MomoG221
 
@@ -107,6 +119,8 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 * [175fb28](https://github.com/YFrancis10/MeMantra/commit/175fb28f7458f6d129d3abd7840faabddf4ecb68)
 * [8cadb2f](https://github.com/YFrancis10/MeMantra/commit/8cadb2ffa69b123c8ca234036881848e6ad3b65d)
 
+***
+
 ### @mcndl13
 - Worked on Epics issues, repo labels and Project board
 - Initialized the basic monorepo and create the basic React-native app
@@ -121,6 +135,8 @@ Issues:
 
 Commits
 - [Iteration1 commits (till sept 29th)](https://github.com/YFrancis10/MeMantra/commits/main/?author=mcndl13&since=2025-09-01&until=2025-09-29)
+
+***
 
 ## Iteration 2
 (same structure)
