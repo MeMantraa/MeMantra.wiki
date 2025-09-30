@@ -61,6 +61,15 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 * [39b3781](https://github.com/YFrancis10/MeMantra/commit/39b3781faa55240d4fb3a09f05aa605d08d2c8c7)
 * [e4812be](https://github.com/YFrancis10/MeMantra/commit/e4812be6387ee33d542507372cc88edf45736a8c)
 
+### @nicpuertas
+- Created 1 Persona to target user group focusing on diversity and inclusivity. [Personas](https://github.com/YFrancis10/MeMantra/wiki/Personas)
+- Brainstormed and researched Infrastructure & Tools to support project development.
+- Discussed planned flow of the app and role of the Tools in this flow.
+- Completed the Infrastructure & Tools Wiki page. [Infrastructure & Tools](https://github.com/YFrancis10/MeMantra/wiki/Infrastructure-%26-Tools)
+
+**Commits:**
+* [50a1721](https://github.com/YFrancis10/MeMantra/commit/50a1721803f37824bc301701c1b3b033c4b570f0)
+
 ## Iteration 2
 (same structure)
 
