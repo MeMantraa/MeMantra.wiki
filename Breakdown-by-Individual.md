@@ -122,8 +122,8 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 ***
 
 ### @mcndl13
-- Worked on Epics issues, repo labels and Project board
-- Initialized the basic monorepo and create the basic React-native app
+- Worked on creating Epics, repo labels and Project board
+- Initialized the basic monorepo (turborepo) and create the basic React-native app
 - Set up Linting/Formating tools
 - Created basic CI/CD (Type checking, Testing, Formating, Linting, Build)
 - Worked on wiki sections (Name Coventions, Testing Plan and Continuous Integration, Security)
