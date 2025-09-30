@@ -16,4 +16,4 @@
 - Any AI integration has a significant energy footprint, AI integration in the algorithm may not be in alignment with sustainability goals.
 ## Potential disruption to jobs/careers
 - Could reduce the demand for motivational speakers, wellness workshops, counselling services if users use the app as a substitute.
-## [IP Opt-Out](https://github.com/YFrancis10/MeMantra/blob/main/Annex%20A%20-%20Student%20Project%20Sponsorship%20Acknowledgement%20for%20Companies.pdf), [License](https://github.com/YFrancis10/MeMantra?tab=MIT-1-ov-file#readme), NDA
+## [IP Opt-Out](https://github.com/YFrancis10/MeMantra/blob/main/Annex%20A%20-%20Student%20Project%20Sponsorship%20Acknowledgement%20for%20Companies.pdf) & [License](https://github.com/YFrancis10/MeMantra?tab=MIT-1-ov-file#readme)
