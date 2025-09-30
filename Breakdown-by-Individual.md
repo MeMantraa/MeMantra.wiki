@@ -139,7 +139,12 @@ Commits
 ***
 
 ### @omar-haha
-- Composed [Missing Knowledge & Independent Learning](https://github.com/YFrancis10/MeMantra/wiki/Missing-Knowledge-&-Independent-Learning)
+- Composed Missing Knowledge & Independent Learning page for wiki
+- Composed Description of Customer and Company for initial proposal
+- Brainstormed initial project concepts
+
+Commits
+- [6e5f53b](https://github.com/YFrancis10/MeMantra/wiki/Missing-Knowledge-&-Independent-Learning/6e5f53b1c587ec75f9657395d6e992279427ac54)
 
 ***
 
