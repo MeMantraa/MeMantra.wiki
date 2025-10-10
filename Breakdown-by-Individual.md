@@ -176,14 +176,20 @@ Commits
 - Made a PR setting up the backend server, security tools, and unit tests with an accompanying readme and following the established monorepo architecture
 
 **Issues:** 
-- #267
-- #268
-- #270
+- [#267](https://github.com/YFrancis10/MeMantra/issues/267)
+- [#268](https://github.com/YFrancis10/MeMantra/issues/268)
+- [#270](https://github.com/YFrancis10/MeMantra/issues/270)
 
 **Commits:**
-- ca75f262a683db0668ea7415856bd33ad72b5ddf
-- 92a7726867893f6324475ede0083b2395b6e290d
-- 
+- [ca75f262a683db0668ea7415856bd33ad72b5ddf](https://github.com/YFrancis10/MeMantra/commit/ca75f262a683db0668ea7415856bd33ad72b5ddf)
+- [92a7726867893f6324475ede0083b2395b6e290d](https://github.com/YFrancis10/MeMantra/commit/92a7726867893f6324475ede0083b2395b6e290d)
+- [abeb09c4e4327106349b8ce4da07622d5f10f0ce](https://github.com/YFrancis10/MeMantra/commit/abeb09c4e4327106349b8ce4da07622d5f10f0ce)
+- [b218a85f962970e6d3947c6e481ea41958476bef](https://github.com/YFrancis10/MeMantra/commit/b218a85f962970e6d3947c6e481ea41958476bef)
+- [24eba98617b8f733c8dca8f69f182d9337020052](https://github.com/YFrancis10/MeMantra/commit/24eba98617b8f733c8dca8f69f182d9337020052)
+- [95017c70dbedb8ba5ca4ab202fee8eb453d0a678](https://github.com/YFrancis10/MeMantra/commit/95017c70dbedb8ba5ca4ab202fee8eb453d0a678)
+- [1d56a6d1527a2e7d8c037b4471f60af07aefb936](https://github.com/YFrancis10/MeMantra/commit/1d56a6d1527a2e7d8c037b4471f60af07aefb936)
+- [9d489c945834e18b06595667a87583b8260cbe65](https://github.com/YFrancis10/MeMantra/commit/9d489c945834e18b06595667a87583b8260cbe65)
+- [7555b09b076937e1c55e7574fd8b5237adbcb22c](https://github.com/YFrancis10/MeMantra/commit/7555b09b076937e1c55e7574fd8b5237adbcb22c)
 
 ***
 
