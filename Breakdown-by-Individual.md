@@ -165,7 +165,27 @@ Commits
 ***
 
 ## Iteration 2
-(same structure)
+
+### @nicpuertas
+- Discussed important features and suggested critical changes to the app with the stakeholder
+- Took stakeholder meeting minute notes
+- Reviewed PRs with comments and possible changes
+- Set up and organized all Github user stories and sub-issues, with description and labels.
+- Established priority setup issues for the project as well as critical priority issues.
+- Discussed, planned, and reviewed database diagram and schema
+- Made a PR setting up the backend server, security tools, and unit tests with an accompanying readme and following the established monorepo architecture
+
+**Issues:** 
+- #267
+- #268
+- #270
+
+**Commits:**
+- ca75f262a683db0668ea7415856bd33ad72b5ddf
+- 92a7726867893f6324475ede0083b2395b6e290d
+- 
+
+***
 
 ---
 
@@ -173,10 +193,10 @@ Commits
 (same structure)
 
 
-## Iteration 2
+## Iteration 4
 (same structure)
 
 ---
 
-## Iteration 3 (Release 1)
+## Iteration 5
 (same structure)
