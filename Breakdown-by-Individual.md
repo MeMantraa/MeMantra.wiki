@@ -193,6 +193,29 @@ Commits
 
 ***
 
+### @SomiyaColatosti
+- Worked on colour scheme in Figma [Figma Board](https://www.figma.com/design/MKmunYJjd3tyU4pzGbL3El/Me-Mantra---Mockup?node-id=2432-32&t=f3BjmwXk8zkcbWPG-1)
+- Worked on Logo in Figma
+- Brainstormed different app flows and UI
+- Worked on different prototypes in Figma 
+- Implemented UI for Log in and Sign up 
+- Implemented UI for google Log in and Sign up
+- Reviewed PRs with comments and possible changes and merged them if checks passed 
+- Worked with @SoniaMarrocco on fixing a bug (issue #262)
+
+**Issues:** 
+- [#2](https://github.com/YFrancis10/MeMantra/issues/2)
+- [#16](https://github.com/YFrancis10/MeMantra/issues/16)
+- [#262](https://github.com/YFrancis10/MeMantra/issues/262)
+
+**Commits:**
+- [47eae97d072dc0df891d726424a25278b3699d6e](https://github.com/YFrancis10/MeMantra/commit/47eae97d072dc0df891d726424a25278b3699d6e)
+- [cd69d23c1ca53cc8a33634cd391c5177ebbda640](https://github.com/YFrancis10/MeMantra/commit/cd69d23c1ca53cc8a33634cd391c5177ebbda640)
+- [7c1c771f3e5e14d536922971b55397233c8d0ced](https://github.com/YFrancis10/MeMantra/commit/7c1c771f3e5e14d536922971b55397233c8d0ced)
+- [0dd3b62b213f7cd8ca9ad5442c7d394d9e4b3ecb](https://github.com/YFrancis10/MeMantra/commit/0dd3b62b213f7cd8ca9ad5442c7d394d9e4b3ecb)
+- [4ae2a4c6cd15d6af19b64dcc2dc6b3b61e617fcf](https://github.com/YFrancis10/MeMantra/commit/4ae2a4c6cd15d6af19b64dcc2dc6b3b61e617fcf)
+- [04d9f71296675f2cf1bd8b3a0ed466dd0fefa9a3](https://github.com/YFrancis10/MeMantra/commit/04d9f71296675f2cf1bd8b3a0ed466dd0fefa9a3)
+
 ---
 
 ## Iteration 3 (Release 1)
