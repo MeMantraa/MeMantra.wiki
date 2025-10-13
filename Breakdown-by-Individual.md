@@ -259,6 +259,38 @@ Commits
 - [64b7307](https://github.com/MeMantraa/MeMantra/commit/64b730764da96af85fdb69625ead48a2b95fed71)
 
 ***
+### @SoniaMarrocco
+- Created the full screen and card prototypes in Figma [Figma Board](https://www.figma.com/design/MKmunYJjd3tyU4pzGbL3El/Me-Mantra---Mockup?node-id=2432-32&t=f3BjmwXk8zkcbWPG-1)
+    - Brainstormed different prototypes
+- Brainstormed different color schemes, design ideas and app flows
+- Worked on Logo in Figma
+- Worked on different prototypes in Figma 
+- Implemented UI for Frontend Log in and Sign up 
+- Setup NativeWind for styling in frontend and refactored original css
+- Worked with @SomiyaColatosti on fixing a bug (issue #262)
+
+**Issues:** 
+- [#2](https://github.com/YFrancis10/MeMantra/issues/2)
+- [#16](https://github.com/YFrancis10/MeMantra/issues/16)
+- [#261](https://github.com/MeMantraa/MeMantra/issues/261)
+- [#262](https://github.com/YFrancis10/MeMantra/issues/262)
+- [#265](https://github.com/MeMantraa/MeMantra/pull/265)
+
+**Commits:**
+- [cdf9913](https://github.com/MeMantraa/MeMantra/commit/cdf9913f3298f98f17826a9aa8afa2733f3ea246)
+- [1cfe6f8](https://github.com/MeMantraa/MeMantra/commit/1cfe6f804e688970055a36da9ed3ceb9af338d3e)
+- [993ea54](https://github.com/MeMantraa/MeMantra/commit/993ea54c8a4650d98e63b5ca1e82631491e441b2)
+- [be29c37](https://github.com/MeMantraa/MeMantra/commit/be29c37d522225a4900a38be82dbe5b173be5bad)
+- [7a3534b](https://github.com/MeMantraa/MeMantra/commit/7a3534b855ebbd8e60bf64d6b19626b178567ac2)
+- [d5f2daf](https://github.com/MeMantraa/MeMantra/commit/d5f2daf0fd5bc5cf7cfcb68692cebc4fb8ede1af)
+- [db3ed7e](https://github.com/MeMantraa/MeMantra/commit/db3ed7e23a834c2e62089a68e72768680c8523e7)
+- [7a4e15a](https://github.com/MeMantraa/MeMantra/commit/7a4e15a9e1ea1c511b7a1cd879b7ddc16e5a4fa6)
+- [2136e04](https://github.com/MeMantraa/MeMantra/commit/2136e04e9d86006881bbca5e066ff875e671aa3a)
+- [daed508](https://github.com/MeMantraa/MeMantra/commit/daed508dbc1c71cc208e3cacc5ed673497367b9b)
+- [3878100](https://github.com/MeMantraa/MeMantra/commit/3878100b71f693ea3f40afe5d46f5303e601bc06)
+- [2cddc05](https://github.com/MeMantraa/MeMantra/pull/272/commits/2cddc05c5e6a6b6e24ff3b1427816f9b06dad383)
+- [e5fd4c0](https://github.com/MeMantraa/MeMantra/pull/272/commits/e5fd4c05f8e36b1324352ac3545288797ca04c01)
+***
 ---
 
 ## Iteration 3 (Release 1)
