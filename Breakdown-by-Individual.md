@@ -216,6 +216,22 @@ Commits
 - [4ae2a4c6cd15d6af19b64dcc2dc6b3b61e617fcf](https://github.com/YFrancis10/MeMantra/commit/4ae2a4c6cd15d6af19b64dcc2dc6b3b61e617fcf)
 - [04d9f71296675f2cf1bd8b3a0ed466dd0fefa9a3](https://github.com/YFrancis10/MeMantra/commit/04d9f71296675f2cf1bd8b3a0ed466dd0fefa9a3)
 
+***
+### @11aman11
+- Designed the Database Relational Design Diagram, illustrating all entities, attributes, and relationships for the backend database.
+- Created the PostgreSQL database schema [init.sql](https://github.com/MeMantraa/MeMantra/commit/23ded7c43ecc157f269238335a3d7db8cde64b61) to initialize the database.
+- Wrote a setup guide [README.md](https://github.com/MeMantraa/MeMantra/commit/23ded7c43ecc157f269238335a3d7db8cde64b61) providing step-by-step instructions for initializing the PostgreSQL database locally.
+- Coordinated and ensured that the database could be successfully containerized during the Docker setup process.
+- Discussed with the backend team about future modifications to the database schema and containerized infrastructure plan for upcoming iterations.
+
+**Issues:** 
+- [#238](https://github.com/MeMantraa/MeMantra/issues/238)
+
+**Commits:**
+- [58c3b74](https://github.com/MeMantraa/MeMantra/commit/58c3b746874b5c3dee1c0de96731769571f940b5)
+- [23ded7c](https://github.com/MeMantraa/MeMantra/pull/263/commits/23ded7c43ecc157f269238335a3d7db8cde64b61)
+***
+
 ---
 
 ## Iteration 3 (Release 1)
