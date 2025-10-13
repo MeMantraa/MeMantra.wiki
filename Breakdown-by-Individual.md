@@ -232,6 +232,33 @@ Commits
 - [23ded7c](https://github.com/MeMantraa/MeMantra/pull/263/commits/23ded7c43ecc157f269238335a3d7db8cde64b61)
 ***
 
+### @MCSTEVE1000
+- Set up the complete backend infrastructure with Node.js, Express, and TypeScript 
+- Implemented JWT-based authentication system (registration, login, and user verification)
+- Configured Express middleware stack including CORS, JSON parsing, and URL encoding
+- Implemented secure password hashing using bcryptjs with 10 salt rounds
+- Created protected route middleware for JWT token verification
+- Set up input validation using Zod schemas for authentication endpoints
+- Established database connection and API architecture
+
+**Issues:** 
+- [#3](https://github.com/MeMantraa/MeMantra/issues/3)
+- [#17](https://github.com/MeMantraa/MeMantra/issues/17)
+- [#239](https://github.com/MeMantraa/MeMantra/issues/239)
+
+**Commits:**
+- [PR #266](https://github.com/MeMantraa/MeMantra/pull/266)
+- [9a1c550](https://github.com/MeMantraa/MeMantra/commit/9a1c550ea72b82ee26d75058aa96ea98d4a137dd)
+- [b68220f](https://github.com/MeMantraa/MeMantra/commit/b68220fd56ea03a495025436ad45155ec7e55200)
+- [907ed09](https://github.com/MeMantraa/MeMantra/commit/907ed0947675cf05ad5b4b93b2fc64cae476758d)
+- [2c3ae12](https://github.com/MeMantraa/MeMantra/commit/2c3ae120a2f8a8ebd42cc1635a5c41c10e18d670)
+- [ac70995](https://github.com/MeMantraa/MeMantra/commit/ac7099544f129d3f1f6546a08e871ed9de4afdf9)
+- [aa344a2](https://github.com/MeMantraa/MeMantra/commit/aa344a28944c53e51935799269efbc0451b0096f)
+- [58b82f3](https://github.com/MeMantraa/MeMantra/commit/58b82f383b7c99516de679fc9d28f40176145b4c)
+- [5ed62cf](https://github.com/MeMantraa/MeMantra/commit/5ed62cf3a4163379cd52bacfb420bf3032e432b7)
+- [64b7307](https://github.com/MeMantraa/MeMantra/commit/64b730764da96af85fdb69625ead48a2b95fed71)
+
+***
 ---
 
 ## Iteration 3 (Release 1)
