@@ -27,7 +27,19 @@ The right mockups are an updated attempt. The mantra will include many definitio
 
 ## Iteration 2
 ### Designs
+
 ### Mockups
+
+### Prototype
+In this Iteration, 2 prototypes were created and demonstrated to the stakeholder. The left prototype demonstrates a full screen scroll for the main page. As well as it displays all main mockup pages including the bookmarked mantras page and the user profile page. 
+The right prototype demonstrates a card like approach to the home mantra feed. 
+- Stakeholder liked both...design to be chosen when implementing.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/1a233c7c-e7c0-4184-8fb3-4cf2bd3a8108" alt="S2 Prototype Full Screen Scroll" width="300">
+  <img src="https://github.com/user-attachments/assets/25cdd222-101b-474c-86e0-5d97725a0efb" alt="S2 Prototype Card Scroll" width="300">
+</p>
+
 
 ## Iteration 3 (Release 1)
 ### Designs
