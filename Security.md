@@ -49,7 +49,7 @@ These safeguards reduce injection, spam, and denial-of-service risks.
 **Definition:** Regularly checking third-party libraries for vulnerabilities.
 
 Our practices include:
-- **Dependabot** for scanning npm packages and GitHub Actions.
+- **[Dependabot](https://github.com/MeMantraa/MeMantra/security/dependabot)** for scanning npm packages and GitHub Actions.
 - Running `pnpm audit` in CI to block high-risk issues.
 - Enforcing **branch protection** so only reviewed code reaches `main`.
 
@@ -65,5 +65,6 @@ All pull requests are checked for:
 - Approved, monitored dependencies.
 - Up-to-date tests.
 - Code quality, linting, and type checks.
+- Code Scanning done through [CodeQL](https://github.com/MeMantraa/MeMantra/security/code-scanning) and [SonarQube](https://sonarcloud.io/project/overview?id=MeMantraa_MeMantra)
 
 This process embeds security in our workflow and prevents issues from reaching production.
