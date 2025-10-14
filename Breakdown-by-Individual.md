@@ -344,6 +344,18 @@ Commits
 - [1bdf805](https://github.com/MeMantraa/MeMantra/commit/1bdf8053d3b3f3690a4372101b07f6035e077ad7)
 - [1c9b0c6](https://github.com/MeMantraa/MeMantra/commit/1c9b0c64eb73ca5f101fd6f9e7e9b265dd5e9f46)
 
+### @MomoG221
+- Resolved errors in the CI/CD pipeline.
+- Wrote unit tests for the backend.
+- Set up Sentry for error and performance monitoring, including cold start tracking, and ensured it only runs in release builds.
+- Fixed SonarQube issues across app.tsx and config.ts.
+- Reviewed PRs of teammates.
+
+**Issues:** 
+- [#53: Set Up Sentry for Error Tracking](https://github.com/MeMantraa/MeMantra/issues/53)
+
+**Commits:**
+- [Iteration 2 commits (till oct 13th)](https://github.com/MeMantraa/MeMantra/commits/main/?author=MomoG221&since=2025-09-30&until=2025-10-13)
 
 ***
 ---
