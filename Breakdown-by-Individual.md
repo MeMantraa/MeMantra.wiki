@@ -309,7 +309,7 @@ Issues:
 
 Commits
 - [Iteration 2 commits (till oct 13th)](https://github.com/MeMantraa/MeMantra/commits/main/?author=mcndl13&since=2025-09-30&until=2025-10-13)
-
+***
 ### @YFrancis10
 - Lead weekly meetings with the team members. 
 - Organize meeting with stakeholder. 
@@ -323,10 +323,11 @@ Commits
 
 **Commits:**
 - [PR #278](https://github.com/MeMantraa/MeMantra/pull/278)
-
+***
 
 ### @Cheese5teak
 - Worked on Docker setup, coordinating with backend and dB teams. 
+-PR will be created early next sprint.
 
 **Issues:** 
 - [#26](https://github.com/MeMantraa/MeMantra/issues/26)
