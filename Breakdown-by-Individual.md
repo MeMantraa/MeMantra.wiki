@@ -309,7 +309,22 @@ Issues:
 Commits
 - [Iteration 2 commits (till oct 13th)](https://github.com/MeMantraa/MeMantra/commits/main/?author=mcndl13&since=2025-09-30&until=2025-10-13)
 
+### @YFrancis10
+- Lead weekly meetings with the team members. 
+- Organize meeting with stakeholder. 
+- Delegating and splitting tasks amongst team members. 
+- Getting feedback from stakeholder and making sure good communication is maintained. 
+- Finding bug with the Signup and login feature 
+- Fixed routing issue in backend for Signup and login
 
+**Issues:** 
+- [#277](https://github.com/MeMantraa/MeMantra/issues/277)
+
+**Commits:**
+- [PR #278](https://github.com/MeMantraa/MeMantra/pull/278)
+
+
+***
 ---
 
 ## Iteration 3 (Release 1)
