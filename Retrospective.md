@@ -23,15 +23,8 @@
 - Encourage **idea and concept discussions** 
 - Stay **proactive and complete documentation** 
 
-## Iteration 2
-**Went Well**
-- …
-
-**Went Wrong**
-- …
-
-**Improvements**
-- …
+## Retrospective – Iteration 2
+<img width="1424" height="674" alt="Screenshot 2025-10-13 at 9 19 43 PM" src="https://github.com/user-attachments/assets/b381460f-ca2e-4889-97ad-e6ea83673ec1" />
 
 ---
 
