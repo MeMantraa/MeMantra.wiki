@@ -179,7 +179,7 @@ Commits
 - [#267](https://github.com/YFrancis10/MeMantra/issues/267)
 - [#268](https://github.com/YFrancis10/MeMantra/issues/268)
 - [#270](https://github.com/YFrancis10/MeMantra/issues/270)
-- [PR #269](https://github.com/YFrancis10/MeMantra/issues/269)
+- [PR #269](https://github.com/MeMantraa/MeMantra/pull/269)
 
 **Commits:**
 - [ca75f262a683db0668ea7415856bd33ad72b5ddf](https://github.com/YFrancis10/MeMantra/commit/ca75f262a683db0668ea7415856bd33ad72b5ddf)
