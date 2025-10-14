@@ -333,7 +333,7 @@ Commits
 -PR will be created early next sprint.
 
 **Issues:** 
-- [#26](https://github.com/MeMantraa/MeMantra/issues/26)
+- [#26: Setup Docker](https://github.com/MeMantraa/MeMantra/issues/26)
 
 **Commits:**
 - [323fe44](https://github.com/MeMantraa/MeMantra/commit/323fe4447a700b684217ebc16a410b2afed4faba)
