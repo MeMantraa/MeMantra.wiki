@@ -149,7 +149,7 @@ Commits
 
 ***
 
-### @SomiyaC
+### @SomiyaColatosti
 - Worked on repo labels
 - Created 4 issues #2, 3, 16, 17
 - Created 4 personas in order to target user groups: [Personas](https://github.com/YFrancis10/MeMantra/wiki/Personas)
@@ -194,7 +194,7 @@ Commits
 
 ***
 
-### @SomiyaC
+### @SomiyaColatosti
 - Worked on colour scheme in Figma [Figma Board](https://www.figma.com/design/MKmunYJjd3tyU4pzGbL3El/Me-Mantra---Mockup?node-id=2432-32&t=f3BjmwXk8zkcbWPG-1)
 - Worked on Logo in Figma
 - Brainstormed different app flows and UI
