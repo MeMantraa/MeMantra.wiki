@@ -291,6 +291,25 @@ Commits
 - [2cddc05](https://github.com/MeMantraa/MeMantra/pull/272/commits/2cddc05c5e6a6b6e24ff3b1427816f9b06dad383)
 - [e5fd4c0](https://github.com/MeMantraa/MeMantra/pull/272/commits/e5fd4c05f8e36b1324352ac3545288797ca04c01)
 ***
+
+
+### @mcndl13
+- Reviewed Most of the PR's for sprint 2
+- Enhanced repo security:
+  * Added CodeQL workflow and configured it in the Github security tab
+  * Enabled the dependabot
+  * Secured JTW tokens
+  * Congifured static analysis tool SonarQube to evaluate repo security and code quality
+  * Worked a bit on creating attempted prototy of Mantra Swiping
+
+Issues:
+- https://github.com/MeMantraa/MeMantra/issues/275
+- https://github.com/MeMantraa/MeMantra/issues/267
+
+Commits
+- [Iteration 2 commits (till oct 13th)](https://github.com/MeMantraa/MeMantra/commits/main/?author=mcndl13&since=2025-09-30&until=2025-10-13)
+
+
 ---
 
 ## Iteration 3 (Release 1)
