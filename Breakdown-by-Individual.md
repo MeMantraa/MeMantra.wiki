@@ -326,7 +326,10 @@ Commits
 ***
 
 ### @Cheese5teak
-- Worked on Docker setup, coordinating with backend and dB teams. 
+- Worked on Docker setup, coordinating with backend and dB teams.
+- Composed Dockerfile for backend.
+- Composed Docker-compose.yaml for backend, dB, PGAdmin and System health check services.
+- Wrote a docker README with setup instructions that will be integrated into existing READMEs once code is finalized and PR is ready.
 -PR will be created early next sprint.
 
 **Issues:** 
