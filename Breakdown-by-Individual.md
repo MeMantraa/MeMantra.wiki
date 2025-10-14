@@ -325,6 +325,22 @@ Commits
 - [PR #278](https://github.com/MeMantraa/MeMantra/pull/278)
 
 
+### @Cheese5teak
+- Worked on Docker setup, coordinating with backend and dB teams. 
+
+**Issues:** 
+- [#26](https://github.com/MeMantraa/MeMantra/issues/26)
+
+**Commits:**
+- [323fe44](https://github.com/MeMantraa/MeMantra/commit/323fe4447a700b684217ebc16a410b2afed4faba)
+- [678381e](https://github.com/MeMantraa/MeMantra/commit/678381e7d097206794ec2281aafb28a744f8feab)
+- [73369b8](https://github.com/MeMantraa/MeMantra/commit/73369b8add1031f628953adc36ebbc9fcfb677c6)
+- [d3d3bb8](https://github.com/MeMantraa/MeMantra/commit/d3d3bb8cae5e5c98389325e588327d5a9b49a415)
+- [38ecbc4](https://github.com/MeMantraa/MeMantra/commit/38ecbc409f3c11673a752f1e3f7654080ce16916)
+- [1bdf805](https://github.com/MeMantraa/MeMantra/commit/1bdf8053d3b3f3690a4372101b07f6035e077ad7)
+- [1c9b0c6](https://github.com/MeMantraa/MeMantra/commit/1c9b0c64eb73ca5f101fd6f9e7e9b265dd5e9f46)
+
+
 ***
 ---
 
