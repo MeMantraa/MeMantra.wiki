@@ -360,6 +360,17 @@ Commits
 - [1bdf805](https://github.com/MeMantraa/MeMantra/commit/1bdf8053d3b3f3690a4372101b07f6035e077ad7)
 - [1c9b0c6](https://github.com/MeMantraa/MeMantra/commit/1c9b0c64eb73ca5f101fd6f9e7e9b265dd5e9f46)
 
+### @Valentino514
+- Connected a google cloud console to the project.
+- worked on implementing an authentication system by signing in/login to the app using a google authentication on android.
+- adjusted database to integrate google users.
+
+**Issues:** 
+- [#26: Implement authentication system](https://github.com/MeMantraa/MeMantra/issues/239)
+
+**Commits:**
+[- [323fe44](https://github.com/MeMantraa/MeMantra/pull/279/commits/282d4906ebe14fd8a304009c7323ddc974fa97ab)]
+
 ### @MomoG221
 - Resolved errors in the CI/CD pipeline.
 - Wrote unit tests for the backend.
