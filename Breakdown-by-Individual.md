@@ -168,9 +168,9 @@ Commits
 - Created and updated the initial Class diagram and re-adjusted it based on the evolving architecture, design and coding tools. Helped working on the architecture diagram with @MCSTEVE1000. helped composing the diversity statement with @cheese5teak.
 
 **Issues:**
-[[ [#21: Construct an Architecture diagram ](https://github.com/YFrancis10/MeMantra/issues/21)
-  #20:https://github.com/MeMantraa/MeMantra/issues/21](https://github.com/MeMantraa/MeMantra/issues/20)]
-[Diversity statement](https://github.com/YFrancis10/MeMantra/wiki/Diversity-Statement)
+[#21: Construct an Architecture diagram ](https://github.com/YFrancis10/MeMantra/issues/21)]
+[#20:https://github.com/MeMantraa/MeMantra/issues/21](https://github.com/MeMantraa/MeMantra/issues/20)]
+[Diversity statement](https://github.com/YFrancis10/MeMantra/wiki/Diversity-Statement)]
 
 **Commits:**  
 * [24b0bdc](https://github.com/MeMantraa/MeMantra/commit/c2d6bf09ecf935dec73e7df016b1d6c9c808ff25)
