@@ -170,7 +170,7 @@ Commits
 **Issues:**
 [#21: Construct an Architecture diagram ](https://github.com/YFrancis10/MeMantra/issues/21)
 
-[#20:https://github.com/MeMantraa/MeMantra/issues/21](https://github.com/MeMantraa/MeMantra/issues/20)
+[#20: Construct a class diagram](https://github.com/MeMantraa/MeMantra/issues/20)
 
 [Diversity statement](https://github.com/YFrancis10/MeMantra/wiki/Diversity-Statement)
 
