@@ -385,6 +385,19 @@ Commits
 - [Iteration 2 commits (till oct 13th)](https://github.com/MeMantraa/MeMantra/commits/main/?author=MomoG221&since=2025-09-30&until=2025-10-13)
 
 ***
+
+### @omar-haha
+- Implemented reusable bottom tab navigation feature
+- Created issue for above feature
+
+**Issues:** 
+[#282](https://github.com/MeMantraa/MeMantra/issues/282)
+
+**Commits:**
+- [PR#273](https://github.com/MeMantraa/MeMantra/pull/273)
+
+***
+
 ---
 
 ## Iteration 3 (Release 1)
