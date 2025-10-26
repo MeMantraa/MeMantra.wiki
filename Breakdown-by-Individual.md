@@ -404,7 +404,27 @@ Commits
 ---
 
 ## Iteration 3 (Release 1)
-(same structure)
+
+### @SomiyaColatosti
+- Implemented contextTheme so that it will be easy to change themes in the future
+- Implemented a themes file and added the default theme so that themes are more maintainable and will be used via contextTheme
+- Created reusable components "like" and "save" to increase code readability and usability 
+- Refactored @soniaMarracco carousel page to incorporate and use the reusable "like" and "save" buttons
+- Discussed app flow with @soniaMarracco 
+
+**Issues:** 
+- [#281](https://github.com/YFrancis10/MeMantra/issues/281)
+- [#287](https://github.com/YFrancis10/MeMantra/issues/287)
+- [#242](https://github.com/YFrancis10/MeMantra/issues/242)
+
+**Commits:**
+- [488f4c942c42960c951f91389c85522da804993f](https://github.com/YFrancis10/MeMantra/commit/488f4c942c42960c951f91389c85522da804993f
+- [b572b0673b39c9b28ffc2d9b28c22c83cae80401](https://github.com/YFrancis10/MeMantra/commit/b572b0673b39c9b28ffc2d9b28c22c83cae80401
+- [d94d1a822a4cfa12c6035f6e30930d364083233b](https://github.com/YFrancis10/MeMantra/commit/d94d1a822a4cfa12c6035f6e30930d364083233b
+- [0634c82022c0e329081274082d18c5ba663cbbc1](https://github.com/YFrancis10/MeMantra/commit/0634c82022c0e329081274082d18c5ba663cbbc1
+- [514150ee1e4072d8539d263bf2963af5aa2abe49](https://github.com/YFrancis10/MeMantra/commit/514150ee1e4072d8539d263bf2963af5aa2abe49
+- [d8bb3070492b9d33b1d2e600714d3db105f67763](https://github.com/YFrancis10/MeMantra/commit/d8bb3070492b9d33b1d2e600714d3db105f67763
+- [ad00b267b338c1d4901c150664d17a4459d64299](https://github.com/YFrancis10/MeMantra/commit/ad00b267b338c1d4901c150664d17a4459d64299
 
 
 ## Iteration 4
