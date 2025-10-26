@@ -363,13 +363,16 @@ Commits
 ### @Valentino514
 - Connected a google cloud console to the project.
 - worked on implementing an authentication system by signing in/login to the app using a google authentication on android.
-- adjusted database to integrate google users.
+- Improved authentication system to use tokens for google sign ins and implement google  sign-ins with iOS
+- expanded database to better integrate and save new users.
 
 **Issues:** 
-- [#26: Implement authentication system](https://github.com/MeMantraa/MeMantra/issues/239)
+- [#239: Implement authentication system for android](https://github.com/MeMantraa/MeMantra/issues/239)
+- [#291](https://github.com/MeMantraa/MeMantra/issues/291)
 
 **Commits:**
-[- [323fe44](https://github.com/MeMantraa/MeMantra/pull/279/commits/282d4906ebe14fd8a304009c7323ddc974fa97ab)]
+[- [google sign in for Android](https://github.com/MeMantraa/MeMantra/pull/279)]
+[- [google sign in for iOS](https://github.com/MeMantraa/MeMantra/pull/292)]
 
 ### @MomoG221
 - Resolved errors in the CI/CD pipeline.
