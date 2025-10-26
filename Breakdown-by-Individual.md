@@ -418,13 +418,13 @@ Commits
 - [#242](https://github.com/YFrancis10/MeMantra/issues/242)
 
 **Commits:**
-- [488f4c9](https://github.com/MeMantraa/MeMantra/commit/488f4c942c42960c951f91389c85522da804993f
-- [b572b06](https://github.com/MeMantraa/MeMantra/commit/b572b0673b39c9b28ffc2d9b28c22c83cae80401
-- [d94d1a8](https://github.com/MeMantraa/MeMantra/commit/d94d1a822a4cfa12c6035f6e30930d364083233b
-- [0634c82](https://github.com/MeMantraa/MeMantra/commit/0634c82022c0e329081274082d18c5ba663cbbc1
-- [514150e](https://github.com/MeMantraa/MeMantra/commit/514150ee1e4072d8539d263bf2963af5aa2abe49
-- [d8bb307](https://github.com/MeMantraa/MeMantra/commit/d8bb3070492b9d33b1d2e600714d3db105f67763
-- [ad00b26](https://github.com/MeMantraa/MeMantra/commit/ad00b267b338c1d4901c150664d17a4459d64299
+- (https://github.com/MeMantraa/MeMantra/commit/488f4c942c42960c951f91389c85522da804993f
+- (https://github.com/MeMantraa/MeMantra/commit/b572b0673b39c9b28ffc2d9b28c22c83cae80401
+- (https://github.com/MeMantraa/MeMantra/commit/d94d1a822a4cfa12c6035f6e30930d364083233b
+- (https://github.com/MeMantraa/MeMantra/commit/0634c82022c0e329081274082d18c5ba663cbbc1
+- (https://github.com/MeMantraa/MeMantra/commit/514150ee1e4072d8539d263bf2963af5aa2abe49
+- (https://github.com/MeMantraa/MeMantra/commit/d8bb3070492b9d33b1d2e600714d3db105f67763
+- (https://github.com/MeMantraa/MeMantra/commit/ad00b267b338c1d4901c150664d17a4459d64299
 
 
 ## Iteration 4
