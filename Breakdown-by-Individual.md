@@ -226,12 +226,12 @@ Commits
 - [#262](https://github.com/YFrancis10/MeMantra/issues/262)
 
 **Commits:**
-- [47eae97d072dc0df891d726424a25278b3699d6e](https://github.com/YFrancis10/MeMantra/commit/47eae97d072dc0df891d726424a25278b3699d6e)
-- [cd69d23c1ca53cc8a33634cd391c5177ebbda640](https://github.com/YFrancis10/MeMantra/commit/cd69d23c1ca53cc8a33634cd391c5177ebbda640)
-- [7c1c771f3e5e14d536922971b55397233c8d0ced](https://github.com/YFrancis10/MeMantra/commit/7c1c771f3e5e14d536922971b55397233c8d0ced)
-- [0dd3b62b213f7cd8ca9ad5442c7d394d9e4b3ecb](https://github.com/YFrancis10/MeMantra/commit/0dd3b62b213f7cd8ca9ad5442c7d394d9e4b3ecb)
-- [4ae2a4c6cd15d6af19b64dcc2dc6b3b61e617fcf](https://github.com/YFrancis10/MeMantra/commit/4ae2a4c6cd15d6af19b64dcc2dc6b3b61e617fcf)
-- [04d9f71296675f2cf1bd8b3a0ed466dd0fefa9a3](https://github.com/YFrancis10/MeMantra/commit/04d9f71296675f2cf1bd8b3a0ed466dd0fefa9a3)
+- [47eae97](https://github.com/YFrancis10/MeMantra/commit/47eae97d072dc0df891d726424a25278b3699d6e)
+- [cd69d23](https://github.com/YFrancis10/MeMantra/commit/cd69d23c1ca53cc8a33634cd391c5177ebbda640)
+- [7c1c771](https://github.com/YFrancis10/MeMantra/commit/7c1c771f3e5e14d536922971b55397233c8d0ced)
+- [0dd3b62](https://github.com/YFrancis10/MeMantra/commit/0dd3b62b213f7cd8ca9ad5442c7d394d9e4b3ecb)
+- [4ae2a4c](https://github.com/YFrancis10/MeMantra/commit/4ae2a4c6cd15d6af19b64dcc2dc6b3b61e617fcf)
+- [04d9f71](https://github.com/YFrancis10/MeMantra/commit/04d9f71296675f2cf1bd8b3a0ed466dd0fefa9a3)
 
 ***
 ### @11aman11
@@ -418,13 +418,13 @@ Commits
 - [#242](https://github.com/YFrancis10/MeMantra/issues/242)
 
 **Commits:**
-- [488f4c942c42960c951f91389c85522da804993f](https://github.com/YFrancis10/MeMantra/commit/488f4c942c42960c951f91389c85522da804993f
-- [b572b0673b39c9b28ffc2d9b28c22c83cae80401](https://github.com/YFrancis10/MeMantra/commit/b572b0673b39c9b28ffc2d9b28c22c83cae80401
-- [d94d1a822a4cfa12c6035f6e30930d364083233b](https://github.com/YFrancis10/MeMantra/commit/d94d1a822a4cfa12c6035f6e30930d364083233b
-- [0634c82022c0e329081274082d18c5ba663cbbc1](https://github.com/YFrancis10/MeMantra/commit/0634c82022c0e329081274082d18c5ba663cbbc1
-- [514150ee1e4072d8539d263bf2963af5aa2abe49](https://github.com/YFrancis10/MeMantra/commit/514150ee1e4072d8539d263bf2963af5aa2abe49
-- [d8bb3070492b9d33b1d2e600714d3db105f67763](https://github.com/YFrancis10/MeMantra/commit/d8bb3070492b9d33b1d2e600714d3db105f67763
-- [ad00b267b338c1d4901c150664d17a4459d64299](https://github.com/YFrancis10/MeMantra/commit/ad00b267b338c1d4901c150664d17a4459d64299
+- [488f4c9](https://github.com/YFrancis10/MeMantra/commit/488f4c942c42960c951f91389c85522da804993f
+- [b572b06](https://github.com/YFrancis10/MeMantra/commit/b572b0673b39c9b28ffc2d9b28c22c83cae80401
+- [d94d1a8](https://github.com/YFrancis10/MeMantra/commit/d94d1a822a4cfa12c6035f6e30930d364083233b
+- [0634c82](https://github.com/YFrancis10/MeMantra/commit/0634c82022c0e329081274082d18c5ba663cbbc1
+- [514150e](https://github.com/YFrancis10/MeMantra/commit/514150ee1e4072d8539d263bf2963af5aa2abe49
+- [d8bb307](https://github.com/YFrancis10/MeMantra/commit/d8bb3070492b9d33b1d2e600714d3db105f67763
+- [ad00b26](https://github.com/YFrancis10/MeMantra/commit/ad00b267b338c1d4901c150664d17a4459d64299
 
 
 ## Iteration 4
