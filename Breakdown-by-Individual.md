@@ -418,7 +418,7 @@ Commits
 - [#242](https://github.com/YFrancis10/MeMantra/issues/242)
 
 **Commits:**
-- https://github.com/MeMantraa/MeMantra/commit/488f4c942c42960c951f91389c85522da804993f
+- [488f4c9](https://github.com/MeMantraa/MeMantra/commit/488f4c942c42960c951f91389c85522da804993f)
 - https://github.com/MeMantraa/MeMantra/commit/b572b0673b39c9b28ffc2d9b28c22c83cae80401
 - https://github.com/MeMantraa/MeMantra/commit/d94d1a822a4cfa12c6035f6e30930d364083233b
 - https://github.com/MeMantraa/MeMantra/commit/0634c82022c0e329081274082d18c5ba663cbbc1
