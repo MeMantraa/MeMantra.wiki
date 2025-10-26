@@ -411,6 +411,7 @@ Commits
 - Created reusable components "like" and "save" to increase code readability and usability 
 - Refactored @soniaMarracco carousel page to incorporate and use the reusable "like" and "save" buttons
 - Discussed app flow with @soniaMarracco 
+- Reviewed and merged other team members PRs
 
 **Issues:** 
 - [#281](https://github.com/YFrancis10/MeMantra/issues/281)
