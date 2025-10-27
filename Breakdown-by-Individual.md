@@ -426,7 +426,21 @@ Commits
 - [514150e](https://github.com/MeMantraa/MeMantra/commit/514150ee1e4072d8539d263bf2963af5aa2abe49)
 - [d8bb307](https://github.com/MeMantraa/MeMantra/commit/d8bb3070492b9d33b1d2e600714d3db105f67763)
 - [ad00b26](https://github.com/MeMantraa/MeMantra/commit/ad00b267b338c1d4901c150664d17a4459d64299)
+***
 
+### @nicpuertas
+- Implemented basic Kysely ORM setup
+- Added and improved on RESTful API endpoints
+- Added on to backend project tools setup to follow project flow
+
+**Issues:**
+- [#240](https://github.com/MeMantraa/MeMantra/issues/240)
+- [#271](https://github.com/MeMantraa/MeMantra/issues/271)
+
+**Commits:**
+- [3f8b481](https://github.com/MeMantraa/MeMantra/commit/3f8b48181cd871e80b4fb52e0495dd32f6f6bbbc)
+- [997cd19](https://github.com/MeMantraa/MeMantra/commit/997cd19cb51a6a8ba9921aaa7c5fadf6ecbefa9a)
+***
 
 ## Iteration 4
 (same structure)
