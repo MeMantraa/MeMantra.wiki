@@ -442,6 +442,32 @@ Commits
 - [997cd19](https://github.com/MeMantraa/MeMantra/commit/997cd19cb51a6a8ba9921aaa7c5fadf6ecbefa9a)
 ***
 
+### @SoniaMarrocco
+- Created carousel component to be used on the home page
+- Created home feed page with "tiktok" flow 
+- Discussed app flow with @SomiyaColatosti 
+- Review and accept all UI component pull requests
+
+**Issues:**
+- [#57](https://github.com/MeMantraa/MeMantra/issues/57)
+- [#282](https://github.com/MeMantraa/MeMantra/commit/96bce8317d538cd17f833425a3ce8d444397dcd7)
+
+
+**Commits:**
+- [93b585f](https://github.com/MeMantraa/MeMantra/commit/93b585fbc46f1e58d17f8387e168ea3c28a19327)
+- [bbc5581](https://github.com/MeMantraa/MeMantra/commit/bbc5581b296b5c73aa5ed4cbb2f4122204abd4b0)
+- [ae70c53](https://github.com/MeMantraa/MeMantra/commit/ae70c53934781fa8c393fe216bb00c86548daebc)
+- [b7c3908](https://github.com/MeMantraa/MeMantra/commit/b7c390884e82cc7e853c946b87ec9835e228d4be)
+- [76380e0](https://github.com/MeMantraa/MeMantra/commit/76380e046290c689d9007612912b4d0b5e67e7a2 )
+- [e3c1480](https://github.com/MeMantraa/MeMantra/commit/e3c1480a162cc1b22a5563bf93e046b64b01e19b)
+- [c6f10d2](https://github.com/MeMantraa/MeMantra/commit/c6f10d2d2b6297de414c9e3f5a54033cbc8909dd)
+- [8af56f6](https://github.com/MeMantraa/MeMantra/commit/8af56f6d0f08bdf86f689e94f880d2261a6f560a)
+- [6d0539a](https://github.com/MeMantraa/MeMantra/commit/6d0539a41ffafcd3dbcf14c37702e214c2d83684)
+- [ea8095b](https://github.com/MeMantraa/MeMantra/commit/ea8095b8466183785bbb2f55ea54d23c093bf326)
+- [400e28b](https://github.com/MeMantraa/MeMantra/commit/400e28b8685eec3f630682e8d1c0801d2b2a25d9)
+- [96bce83](https://github.com/MeMantraa/MeMantra/commit/96bce8317d538cd17f833425a3ce8d444397dcd7)
+***
+
 ## Iteration 4 (Release 1)
 (same structure)
 
