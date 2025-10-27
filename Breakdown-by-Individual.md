@@ -403,7 +403,7 @@ Commits
 
 ---
 
-## Iteration 3 (Release 1)
+## Iteration 3
 
 ### @SomiyaColatosti
 - Implemented contextTheme so that it will be easy to change themes in the future
@@ -442,7 +442,7 @@ Commits
 - [997cd19](https://github.com/MeMantraa/MeMantra/commit/997cd19cb51a6a8ba9921aaa7c5fadf6ecbefa9a)
 ***
 
-## Iteration 4
+## Iteration 4 (Release 1)
 (same structure)
 
 ---
