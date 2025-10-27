@@ -468,6 +468,37 @@ Commits
 - [96bce83](https://github.com/MeMantraa/MeMantra/commit/96bce8317d538cd17f833425a3ce8d444397dcd7)
 ***
 
+### @MCSTEVE1000
+- Added unit tests for backend and frontend components
+- Added redirection from login to homescreen
+- Fixed backend routing
+
+
+**Issues:**
+
+- [#277](https://github.com/MeMantraa/MeMantra/issues/277)
+- [#295](https://github.com/MeMantraa/MeMantra/issues/295)
+- [#295](https://github.com/MeMantraa/MeMantra/issues/291)
+
+**Commits:** [PR#296](https://github.com/MeMantraa/MeMantra/pull/296)
+[PR#291](https://github.com/MeMantraa/MeMantra/pull/291)
+- [021f098](https://github.com/MeMantraa/MeMantra/commit/021f0986daae78eb5343a9e4b0646d38eabb7932)
+- [9641198](https://github.com/MeMantraa/MeMantra/commit/9641198a0a9942f94a803b7e28b06c9108b745a0)
+- [27bf67f](https://github.com/MeMantraa/MeMantra/commit/27bf67faf7c1a86de7beb00ca29ac7f8410a9a10)
+- [65af214](https://github.com/MeMantraa/MeMantra/commit/65af21482c26e9ec9bde0bf9542363f65297e0b6)
+- [5b173aa](https://github.com/MeMantraa/MeMantra/commit/5b173aa5b537b876c0923483046e4347a67c1141)
+- [1c921d8](https://github.com/MeMantraa/MeMantra/commit/1c921d84ef2205ff69825fbe8136c2895a719652)
+- [185cd26](https://github.com/MeMantraa/MeMantra/commit/185cd2656f99a71128bc9ee76f356cbbfef48592)
+- [82c87a6](https://github.com/MeMantraa/MeMantra/commit/82c87a644cc8397d81e517f35a17ddc84a5e860e)
+- [5155bf1](https://github.com/MeMantraa/MeMantra/pull/296/commits/5155bf1e056a3517d49a00a2c0d8c683df1fdff2)
+- [cbfdee4](https://github.com/MeMantraa/MeMantra/pull/296/commits/cbfdee4d4af26dc067c43256792ddb01e38d0dae)
+- [c4f20ee](https://github.com/MeMantraa/MeMantra/pull/296/commits/c4f20eef5406f0dcb1f2b6d498d58b8d49b110b8)
+- [148455c](https://github.com/MeMantraa/MeMantra/pull/296/commits/148455ccc79b8ebda38a290fe96bc57456dd7540)
+- [b38db3c](https://github.com/MeMantraa/MeMantra/pull/296/commits/b38db3c9e1b446eba473ca8963707f245878e8d4)
+- [d4f3494](https://github.com/MeMantraa/MeMantra/pull/296/commits/d4f3494a9cd9bf4a62bf4d01f43727159e55e9a9)
+- [36acb9e](https://github.com/MeMantraa/MeMantra/pull/296/commits/36acb9ec94fb7f96bfadb3657d80ca1d74b49c71)
+***
+
 ## Iteration 4 (Release 1)
 (same structure)
 
