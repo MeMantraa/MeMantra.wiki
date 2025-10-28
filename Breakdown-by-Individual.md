@@ -529,7 +529,7 @@ Commits
 - Fixed above bug
 
 **Issues:** 
-[#284](https://github.com/MeMantraa/MeMantra/issues/284)
+- [#284](https://github.com/MeMantraa/MeMantra/issues/284)
 
 **Commits:**
 - [b3ccdd2](https://github.com/MeMantraa/MeMantra/pull/273/commits/b3ccdd2b1184a68843af85222386070764d4b7f3)
