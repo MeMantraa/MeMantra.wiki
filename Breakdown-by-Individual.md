@@ -542,7 +542,7 @@ Commits
 - Conducted weekly meetings, coordination and overseeing achievement of tasks 
 
 **Issues:**
-- #299
+- #299 - https://github.com/MeMantraa/MeMantra/issues/299
 
 **Commits / PR:**
 - PR#300 — https://github.com/MeMantraa/MeMantra/pull/300
