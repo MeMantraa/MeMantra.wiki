@@ -516,7 +516,7 @@ Commits
 - Tried to resolve dependencies for my specific windows environment, continuously running into Husky and Post-install script errors when pnpm i is run.
 
 **Issues:**
-- [#271](https://github.com/MeMantraa/MeMantra/issues/271)
+- [#26](https://github.com/MeMantraa/MeMantra/issues/26)
 
 **Commits:**
 - [f4d4adc](https://github.com/MeMantraa/MeMantra/pull/298/commits/f4d4adca26a4597d2ac83cc6800387f50f0d992e)
