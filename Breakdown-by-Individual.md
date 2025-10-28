@@ -548,6 +548,20 @@ Commits
 - PR#300 — https://github.com/MeMantraa/MeMantra/pull/300
 
 
+### @mcndl13
+- Reviewed many of the PR's for sprint 3
+- Enhanced Testing Coverage:
+  * Added Tests for existing components
+  * Added Tests for services
+- Helped trouble bugs and issues people had with their respective tasks (e.g. Phil with Docker, Mohammed with Testing Frontend/Backend)
+
+Issues:
+- https://github.com/MeMantraa/MeMantra/issues/283
+
+Commits
+- [Iteration 3 commits (till oct 27th)](https://github.com/MeMantraa/MeMantra/commits/main/?author=mcndl13&since=2025-10-14&until=2025-10-27)
+
+
 ## Iteration 4 (Release 1)
 (same structure)
 
