@@ -535,6 +535,17 @@ Commits
 - [b3ccdd2](https://github.com/MeMantraa/MeMantra/pull/273/commits/b3ccdd2b1184a68843af85222386070764d4b7f3)
 
 ***
+@YFrancis10
+
+- Implemented global **Liked Mantras** state 
+- Created **LikedScreen** and wired it into bottom tabs (`screens/likedScreen.tsx`, `components/bottomTabNavigator.tsx`)
+- Conducted weekly meetings, coordination and overseeing achievement of tasks 
+
+**Issues:**
+- #299
+
+**Commits / PR:**
+- PR#300 — https://github.com/MeMantraa/MeMantra/pull/300
 
 
 ## Iteration 4 (Release 1)
