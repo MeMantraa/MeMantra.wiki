@@ -512,6 +512,19 @@ Commits
 - [65d0d66](https://github.com/MeMantraa/MeMantra/commit/65d0d66d3f52abf415882b2e9eef5f6e8288f5d3)
 
 ***
+
+### @Cheese5teak
+- Continued docker setup implementation, current issue: docker compose up -d uses up a huge amount of local space.
+- Tried to resolve dependencies for my specific windows environment, continuously running into Husky and Post-install script errors when pnpm i is run.
+
+**Issues:**
+- [#271](https://github.com/MeMantraa/MeMantra/issues/271)
+
+**Commits:**
+- [f4d4adc](https://github.com/MeMantraa/MeMantra/pull/298/commits/f4d4adca26a4597d2ac83cc6800387f50f0d992e)
+- [a210dbe](https://github.com/MeMantraa/MeMantra/pull/298/commits/a210dbe72229bc0163dc1829ce08e4721977cccd)
+- [b3f8eeb](https://github.com/MeMantraa/MeMantra/pull/298/commits/b3f8eeb345ca434e6b52360d7f4b94b42627d597)
+
 ## Iteration 4 (Release 1)
 (same structure)
 
