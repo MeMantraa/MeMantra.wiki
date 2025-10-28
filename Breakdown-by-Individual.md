@@ -498,7 +498,20 @@ Commits
 - [d4f3494](https://github.com/MeMantraa/MeMantra/pull/296/commits/d4f3494a9cd9bf4a62bf4d01f43727159e55e9a9)
 - [36acb9e](https://github.com/MeMantraa/MeMantra/pull/296/commits/36acb9ec94fb7f96bfadb3657d80ca1d74b49c71)
 ***
+### @11aman11
+- Implemented Like, Collection, and Category models with functions using Kysely ORM
+- Started developing database seed scripts to populate mantras and categories
+- Working alongside teammate @nicpuertas on corresponding endpoints and Kysely functions
 
+**Issues:**
+- [#271](https://github.com/MeMantraa/MeMantra/issues/271)
+
+**Commits:**
+- [3ddb64b](https://github.com/MeMantraa/MeMantra/commit/3ddb64bc75e11414d655cbec60ab656d7bce17ca)
+- [62bd35a](https://github.com/MeMantraa/MeMantra/commit/62bd35abe3ab7d22b9a04bddd2fe3877fcd543c4)
+- [65d0d66](https://github.com/MeMantraa/MeMantra/commit/65d0d66d3f52abf415882b2e9eef5f6e8288f5d3)
+
+***
 ## Iteration 4 (Release 1)
 (same structure)
 
