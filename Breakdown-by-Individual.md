@@ -562,6 +562,8 @@ Issues:
 
 Commits
 - [Iteration 3 commits (till oct 27th)](https://github.com/MeMantraa/MeMantra/commits/main/?author=mcndl13&since=2025-10-14&until=2025-10-27)
+- https://github.com/MeMantraa/MeMantra/pull/298/commits/698e612dfd6fd12c05fdcead35c31556f6e9dd4a
+- 
 
 
 ## Iteration 4 (Release 1)
