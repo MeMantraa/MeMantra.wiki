@@ -401,8 +401,6 @@ Commits
 
 ***
 
----
-
 ## Iteration 3
 
 ### @SomiyaColatosti
@@ -524,6 +522,20 @@ Commits
 - [f4d4adc](https://github.com/MeMantraa/MeMantra/pull/298/commits/f4d4adca26a4597d2ac83cc6800387f50f0d992e)
 - [a210dbe](https://github.com/MeMantraa/MeMantra/pull/298/commits/a210dbe72229bc0163dc1829ce08e4721977cccd)
 - [b3f8eeb](https://github.com/MeMantraa/MeMantra/pull/298/commits/b3f8eeb345ca434e6b52360d7f4b94b42627d597)
+
+***
+### @omar-haha
+- Created issue for bug originating from [#269](https://github.com/MeMantraa/MeMantra/pull/269)
+- Fixed above bug
+
+**Issues:** 
+[#284](https://github.com/MeMantraa/MeMantra/issues/284)
+
+**Commits:**
+- [b3ccdd2](https://github.com/MeMantraa/MeMantra/pull/273/commits/b3ccdd2b1184a68843af85222386070764d4b7f3)
+
+***
+
 
 ## Iteration 4 (Release 1)
 (same structure)
