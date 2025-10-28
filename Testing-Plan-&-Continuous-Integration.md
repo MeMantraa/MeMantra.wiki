@@ -72,3 +72,8 @@ The workflow fails immediately if any stage fails (lint errors, type errors, or 
 This ensures that only code that passes **lint, typecheck, tests, and build** can be merged into `main`.
 
 
+
+### Iteration 3
+- We had struggles with increasing the coverage after setting the quality gate tin sonarqube as the sonarqube config and jest config were conflicting
+
+
