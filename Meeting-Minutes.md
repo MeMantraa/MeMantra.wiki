@@ -221,4 +221,35 @@ Harun Slahaldin Omar 40250981
 - [ ] Build onboarding flow: mood prompt + trigger-warning preferences  
 - [ ] Implement search with autocomplete & suggestions (by emotion/state/tag)  
 - [ ] Update recommendation logic to use likes, bookmarks, tags, and categories  
-- [ ] Plan user test comparing continuous vs paginated scrolling  
+- [ ] Plan user test comparing continuous vs paginated scrolling 
+
+## 2025-10-15 — Team Meeting
+
+**Attendance:**  
+Youssef Francis 40246559 — [https://github.com/YFrancis10](https://github.com/YFrancis10)  
+Steven Gourgy 40213440 — [https://github.com/MCSTEVE1000](https://github.com/MCSTEVE1000)  
+Mouhamed Kairson Coundoul 40248237 — [https://github.com/mcndl13](https://github.com/mcndl13)  
+Somiya Amoroso-Colatosti 40190025 — [https://github.com/somiyaC](https://github.com/somiyaC)  
+Sonia Marrocco 40250575 — [https://github.com/SoniaMarrocco](https://github.com/SoniaMarrocco)  
+Aman Singh 40190387 — [https://github.com/11aman11](https://github.com/11aman11)  
+Mohamed Gueye 40247476 — [https://github.com/MomoG221](https://github.com/MomoG221)  
+Valentin Gornostaev 40211600 — [https://github.com/valentino514](https://github.com/valentino514)  
+Harun Slahaldin Omar 40250981  
+Nicolas Puertas 40226395  
+
+**Absent:** Alexandre, Philippe  
+**Note taker:** Youssef Francis  
+
+### Notes
+- Feedback from iteration 2: things went well overall, but communication between backend and frontend teams needs improvement.  
+- Task division is good; smaller pair-programming teams are effective.  
+- Some members have fewer tasks — they can reach out to the team leader or join other teams with larger workloads.  
+- Once Docker is fully set up, the backend team will be able to implement much more functionality.  
+
+### Action Items
+- [ ] Set plan for iteration 3.  
+- [ ] Discuss backend and frontend tasks/subtasks for the next iteration.  
+- [ ] Continue documenting progress regularly.  
+- [ ] Prioritize Docker setup as **high** for iteration 3.  
+- [ ] Focus on UI advancements.  
+
