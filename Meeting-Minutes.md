@@ -75,7 +75,7 @@ Valentin Gornostaev 40211600
 **Absent:** –  
 **Note taker:** Mouhamed Kairson Coundoul  
 
-### Notes
+**Notes:**
 - Simple Mockup in Figma assigned to Sonia, Somiya, and Nic.  
 - Tech stack selected: React Native, NodeJS, PostgreSQL/MongoDB, Docker.  
 - Expand features into epics (Mouhamed).  
@@ -92,7 +92,7 @@ Valentin Gornostaev 40211600
   - Valentin: Backend & Diagrams.  
   - Omar: Frontend & Testing.  
 
-### Action Items
+**Action Items:**
 - [ ] Build mockups in Figma.  
 - [ ] Define epics and backlog.  
 - [ ] Assign development tasks.  
