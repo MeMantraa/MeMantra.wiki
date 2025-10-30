@@ -1,5 +1,3 @@
-# Meeting Minutes - Sprint 1
-
 ## 2025-09-03
 **Attendance:**  
 Youssef Francis 40246559  
