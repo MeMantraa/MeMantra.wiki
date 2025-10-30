@@ -114,7 +114,7 @@ Harun Slahaldin Omar 40250981
 **Absent:** –  
 **Note taker:** Sonia Marrocco  
 
-### Notes
+**Notes:**
 - Stakeholder feedback:  
   - Cognitive reasoning behind mantras, pyramid analogy, triggers.  
   - User interface: swipe-up, Instagram feed-style, side swipes, calm blue/yellow theme.  
@@ -124,7 +124,7 @@ Harun Slahaldin Omar 40250981
   - Importance of push notifications and widget support.  
 - Competitor analysis: Liked customization in “I Am Daily Affirmations.”  
 
-### Action Items
+**Action Items:**
 - [ ] Gather and document stakeholder views.  
 - [ ] Create design mockups and Figma prototype.  
 - [ ] Split wiki and documentation tasks.  
