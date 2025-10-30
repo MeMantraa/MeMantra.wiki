@@ -1,6 +1,6 @@
-# Meeting Minutes
+# Iteration 1
 
-## 2025-09-03
+## Meeting 1 - 2025-09-03
 **Attendance:**  
 Youssef Francis 40246559  
 Steven Gourgy 40213440  
@@ -16,7 +16,7 @@ Valentin Gornostaev 40211600
 **Absent:** –  
 **Note taker:** Youssef Francis  
 
-### Notes
+**Notes:**
 - Proposal to be finished by Sunday 7th.  
 - Idea picked: Social Media for Concordia.  
 - Ideas pitched:  
@@ -24,13 +24,13 @@ Valentin Gornostaev 40211600
   - Social Media for University (buy/sell textbooks, merch, rent, clubs, associations, events with calendar).  
   - Event Manager (see nearby events, connect with others to attend).  
 
-### Action Items
+**Action Items:**
 - [ ] Decide on the final project idea.  
 - [ ] Start drafting the proposal.  
 - [ ] Split proposal tasks among team members.  
 
 
-## 2025-09-09
+## Meeting 2 - 2025-09-09
 **Attendance:**  
 Youssef Francis  
 Steven Gourgy 40213440  
@@ -47,19 +47,19 @@ Harun Slahaldin Omar 40250981
 **Absent:** –  
 **Note taker:** Mouhamed Kairson Coundoul  
 
-### Notes
+**Notes:**
 - Discussed submitting other ideas after first proposal rejection.  
 - Ideas pitched:  
   - Commuting/Carpool App (revisited).  
   - Marketplace for Concordia.  
   - TA AI Helper for in-class teacher support.  
 
-### Action Items
+**Action Items:**
 - [ ] Book meeting with professor to clarify expectations.  
 - [ ] Send emails to stakeholders (Ericson, MeMantra, others).  
 
 
-## 2025-09-17
+## Meeting 3 - 2025-09-17
 **Attendance:**  
 Youssef Francis  
 Steven Gourgy 40213440  
@@ -98,7 +98,7 @@ Valentin Gornostaev 40211600
 - [ ] Assign development tasks.  
 
 
-## 2025-09-24
+## Meeting 1 with Jamie - 2025-09-24
 **Attendance:**  
 Youssef Francis 40246559  
 Steven Gourgy 40213440  
@@ -129,7 +129,9 @@ Harun Slahaldin Omar 40250981
 - [ ] Create design mockups and Figma prototype.  
 - [ ] Split wiki and documentation tasks.  
 
-## 2025-09-03
+# Iteration 2
+
+## Meeting 1 - 2025-09-03
 **Attendance:**  
 Youssef Francis 40246559  
 Steven Gourgy 40213440  
@@ -146,7 +148,7 @@ Harun Slahaldin Omar 40250981
 **Absent:** –  
 **Note taker:** Youssef Francis  
 
-### Notes
+**Notes:**
 - Team role/setup overview:  
   - Valentin & Steven: DB setup with authentication (backend)  
   - Somiya & Sonia: Frontend signup/login  
@@ -165,7 +167,7 @@ Harun Slahaldin Omar 40250981
   - Define coding plan for the coming week  
   - Identify issues to implement for next sprint  
 
-### Action Items
+**Action Items:**
 - [ ] Stand up DB with authentication enabled  
 - [ ] Implement signup & login flows end-to-end (frontend ↔ backend ↔ DB)  
 - [ ] Create initial screens: Profile, Main Feed, Auth screens  
@@ -173,7 +175,7 @@ Harun Slahaldin Omar 40250981
 - [ ] Open and assign GitHub issues for next week’s deliverables  
 
 
-## 2025-10-08 — Meeting 2 with Jamie
+## Meeting 2 with Jamie - 2025-10-08 
 **Attendance:**  
 Youssef Francis 40246559  
 Steven Gourgy 40213440  
@@ -189,7 +191,7 @@ Harun Slahaldin Omar 40250981
 **Absent:** –  
 **Note taker:** Nicolas Puertas  
 
-### Notes
+**Notes:**
 - Visuals/branding: prefers neutral greens & blues; current yellow is acceptable  
 - Scrolling: leaning toward continuous; plan to test continuous vs paginated with users  
 - Core: **Categorization of mantras** is most important  
@@ -213,7 +215,7 @@ Harun Slahaldin Omar 40250981
   - Search by emotion and state of mind (e.g., confidence)  
   - Tags and categories feed into the recommendation algorithm; bookmarking/liking used in ranking  
 
-### Action Items
+**Action Items:**
 - [ ] Implement category & tag models (emotions, state of mind; keywords)  
 - [ ] Add Filter UI (global on continuous feed & in Library)  
 - [ ] Replace rating with like system; create separate Like and Bookmark tabs  
@@ -223,7 +225,9 @@ Harun Slahaldin Omar 40250981
 - [ ] Update recommendation logic to use likes, bookmarks, tags, and categories  
 - [ ] Plan user test comparing continuous vs paginated scrolling 
 
-## 2025-10-15 — Team Meeting
+# Iteration 3
+
+## Meeting 1 - 2025-10-15 
 
 **Attendance:**  
 Youssef Francis
@@ -240,13 +244,13 @@ Nicolas Puertas
 **Absent:** Alexandre, Philippe  
 **Note taker:** Youssef Francis  
 
-### Notes
+**Notes:**
 - Feedback from iteration 2: things went well overall, but communication between backend and frontend teams needs improvement.  
 - Task division is good; smaller pair-programming teams are effective.  
 - Some members have fewer tasks — they can reach out to the team leader or join other teams with larger workloads.  
 - Once Docker is fully set up, the backend team will be able to implement much more functionality.  
 
-### Action Items
+**Action Items:**
 - [ ] Set plan for iteration 3.  
 - [ ] Discuss backend and frontend tasks/subtasks for the next iteration.  
 - [ ] Continue documenting progress regularly.  
