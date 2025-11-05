@@ -7,7 +7,7 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 
 ## Iteration 1
 
-| **Member** | **Contributions / Description** | **Issues** | **Commits / Links** |
+| **Member** | **Contributions / Description** | **Issues** | **Commits** |
 |-------------|---------------------------------|-------------|----------------------|
 | **@YFrancis10** | - Led the project as team leader, coordinating team activities, meetings and deliverables.<br>- Set up the Wiki.<br>- Managed and documented meeting minutes for the team.<br>- Set up the deployment frameworks and ensured infrastructure readiness for the project.<br>- Took care of the legal documentation with the stakeholder.<br>- Did deployment infrastructure. Issue [#24](https://github.com/YFrancis10/MeMantra/issues/24) (“Design Deployment Plan and Infrastructure”). | [#24: Design Deployment Plan and Infrastructure](https://github.com/YFrancis10/MeMantra/issues/24) | [a05d48e](https://github.com/YFrancis10/MeMantra/commit/a05d48ec553536a61d06e91ed55763d5f3ac2978)<br>[18b7cc2](https://github.com/YFrancis10/MeMantra/commit/18b7cc24645432da1bed19173d0a278852e25f8b)<br>[e4d232b](https://github.com/YFrancis10/MeMantra/commit/e4d232b15ef5e99e9215dc5e6eae905e9d31eaa2)<br>[8cbb31e](https://github.com/YFrancis10/MeMantra/commit/8cbb31e39db2d983d6d7808533523cb03a065c17)<br>[aea721e](https://github.com/YFrancis10/MeMantra/commit/aea721ea067a44437d1dc724970a2ccb02649acd)<br>[87232cd](https://github.com/YFrancis10/MeMantra/commit/87232cd550b1c569ebeffeec5d352be46f6db1fc)<br>[f11ce9d](https://github.com/YFrancis10/MeMantra/commit/f11ce9db2402fc59f4733811d16b98da73515098)<br>[f8537ae](https://github.com/YFrancis10/MeMantra/commit/f8537ae4c6c43e384d6ffc5f440be7dae6bbd29b)<br>[1fbba47](https://github.com/YFrancis10/MeMantra/commit/1fbba47cb62e96070a16b71caaf17eb6a9455f50)<br>[0bec663](https://github.com/YFrancis10/MeMantra/commit/0bec66344b5da4e93517330702c8204681a7f8fd)<br>[2fe627b](https://github.com/YFrancis10/MeMantra/commit/2fe627b54b4c4f7929c6b9934fbac33deeecbb93)<br>[2b39b0c](https://github.com/YFrancis10/MeMantra/commit/2b39b0c392c905284a9f9e142c68aff7892a3eb7)<br>[69dffc0](https://github.com/YFrancis10/MeMantra/commit/69dffc096163931ffa7f6a8e6a7dea193692c085) |
 | **@MCSTEVE1000** | - Created the initial architecture diagram with an initial data flow [Doc](https://github.com/YFrancis10/MeMantra/wiki/Overall-Architecture-%26-Class-Diagrams) | [#21: Construct an Architecture diagram](https://github.com/YFrancis10/MeMantra/issues/21) | [24b0bdc](https://github.com/YFrancis10/MeMantra/commit/24b0bdc4ba2e8d5130a0333abc4a03261c62fb18)<br>[9b2cd2f](https://github.com/YFrancis10/MeMantra/commit/9b2cd2f36b0f1e94e3d1e354f150b3b87268900c)<br>[b3f194d](https://github.com/YFrancis10/MeMantra/commit/b3f194dc89544c72e4fc284c8d46c75fca1a50d0) |
@@ -25,7 +25,7 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 
 ## Iteration 2
 
-| **Member** | **Contributions / Description** | **Issues** | **Commits / Links** |
+| **Member** | **Contributions / Description** | **Issues** | **Commits** |
 |-------------|---------------------------------|-------------|----------------------|
 | **@nicpuertas** | - Discussed important features and suggested critical changes to the app with the stakeholder<br>- Took stakeholder meeting minute notes<br>- Reviewed PRs with comments and possible changes<br>- Set up and organized all Github user stories and sub-issues, with description and labels.<br>- Established priority setup issues for the project as well as critical priority issues.<br>- Discussed, planned, and reviewed database diagram and schema<br>- Made a PR setting up the backend server, security tools, and unit tests with an accompanying readme and following the established monorepo architecture | [#267](https://github.com/YFrancis10/MeMantra/issues/267)<br>[#268](https://github.com/YFrancis10/MeMantra/issues/268)<br>[#270](https://github.com/YFrancis10/MeMantra/issues/270)<br>[PR #269](https://github.com/MeMantraa/MeMantra/pull/269) | [ca75f26](https://github.com/YFrancis10/MeMantra/commit/ca75f262a683db0668ea7415856bd33ad72b5ddf)<br>[92a7726](https://github.com/YFrancis10/MeMantra/commit/92a7726867893f6324475ede0083b2395b6e290d)<br>[abeb09c](https://github.com/YFrancis10/MeMantra/commit/abeb09c4e4327106349b8ce4da07622d5f10f0ce)<br>[b218a85](https://github.com/YFrancis10/MeMantra/commit/b218a85f962970e6d3947c6e481ea41958476bef)<br>[24eba98](https://github.com/YFrancis10/MeMantra/commit/24eba98617b8f733c8dca8f69f182d9337020052)<br>[95017c7](https://github.com/YFrancis10/MeMantra/commit/95017c70dbedb8ba5ca4ab202fee8eb453d0a678)<br>[1d56a6d](https://github.com/YFrancis10/MeMantra/commit/1d56a6d1527a2e7d8c037b4471f60af07aefb936)<br>[9d489c9](https://github.com/YFrancis10/MeMantra/commit/9d489c945834e18b06595667a87583b8260cbe65)<br>[7555b09](https://github.com/YFrancis10/MeMantra/commit/7555b09b076937e1c55e7574fd8b5237adbcb22c) |
 | **@SomiyaColatosti** | - Worked on colour scheme in Figma [Figma Board](https://www.figma.com/design/MKmunYJjd3tyU4pzGbL3El/Me-Mantra---Mockup?node-id=2432-32&t=f3BjmwXk8zkcbWPG-1)<br>- Worked on Logo in Figma<br>- Brainstormed different app flows and UI<br>- Worked on different prototypes in Figma<br>- Implemented UI for Log in and Sign up<br>- Implemented UI for google Log in and Sign up<br>- Reviewed PRs with comments and possible changes and merged them if checks passed<br>- Worked with @SoniaMarrocco on fixing a bug (issue #262) | [#2](https://github.com/YFrancis10/MeMantra/issues/2)<br>[#16](https://github.com/YFrancis10/MeMantra/issues/16)<br>[#262](https://github.com/YFrancis10/MeMantra/issues/262) | [47eae97](https://github.com/YFrancis10/MeMantra/commit/47eae97d072dc0df891d726424a25278b3699d6e)<br>[cd69d23](https://github.com/YFrancis10/MeMantra/commit/cd69d23c1ca53cc8a33634cd391c5177ebbda640)<br>[7c1c771](https://github.com/YFrancis10/MeMantra/commit/7c1c771f3e5e14d536922971b55397233c8d0ced)<br>[0dd3b62](https://github.com/YFrancis10/MeMantra/commit/0dd3b62b213f7cd8ca9ad5442c7d394d9e4b3ecb)<br>[4ae2a4c](https://github.com/YFrancis10/MeMantra/commit/4ae2a4c6cd15d6af19b64dcc2dc6b3b61e617fcf)<br>[04d9f71](https://github.com/YFrancis10/MeMantra/commit/04d9f71296675f2cf1bd8b3a0ed466dd0fefa9a3) |
@@ -43,7 +43,7 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 
 ## Iteration 3
 
-| **Member** | **Contributions / Description** | **Issues** | **Commits / Links** |
+| **Member** | **Contributions / Description** | **Issues** | **Commits** |
 |-------------|---------------------------------|-------------|----------------------|
 | **@SomiyaColatosti** | - Implemented contextTheme so that it will be easy to change themes in the future<br>- Implemented a themes file and added the default theme so that themes are more maintainable and will be used via contextTheme<br>- Created reusable components "like" and "save" to increase code readability and usability<br>- Refactored @soniaMarracco carousel page to incorporate and use the reusable "like" and "save" buttons<br>- Discussed app flow with @soniaMarracco<br>- Reviewed and merged other team members PRs | [#281](https://github.com/YFrancis10/MeMantra/issues/281)<br>[#287](https://github.com/YFrancis10/MeMantra/issues/287)<br>[#242](https://github.com/YFrancis10/MeMantra/issues/242) | [488f4c9](https://github.com/MeMantraa/MeMantra/commit/488f4c942c42960c951f91389c85522da804993f)<br>[b572b06](https://github.com/MeMantraa/MeMantra/commit/b572b0673b39c9b28ffc2d9b28c22c83cae80401)<br>[d94d1a8](https://github.com/MeMantraa/MeMantra/commit/d94d1a822a4cfa12c6035f6e30930d364083233b)<br>[0634c82](https://github.com/MeMantraa/MeMantra/commit/0634c82022c0e329081274082d18c5ba663cbbc1)<br>[514150e](https://github.com/MeMantraa/MeMantra/commit/514150ee1e4072d8539d263bf2963af5aa2abe49)<br>[d8bb307](https://github.com/MeMantraa/MeMantra/commit/d8bb3070492b9d33b1d2e600714d3db105f67763)<br>[ad00b26](https://github.com/MeMantraa/MeMantra/commit/ad00b267b338c1d4901c150664d17a4459d64299) |
 | **@nicpuertas** | - Implemented basic Kysely ORM setup<br>- Added and improved on RESTful API endpoints<br>- Added on to backend project tools setup to follow project flow | [#240](https://github.com/MeMantraa/MeMantra/issues/240)<br>[#271](https://github.com/MeMantraa/MeMantra/issues/271) | [3f8b481](https://github.com/MeMantraa/MeMantra/commit/3f8b48181cd871e80b4fb52e0495dd32f6f6bbbc)<br>[997cd19](https://github.com/MeMantraa/MeMantra/commit/997cd19cb51a6a8ba9921aaa7c5fadf6ecbefa9a) |
@@ -60,7 +60,7 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 
 ## Iteration 4 (Release 1)
 
-| **Member** | **Contributions / Description** | **Issues** | **Commits / Links** |
+| **Member** | **Contributions / Description** | **Issues** | **Commits** |
 |------------|---------------------------------|------------|-------------------|
 | **@SomiyaColatosti** |  |  |  |
 | **@nicpuertas** |  |  |  |
@@ -78,7 +78,7 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 
 ## Iteration 5
 
-| **Member** | **Contributions / Description** | **Issues** | **Commits / Links** |
+| **Member** | **Contributions / Description** | **Issues** | **Commits** |
 |------------|---------------------------------|------------|-------------------|
 | **@SomiyaColatosti** |  |  |  |
 | **@nicpuertas** |  |  |  |
@@ -96,7 +96,7 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 
 ## Iteration 6
 
-| **Member** | **Contributions / Description** | **Issues** | **Commits / Links** |
+| **Member** | **Contributions / Description** | **Issues** | **Commits** |
 |------------|---------------------------------|------------|-------------------|
 | **@SomiyaColatosti** |  |  |  |
 | **@nicpuertas** |  |  |  |
@@ -114,7 +114,7 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 
 ## Iteration 7
 
-| **Member** | **Contributions / Description** | **Issues** | **Commits / Links** |
+| **Member** | **Contributions / Description** | **Issues** | **Commits** |
 |------------|---------------------------------|------------|-------------------|
 | **@SomiyaColatosti** |  |  |  |
 | **@nicpuertas** |  |  |  |
