@@ -41,7 +41,25 @@ The right prototype demonstrates a card like approach to the home mantra feed.
 </p>
 
 
-## Iteration 3 (Release 1)
-### Designs
+## Iteration 3 & 4 (Release 1)
+### Designs:
+During these iteration, our primary focus was on solidifying the core design of the MeMantra app. We collaborated with our stakeholder to finalize the main color palette, typography, and reusable UI components
+The finalized color scheme reinforces the app’s calming and motivational tone, while the selected font promotes legibility and elegance aswell. Below are screenshots of typography, components so far, and color theme:
+
+<p align="center">
+<img width="500" alt="Screenshot 2025-11-06 at 12 43 42 PM" src="https://github.com/user-attachments/assets/c4d80ef7-017b-48e6-b8cb-d88d20c3a77b" />
+<img width="500" alt="Screenshot 2025-11-06 at 12 45 06 PM" src="https://github.com/user-attachments/assets/2e9a3541-5063-40f5-b4df-7939c63fc531" />
+</p>
+
+Iteration 4 also introduced a splash screen shown on app launch. The goal is to reinforce MeMantra’s brand identity and create a smooth transition into the app.
+<p align="center">
+<img src="https://github.com/user-attachments/assets/447ddaf7-9e32-409b-a3c3-cd9d2faa16f9" alt="splashscreen" width="200" />
+</p>
+
 ### Mockups
+This section presents the updated mockups and screen designs developed for Release 1. It showcases how the finalized fonts, colors, and components have been applied across the main user flows. 
+<p align="center">
+<img width="700"  alt="Screenshot 2025-11-08 at 3 28 53 PM" src="https://github.com/user-attachments/assets/be91cd02-b63f-41b8-9021-af5ebe8055e3" />
+
+</p>
 .......
