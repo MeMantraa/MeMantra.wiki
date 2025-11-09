@@ -1,7 +1,5 @@
 # Iteration & Release Notes
 
-This page summarizes each iteration and links to demo videos, releases, and related documentation.
-
 ---
 
 ## Iteration 1
@@ -40,6 +38,7 @@ See also:
 - [[Velocity & Contractor Estimate#Iteration-2]]
 - [[Retrospective#Iteration-2]]
 - [[Breakdown by Individual#Iteration-2]]
+
 ---
 
 ## Iteration 3 
@@ -59,6 +58,8 @@ See also:
 - [[Velocity & Contractor Estimate#Iteration-3]]
 - [[Retrospective#Iteration-3]]
 - [[Breakdown by Individual#Iteration-3]]
+
+---
 
 ## Iteration 4 (Release 1)
 - **Tag:** `Iteration4`
