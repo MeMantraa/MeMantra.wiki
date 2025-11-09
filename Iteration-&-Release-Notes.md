@@ -20,7 +20,7 @@ See also:
 ---
 
 ## Iteration 2
-- **Tag:** `Iteration2`
+- **Tag:** `iteration2`
 - **Release Link:** [Iteration 2 Release](https://github.com/MeMantraa/MeMantra/releases/tag/iteration2)
 - Milestone: [Iteration 2 Milestone](https://github.com/MeMantraa/MeMantra/milestone/2)
 - **Highlights:**  
@@ -45,4 +45,18 @@ See also:
 - [[Velocity & Contractor Estimate#Iteration-3]]
 - [[Retrospective#Iteration-3]]
 - [[Breakdown by Individual#Iteration-3]]
+
+## Iteration 4 (Release 1)
+- **Tag:** `Iteration4`
+- **Release Tag Link:** [Iteration 4 Release](https://github.com/MeMantraa/MeMantra/releases/tag/Iteration4)
+- Milestone: [Iteration 4 Milestone](https://github.com/MeMantraa/MeMantra/milestone/4)
+- **Highlights:**  
+  - <bullet points of key completed features>  
+
+See also:
+- [[Overall Summary#Iteration-4]]
+- [[Velocity & Contractor Estimate#Iteration-4]]
+- [[Retrospective#Iteration-4]]
+- [[Breakdown by Individual#Iteration-4]]
+
 
