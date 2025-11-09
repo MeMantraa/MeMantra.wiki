@@ -1,7 +1,7 @@
 # Risks
 
 
-## Top Risks
+## Top Risks and Societal Risks
 - Risk 1: Quality of CBT Content
 
   If CBT principles behind the mantras are oversimplified or too shallow, users will not use the app nor find it beneficial over competitor applications. 
@@ -19,7 +19,6 @@ User stories were prioritized to make sure each mantra includes CBT based explan
   
   Mitigation: The recommendation system combines user likes/scores with genre/category tags. This provides basic personalization while promoting related categories to the users, while preventing repetition.
 
-  Mitigation: 
 ## Fatal Risks
 
 - Fatal Risk 1: No Demonstrable Differentiation
@@ -33,5 +32,14 @@ User stories were prioritized to make sure each mantra includes CBT based explan
 
    If user data such as preferences, saved/liked mantras, ratings, and user information are not properly secured, there a risk of breaches or data misuse. Privacy concerns or doubts could strongly impact user trust and adoption of the Memantra app for mental well being.
 
-   This fatal risk enforces secure authentication using encryption standards such as Jason Web Tokens (JWT) and HTTPS standards, and follow data protection guidelines. User sessions, accounts and saved data are stored securely, and personal inputs will be hashed or anonymized to maintain privacy.
+   This fatal risk will be added by enforcing secure authentication using encryption standards such as Jason Web Tokens (JWT) and HTTPS standards, and follow data protection guidelines. User sessions, accounts and saved data are stored securely, and personal inputs will be hashed or anonymized to maintain privacy.
 
+- Fatal Risk 3: Ethical Misinterpretation of CBT Content
+ 
+   Users may misinterpret or overgeneralize CBT principles, as a replacement for professional mental help resource or applying them without proper context. This can lead to misinformation, reinforcing unhelpful behaviours, or the app may lose credibility and risk ethical concerns in mental health advice.
+
+   This fatal risk will be addressed by displaying clear disclaimers in settings indicating that MeMantra is a self help educational tool, not a professional service. Potentially, links could also be included to mental health resources and/or hotlines. At minimum, a transparent disclaimer is necessary.
+
+
+
+   
