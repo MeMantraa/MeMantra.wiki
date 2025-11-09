@@ -32,5 +32,6 @@ User stories were prioritized to make sure each mantra includes CBT based explan
 - Fata Risk 2: Data Privacy and Security
 
    If user data such as preferences, saved/liked mantras, ratings, and user information are not properly secured, there a risk of breaches or data misuse. Privacy concerns or doubts could strongly impact user trust and adoption of the Memantra app for mental well being.
+
    This fatal risk enforces secure authentication using encryption standards such as Jason Web Tokens (JWT) and HTTPS standards, and follow data protection guidelines. User sessions, accounts and saved data are stored securely, and personal inputs will be hashed or anonymized to maintain privacy.
 
