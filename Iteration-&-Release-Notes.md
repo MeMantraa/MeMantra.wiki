@@ -9,7 +9,12 @@ This page summarizes each iteration and links to demo videos, releases, and rela
 - **Release Tag Link:** [Iteration 1 Release](https://github.com/MeMantraa/MeMantra/releases/tag/Iteration1)
 - Milestone: [Iteration 1 Milestone](https://github.com/MeMantraa/MeMantra/milestone/1)
 - **Highlights:**  
-  - <bullet points of key completed features>  
+   - Monorepo initialized with Expo app setup, organized folder structure, and Kysely ORM integration for database management.  
+   - CI/CD pipeline, linting, formatting, and Jest + Maestro testing frameworks  
+   - Core documentation completed: Class and architecture diagrams, deployment plan
+   - Early UX prototypes implemented: Initial mantra layouts and home page designs developed in Figma.
+   - Preparation for meeting stakeholder.
+
 
 See also:
 - [[Overall Summary#Iteration-1]]
@@ -24,8 +29,12 @@ See also:
 - **Release Link:** [Iteration 2 Release](https://github.com/MeMantraa/MeMantra/releases/tag/iteration2)
 - Milestone: [Iteration 2 Milestone](https://github.com/MeMantraa/MeMantra/milestone/2)
 - **Highlights:**  
-  - <bullet points of key completed features>   
-
+   - Login and signup features implemented for both frontend and backend.
+   - Continuously working on Docker setup.
+   - DevOps improvements made through Docker configuration, Sentry integration, and SonarQube fixes.  
+   - Integrate Nativewind styling
+   - New design prototypes and UI mockups discussed with the stakeholder for validation.  
+   - Architecture and team alignment improved, ensuring a clear plan for the next iteration.  
 See also:
 - [[Overall Summary#Iteration-2]]
 - [[Velocity & Contractor Estimate#Iteration-2]]
@@ -38,8 +47,13 @@ See also:
 - **Release Tag Link:** [Iteration 3 Release](https://github.com/MeMantraa/MeMantra/releases/tag/Iteration3)
 - Milestone: [Iteration 3 Milestone](https://github.com/MeMantraa/MeMantra/milestone/3)
 - **Highlights:**  
-  - <bullet points of key completed features>   
-
+   - Frontend of the mantra page implemented with linked login and signup navigation to the home screen.  
+   - Google authentication completed for both Android and iOS platforms.  
+   - Reusable color variables and component library.
+   - Bottom tab navigation added for smoother in-app navigation.  
+   - Improved unit test coverage and resolved SonarQube reporting issues.  
+   - UI and layout of mantra feed refined with swipe-based interactions.  
+   - Home page
 See also:
 - [[Overall Summary#Iteration-3]]
 - [[Velocity & Contractor Estimate#Iteration-3]]
@@ -51,7 +65,12 @@ See also:
 - **Release Tag Link:** [Iteration 4 Release](https://github.com/MeMantraa/MeMantra/releases/tag/Iteration4)
 - Milestone: [Iteration 4 Milestone](https://github.com/MeMantraa/MeMantra/milestone/4)
 - **Highlights:**  
-  - <bullet points of key completed features>  
+   - Shared hosted database set up with new schema, models, and RESTful API endpoints.  
+   - Docker configuration finalized.  
+   - Multiple reusable components added and improved through reuse and refactoring.  
+   - Splash screen implemented on app launch.  
+   - Backend refactored and extended with additional endpoints and testing coverage.  
+   - SonarQube issues resolved and test coverage increased across main branch.  
 
 See also:
 - [[Overall Summary#Iteration-4]]
