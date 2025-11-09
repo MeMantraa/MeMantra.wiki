@@ -10,16 +10,17 @@
 | Auth           | JWT + OAuth Library                                | Local auth + OAuth (Google/Apple).                                    |
 | Database       | PostgreSQL                                        | Relational DB for users, mantras, tags, ratings, collections.         |
 | ORM            | Kysely                                 | Lightweight and sql-based with type safety .                     |
-| Caching/Jobs   | Redis + BullMQ                                    | Queue management, caching, and scheduling notifications.              |
-| Storage        | MinIO                                             | S3-compatible object storage for user-uploaded images.                |
+| Caching/Jobs(*)   | Redis + BullMQ                                    | Queue management, caching, and scheduling notifications.              |
+| Storage(*)       | MinIO                                             | S3-compatible object storage for user-uploaded images.                |
 | Notifications  | APNs (Apple) & FCM (Google), Redis + BullMQ       | External push delivery (unavoidable); Redis handles scheduling logic. |
 | Analytics      | PostHog, Postgres event logging , Sentry                  | Engagement tracking + custom event logging table + error tracking.                     |
 | Quality        | SonarQube, ESLint, Prettier, Jest Coverage        | Code quality, linting, formatting, and test coverage.                 |
 | Security       | Helmet, CORS, express-rate-limit, Zod             | Security headers, rate limiting, input validation, OWASP checklist.   |
-| Monitoring     | Prometheus + Grafana                              | Metrics collection and dashboards for API performance and DB health.  |
+| Monitoring(*)     | Prometheus + Grafana                              | Metrics collection and dashboards for API performance and DB health.  |
 | CI/CD          | GitHub Actions                                    | Automated pipelines: lint → test → build → deploy.                    |
 | Infrastructure | Docker + Docker Compose, pgAdmin, GitHub Projects | Containerization, DB admin, and iteration planning.                   |
 
+(*) To be determined if needed
 
 ## Frontend (Mobile App)
 - **React Native + Expo (TypeScript)** – Cross-platform mobile framework.  
