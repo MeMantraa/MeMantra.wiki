@@ -1,10 +1,8 @@
 # Retrospective
 
-## Iteration 1
-# Retrospective – Iteration 1
 
-## Summary
-
+## Retrospective – Iteration 1
+[Reetro board - I1](https://www.reetro.app/board/68dadf1e4a67569b41b6799e/68dadf544a67569b41b67a4b)
 ### Start
 - **Be proactive** instead of waiting  
 - **Plan for the weeks ahead** (2 iterations in advance) 
@@ -24,9 +22,45 @@
 - Stay **proactive and complete documentation** 
 
 ## Retrospective – Iteration 2
-<img width="1424" height="674" alt="Screenshot 2025-10-13 at 9 19 43 PM" src="https://github.com/user-attachments/assets/b381460f-ca2e-4889-97ad-e6ea83673ec1" />
+[Reetro board - I2](https://www.reetro.app/board/68dadf1e4a67569b41b6799e/68ed8d55ad86780f20b6f654)
+### Start
+- Fix all CodeQL issues before merging any PRs
+- Go through documentation early to set up the environment and plan implementations collaboratively
+- Write clear commit messages that follow established naming conventions
+- Be proactive in taking on new issues and responsibilities
+- Reach out early when help is needed
+- Prepare for next iteration to ensure clear task ownership across all 11 team members
+- **Encourage more GitHub discussions**
+
+### Stop
+- Creating PRs without labels, reviewers, or milestones
+- Waiting until the last minute to document or address flagged issues
+
+### Continue
+- Ensure all PRs pass pipeline checks before merging
+- Keep each other updated with progress and blockers
+- Review PRs diligently and provide constructive feedback
+- Actively report bugs 
+- Comment progress regularly on the GitHub project board
+- Communicate between smaller subteams and share updates when tasks are complete
+- Update the group chat regularly to maintain visibility and coordination
 
 ---
 
 ## Iteration 3 (Release 1)
-(same format)
+[Reetro board - I3](https://www.reetro.app/board/68dadf1e4a67569b41b6799e/69001b27e6e24d1fa329f6a2)
+### Start
+- Improve coordination between front-end and back-end teams for smoother integration
+- Review open PRs earlier in the sprint to prevent last-minute pileups
+- Ensure all new PRs include test coverage for newly added code
+### Stop
+- Being unresponsive for long periods — maintain consistent communication with the team
+### Continue
+- Ensure all PRs pass pipeline checks before merging
+- Keep each other updated on work progress and blockers
+- Review PRs diligently and give clear, constructive feedback
+- Actively report bugs and assist with PR reviews
+- Comment progress on GitHub project board user stories
+- Communicate effectively across smaller teams and update when tasks are completed
+- Stay active on GitHub discussions through comments, @mentions, and descriptive PRs
+- Keep the group chat updated with story progress and sprint updates
