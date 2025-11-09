@@ -1,10 +1,20 @@
 # Overall Summary
 
 ## Iteration 1
-<Max 4 sentences: what you accomplished, key outcomes, impact.>
+Iteration 1 of MeMantra marks the foundation of our project, with a focus on establishing core documentation, initial UI/UX prototypes, and robust development workflows. The team has set up detailed setup guides and CI/CD pipelines, produced class diagrams and prototypes for the mantra card interface, and made key technical decisions such as switching to Kysely ORM. Early versions of the home page and card-based mantra layout have been implemented, and the repository is now well-organized for future development. This release lays the groundwork for rapid iteration and collaboration moving forward.
 
 ## Iteration 2
-<summary>
+In this iteration we implemented a backend and frontend for the login and signup feature. The database used is currently local to the user. Furthermore, there have been a lot of advancements in the docker setup as well as the testing and CI/CD pipeline. The mockups and prototyping of the UI has also been discussed with the stakeholder. Finally, there is a better understanding of the architecture and the plan moving forward.
 
-## Iteration 3 (Release 1)
-<summary>
+## Iteration 3 
+In this iteration, we implemented the frontend of the mantra page and linked the sign-up and login pages to the corresponding home page of the mantras. Additionally, we improved the application's coverage and completed the Google sign-up functionality.
+
+Recent updates included the addition of a bottom tab navigator, the creation of reusable colors, and fixes to routing issues. Google authentication for both Android and iOS was implemented, along with UI enhancements and improved unit test coverage. Several new contributors also joined the project.
+
+## Iteration 4
+## Iteration 5
+## Iteration 6
+## Iteration 7
+## Iteration 8
+## Iteration 9
+
