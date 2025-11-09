@@ -22,8 +22,15 @@ User stories were prioritized to make sure each mantra includes CBT based explan
   Mitigation: 
 ## Fatal Risks
 
-- Fatal Risk: No Demonstrable Differentiation
+- Fatal Risk 1: No Demonstrable Differentiation
 
   The project will fail if the application Me Mantra can not prove its value beyond competitor affirmation apps or free AI tools. Without strong and thorough CBT grounded explanations, users will haver no reason to choose Me Mantra over any other tool.
 
-  This fatal risk will be attacked first by prototyping complete mantra entries (ISSUE #) for a set of mantras. These entries go beyond a single mantra and include multiple in depth components such as background, author context, negative thoughts it replaces, CBT principles and more. By demonstrating this depth, we ensure Me Mantra is evidently different from other competitors. 
+  This fatal risk will be attacked first by prototyping complete mantra entries for a set of mantras. These entries go beyond a single mantra and include multiple in depth components such as background, author context, negative thoughts it replaces, CBT principles and more. By demonstrating this depth, we ensure Me Mantra is evidently different from other competitors. 
+
+
+- Fata Risk 2: Data Privacy and Security
+
+   If user data such as preferences, saved/liked mantras, ratings, and user information are not properly secured, there a risk of breaches or data misuse. Privacy concerns or doubts could strongly impact user trust and adoption of the Memantra app for mental well being.
+   This fatal risk enforces secure authentication using encryption standards such as Jason Web Tokens (JWT) and HTTPS standards, and follow data protection guidelines. User sessions, accounts and saved data are stored securely, and personal inputs will be hashed or anonymized to maintain privacy.
+
