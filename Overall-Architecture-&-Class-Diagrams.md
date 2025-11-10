@@ -1,6 +1,6 @@
 # Overall Architecture & Class Diagrams
 
-## High-Level System Architecture diagram [Issue #21](https://github.com/YFrancis10/MeMantra/issues/21)
+## 1. High-Level System Architecture diagram [Issue #21](https://github.com/YFrancis10/MeMantra/issues/21)
 <img width="602" height="982" alt="image" src="https://github.com/user-attachments/assets/dc750d50-b81e-4ef9-ac01-fdcf23211874" />
 
 #### Data Flow
@@ -17,8 +17,9 @@
 - **Notifications**: Scheduled through backend services
 - **Recommendation Algorithm**: Implemented as a service in the backend
 
-## Class Diagram [Issue #20](https://github.com/YFrancis10/MeMantra/issues/20)
+## 2. Class Diagram [Issue #20](https://github.com/YFrancis10/MeMantra/issues/20)
 <img width="977" height="825" alt="image" src="https://github.com/user-attachments/assets/e1038ac8-0e12-4c7d-8153-b5a964e9efac" />
 
-## Change Log
-- Only document what changed from previous iteration.
+## 3. Database Schema
+<img width="1606" height="919" alt="image" src="https://github.com/user-attachments/assets/8db0b3a8-681b-4c05-b343-68c20a90748f" />
+
