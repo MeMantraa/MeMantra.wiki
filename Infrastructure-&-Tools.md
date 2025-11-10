@@ -70,6 +70,7 @@
 - **pgAdmin** – Database administration tool.  
 - **GitHub Projects** – Iteration planning, issue tracking, and milestones.  
 
+---
 
 ## Database Technology Choice
 
