@@ -11,6 +11,7 @@ In this iteration, we implemented the frontend of the mantra page and linked the
 Recent updates included the addition of a bottom tab navigator, the creation of reusable colors, and fixes to routing issues. Google authentication for both Android and iOS was implemented, along with UI enhancements and improved unit test coverage. Several new contributors also joined the project.
 
 ## Iteration 4
+In Iteration 4, our team focused on solidifying the app’s architecture and user interface. Major backend progress included setting up RESTful API endpoints, integrating the Kysely ORM, and refining database schemas and models for categories, collections, and reminders. On the frontend, reusable UI components such as circular icon buttons and a splash screen were added, along with a refactored and animated search bar. Additionally, the team improved code quality through SonarQube fixes, unit test expansions, and finally integrated the Docker setup for future deployment.
 ## Iteration 5
 ## Iteration 6
 ## Iteration 7
