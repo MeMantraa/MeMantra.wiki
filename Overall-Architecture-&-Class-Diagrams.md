@@ -28,3 +28,20 @@
   />
 </p>
 
+### The Me Mantra database follows a relational design: 
+
+| **Table** | **Purpose** | **Key Relationships / Notes** |
+|------------|-------------|-------------------------------|
+| **User** | Stores all registered users and their authentication details. | Linked with Admin, Like, Collection, Reminder, and RecommendationLog tables. |
+| **Admin** | Represents admin users with elevated privileges to create and manage mantras. | References User table through `admin_id`. |
+| **Mantra** | Core content of the application includes title, CBT principles, background, Jamie’s take, and references. | Linked to multiple tables: MantraCategory, Like, CollectionMantra, Reminder, and RecommendationLog. |
+| **Category** | Defines how mantras are grouped and filtered (e.g., by emotion, CBT principle, context, or reference). | Connected to Mantra through the MantraCategory table. |
+| **MantraCategory** | Junction table connecting Mantras and Categories (many-to-many). | Allows each mantra to belong to multiple categories for flexible filtering. |
+| **Like** | Tracks which users liked which mantras. | Links User and Mantra tables; supports engagement analytics. |
+| **Collection** | Represents a user-created folder or playlist of saved mantras. | Linked to User and Mantra via the CollectionMantra junction table. |
+| **CollectionMantra** | Junction table linking Collections and Mantras, tracking when and by whom each mantra was added. | Enables personalized and collaborative collections. |
+| **Reminder** | Manages user-set reminders for specific mantras with scheduling and status options. | Links User and Mantra tables; supports daily or recurring reminders. |
+| **RecommendationLog** | Stores automatically generated mantra recommendations and their reasoning. | Connects User and Mantra tables; supports future Algorithm-based personalization. |
+
+
+Each table collectively supports key Me Mantra features such as user personalization, mantra categorization, reminders, and recommendations while maintaining modular and scalable relationships.
