@@ -71,7 +71,7 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 | **@omar-haha** |  |  |  |
 | **@YFrancis10** |  |  |  |
 | **@mcndl13** | - Created the splash screen component and worked on reviewing the components created by other members<br>- Fixed a dependency issue with the help of dependabot<br>- Set a app analytics branch with Posthog to track user usage<br>- Helped with identifying and fixing any issues flaged in pipelines for PRs issued by other contributors  | [#54](https://github.com/MeMantraa/MeMantra/issues/54)<br>[#283](https://github.com/MeMantraa/MeMantra/issues/283)<br>[#313](https://github.com/MeMantraa/MeMantra/issues/313)<br>[#293](https://github.com/MeMantraa/MeMantra/issues/293)|[8367b5c](https://github.com/MeMantraa/MeMantra/commit/8367b5ce41ab82030c5ef3c11ec3b94465f29cff)<br>[48f6628](https://github.com/MeMantraa/MeMantra/commit/48f66285753bcad9b2bd351967c442f16ec535f9)<br>[fc2584d](https://github.com/MeMantraa/MeMantra/commit/fc2584d03b54ed83308c08ebec273486b1d71f28) |
-| **@MomoG221** |  |  |  |
+| **@MomoG221** | - Solved SonarQube issues by deciding which ones should be refactored and which could be ignored or deferred for later.<br>- Wrote unit tests for new features. <br>- Ensured that the main branch maintained at least 80% coverage in all categories (frontend/backend). <br>- Resolved pipeline errors during pull requests. <br>- Worked on the Wiki structure and wrote the performance section.  |[#283](https://github.com/MeMantraa/MeMantra/issues/283) <br> [#311](https://github.com/MeMantraa/MeMantra/issues/311) | [Iteration 4 commits](https://github.com/MeMantraa/MeMantra/commits/main/?author=MomoG221&since=2025-10-28&until=2025-11-10)  |
 | **@Valentino514** |  |  |  |
 
 ---
