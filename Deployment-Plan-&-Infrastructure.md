@@ -10,7 +10,30 @@ Our planned rollout strategy follows the required stages:
 5. **Full release** → Public deployment once the app meets stability, security, and feature completeness requirements.  
 
 ---
+## 1. Infrastructure Deployment
 
+We will be deploying our technologies to hosted environments throughout the project’s development cycle.  
+While full deployment will be achieved later, some components, such as the database, are prioritized early to ensure a consistent and collaborative development process.  
+Certain deployments, like the **Database Deployment**, have been initialized from the start to support core backend functionalities, while others will be planned and deployed progressively as the project evolves or closer to the production release for stakeholders.  
+Further deployment strategies and release plans will be refined as the project moves into later iterations.
+## A. Database Deployment: On Neon
+
+The database is a critical component of the Me Mantra backend, responsible for storing and synchronizing all mantra, user, and collection data across the system.  
+To ensure consistency and shared access among all developers, we migrated from a local PostgreSQL setup to a **hosted PostgreSQL instance on [Neon](https://neon.tech/)**.
+
+This migration allows all team members to work with a **centralized, synced, and always-available database**, ensuring that everyone develops and tests against the same dataset.  
+Neon offers key advantages that made it an ideal choice for our current development phase:
+
+- **Free tier with no time limit**, suitable for academic and prototype-level projects.  
+- **Cloud-hosted PostgreSQL** with full SQL functionality and versioning.  
+- **Automatic scaling and continuous availability** without requiring local setup.  
+- **Shared connection URL**, allowing all team members to access the same environment securely.
+
+By deploying on Neon, we streamlined backend integration and avoided inconsistencies caused by local database differences. More importantly, the team retains **full administrative control** over the PostgreSQL database hosted on Neon. All schema updates, data migrations, and management operations are handled directly by the team, ensuring flexibility and control while benefiting from Neon’s infrastructure.
+  
+The database has been **initialized and pre-populated with some data**, ensuring smooth onboarding and immediate functionality for the backend and frontend teams.
+
+This shared setup also makes it easy to extend or migrate to production infrastructure in the future.
 ## Deployment Diagram
 
 ```mermaid
