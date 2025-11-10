@@ -21,6 +21,10 @@
 <img width="977" height="825" alt="image" src="https://github.com/user-attachments/assets/e1038ac8-0e12-4c7d-8153-b5a964e9efac" />
 
 ## 3. Database Schema
-<img width="1606" height="719" alt="image" src="https://github.com/user-attachments/assets/7fef950b-053b-4e50-a7a7-060e32fe0a8b" />
 
+<p align="center">
+  <img 
+    src="https://github.com/user-attachments/assets/4f19dc04-e23f-4445-a81e-5f3ae90f801f" style="width:100%; max-width:1100px; height:auto; border-radius:10px;"
+  />
+</p>
 
