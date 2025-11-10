@@ -36,7 +36,8 @@
 - **Testing:** Jest (unit), Supertest (integration), nock (mocking).  
 
 ## Database & Caching
-- **PostgreSQL** – Relational database for users, mantras, tags, ratings, and collections.  
+- **PostgreSQL (on Neon)** – Cloud-hosted relational database storing users, mantras, categories, likes, collections, and reminders.  
+  Deployed on Neon for shared team access, real-time synchronization, and centralized management.    
 - **Redis + BullMQ** – Handles caching, job queues, and scheduling of notifications.  
 - **Kysely ORM** – Type-safe DB queries and migrations.  
 
@@ -68,3 +69,32 @@
 - **GitHub Actions** – CI/CD pipelines.  
 - **pgAdmin** – Database administration tool.  
 - **GitHub Projects** – Iteration planning, issue tracking, and milestones.  
+
+
+## Database Technology Choice
+
+### Online Hosting
+To simplify development and ensure consistent access, our database is hosted online using **Neon**, a cloud-based PostgreSQL service.  
+This setup allows the team to collaborate in real time, ensuring all members work on the same dataset without the complexity of local setup or inconsistent data states. The database remains fully managed by the team, ensuring full control over schema design, migrations, and data integrity.
+
+**Advantages of Online Hosting:**
+- **Easy Access:** Team members can connect securely to the same PostgreSQL instance from anywhere without port forwarding or local configuration.  
+- **Real-time Collaboration:** Everyone shares a single live dataset, avoiding schema mismatches or versioning conflicts between developers.  
+- **Simplified Setup:** Developers can connect using database credentials alone, eliminating the need for complex configurations. 
+
+### Relational Database Choice
+Our decision to use a **relational database (PostgreSQL)** is based on the nature of the Me Mantra system, which requires complex data relationships and transactional consistency.
+
+**Key Factors:**
+- **Complex Data Relationships:** The system relies on multiple relationships (Users ↔ Collections ↔ Mantras ↔ Categories) that require robust join operations.  
+- **ACID Compliance:** PostgreSQL ensures Atomicity, Consistency, Isolation, and Durability essential for maintaining reliable user and mantra interactions.  
+- **Scalability:** The database can easily scale to handle thousands of records and transactions without performance issues.  
+- **Team Familiarity:** The development team is proficient with PostgreSQL and its integration with TypeScript via Kysely ORM.
+
+##### Why PostgreSQL
+- **Open Source & Reliable:** PostgreSQL is fully open-source, with no licensing costs and strong community support.  
+- **Feature-Rich:** Advanced support for JSON data, full-text search, indexing, and complex queries.  
+- **Type Safety:** Integrates seamlessly with Kysely ORM for strongly typed queries in TypeScript, minimizing runtime errors.  
+- **Better Fit for Our Use Case:** PostgreSQL’s flexibility with relational joins, JSON storage, and strict consistency fits Me Mantra’s modular and data-driven design.
+
+---
