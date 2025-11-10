@@ -18,8 +18,8 @@
 - [[Deployment Plan & Infrastructure]]
 - [[Missing Knowledge & Independent Learning]]
 - [[Iteration & Release Notes]]
-- [[Overall Summary]] (later in project)
-- [[Velocity & Contractor Estimate]] (later in project)
+- [[Overall Summary]] 
+- [[Velocity & Contractor Estimate]] 
 - [[Retrospective]] 
 - [[Breakdown by Individual]]
 - [[Designs & Mockups]]
