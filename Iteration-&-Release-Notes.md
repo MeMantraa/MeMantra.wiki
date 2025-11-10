@@ -1,7 +1,3 @@
-# Iteration & Release Notes
-
----
-
 ## Iteration 1
 - **Tag:** `Iteration1`
 - **Release Tag Link:** [Iteration 1 Release](https://github.com/MeMantraa/MeMantra/releases/tag/Iteration1)
