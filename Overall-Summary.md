@@ -1,4 +1,3 @@
-# Overall Summary
 
 ## Iteration 1
 Iteration 1 of MeMantra marks the foundation of our project, with a focus on establishing core documentation, initial UI/UX prototypes, and robust development workflows. The team has set up detailed setup guides and CI/CD pipelines, produced class diagrams and prototypes for the mantra card interface, and made key technical decisions such as switching to Kysely ORM. Early versions of the home page and card-based mantra layout have been implemented, and the repository is now well-organized for future development. This release lays the groundwork for rapid iteration and collaboration moving forward.
