@@ -60,20 +60,20 @@ Assuming a junior developer rate of $30/hour and an average of 5 hours per story
 49 story points * 5 hours/story-points * 30$/hours = 7350$
 
 ## Iteration 4 (release 1)
-- Planned Story Points: 45
-- Completed Story Points: 46
+- Planned Story Points: 54
+- Completed Story Points: 53
 - User Stories Completed: 12
 - Stories Slipped: [#1](https://github.com/MeMantraa/MeMantra/issues/1)
 - Stories Completed Early: None
 
 **Velocity**
 
-The team achieved a total of 45 story points across 12 user stories, resulting in an average story size of 3.75 story points per user story.
+The team achieved a total of 53 story points across 12 user stories, resulting in an average story size of 4.42 story points per user story.
 
-Velocity  = 45 story points/ 12 user story = 3.75
+Velocity  =  53 story points/ 12 user story = 4.42
 
 **Contractor Estimate:**  
 
 Assuming a junior developer rate of $30/hour and an average of 5 hours per story point, the estimated cost of the sprint effort is calculated as follows:
 
-45 story points * 5 hours/story-points * 30$/hours = 6750$
+53 story points * 5 hours/story-points * 30$/hours = 7950$
