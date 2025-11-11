@@ -7,7 +7,7 @@ Steven Gourgy 40213440
 Mouhamed Kairson Coundoul 40248237  
 Somiya Amoroso-Colatosti 40190025  
 Sonia Marrocco 40250575  
-Aman 40190387  
+Aman Singh 40190387  
 Philippe Rebeiro 40248291  
 Mohamed Gueye 40247476  
 Nicolas Puertas 40226395  
