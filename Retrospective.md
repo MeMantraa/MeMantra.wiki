@@ -66,7 +66,7 @@
 - Keep the group chat updated with story progress and sprint updates
 
 ## Retrospective – Iteration 4 (Release 1) 
-[Reetro board - I2](https://www.reetro.app/board/68dadf1e4a67569b41b6799e/6912764d479727fc0d1d3f02)
+[Reetro board - I4](https://www.reetro.app/board/68dadf1e4a67569b41b6799e/6912764d479727fc0d1d3f02)
 
 ### Start  
 - Keep the structure of documentation** and document continuously as we go  
