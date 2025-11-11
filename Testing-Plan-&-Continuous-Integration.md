@@ -76,4 +76,11 @@ This ensures that only code that passes **lint, typecheck, tests, and build** ca
 ### Iteration 3
 - We had struggles with increasing the coverage after setting the quality gate tin sonarqube as the sonarqube config and jest config were conflicting
 
+*** Iteration 4 
+- We were able to fix the low coverage issue we had on the main branch by not only writing tests but also by explicitly specifying which directories and files to test. We realized the previous problem occurred because our local coverage tool (Jest) did not have the same testing scope as SonarQube, which serves as our quality gate. After making the necessary adjustments, our code coverage improved and yielded a value of 93.2%.
+
+<img width="2853" alt="image" src="https://github.com/user-attachments/assets/482ced6c-9cc6-4000-87e9-415c0c714947" />
+
+[SonarQube Analysis](https://sonarcloud.io/summary/overall?id=MeMantraa_MeMantra&branch=main )
+
 
