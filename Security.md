@@ -68,3 +68,13 @@ All pull requests are checked for:
 - Code Scanning done through [CodeQL](https://github.com/MeMantraa/MeMantra/security/code-scanning) and [SonarQube](https://sonarcloud.io/project/overview?id=MeMantraa_MeMantra)
 
 This process embeds security in our workflow and prevents issues from reaching production.
+
+### Release 1
+As of release 1 a multitude of security issues were identified and addressed with the use of SonarQube (Static Analysis) and CodeQl. Here is a image of the current open issues:
+<img width="800"  alt="image" src="https://github.com/user-attachments/assets/a884733d-48c0-4c7a-8671-e694605e2d42" />
+
+In contrast to the closed issues:
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/e92563bb-e5ff-4cc5-8bf0-4e4631647037" />
+
+As it can be observed we focused more and fixing any High severity issues.
+
