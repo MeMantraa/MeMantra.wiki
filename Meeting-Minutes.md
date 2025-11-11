@@ -257,3 +257,64 @@ Nicolas Puertas
 - [ ] Prioritize Docker setup as **high** for iteration 3.  
 - [ ] Focus on UI advancements.  
 
+## Meeting 6 - 2025-10-22
+
+**Attendance:**  
+Youssef Francis  
+Steven Gourgy  
+Mouhamed Kairson Coundoul  
+Somiya Amoroso-Colatosti  
+Sonia Marrocco  
+Aman Singh  
+Mohamed Gueye  
+Valentin Gornostaev  
+Harun Slahaldin Omar  
+Nicolas Puertas  
+
+**Absent:** Alexandre, Philippe  
+**Note taker:** Youssef Francis  
+
+**Notes:**  
+- Discussed progress and checked where everyone is at with their current tasks.  
+- Docker setup needs to be finalized for **Iteration 3**.  
+- Need to determine a solution for the shared database — unclear whether it should be hosted locally or externally.  
+
+**Action Items:**  
+- [ ] Research solutions for shared database hosting.  
+- [ ] Fix dependency issues preventing Docker from running properly.  
+- [ ] Implement backend functionality for the frontend components developed.  
+- [ ] Implement **Sign in with Google** feature.  
+
+# Iteration 4
+
+## Meeting 3 with Jamie - 2025-11-06  
+
+**Attendance:**  
+Jamie Rigby – Stakeholder  
+Harun Slahaldin Omar  
+Valentin Gornostaev  
+Somiya Amoroso-Colatosti  
+Steven Gourgy  
+Mouhamed Kairson Coundoul  
+Aman Singh  
+
+**Absent:** Nicolas Puertas, Philippe Rebeiro, Alexandre Careau, Mohamed Gueye  
+**Note taker:** Youssef Francis  
+
+**Notes:**  
+- Jamie appreciated the simplicity of the current UI; suggested adjusting font size and boldness for improved contrast.  
+- **Like Feature:** When a mantra is liked, it’s added to the user’s collection of liked mantras. Other users can see who liked the mantra and how many total likes it has.  
+- **Rating Feature (Five Stars):** When a user rates a mantra, it’s added to their list of rated mantras. This allows users to easily access their top-rated mantras — an important feature since users will often revisit their favorites.  
+- **Saved Feature:** Saved mantras are added to collections organized by user-defined categories (e.g., *Morning Mantras*, *Sad Mantras*, *Happy Mantras*).  
+- **Notifications for Specific Mantras:** Users can enable notifications for specific mantras directly from a mantra’s page. They can schedule reminders to repeat daily or weekly.  
+- **General Notifications:** Users can set up scheduled notifications that send collections of mantras. Options include:  
+  - Sending **personal collections** (liked, saved, or top-rated mantras).  
+  - Sending **general collections** (all mantras, specific categories, or app’s top-rated mantras).  
+  - Scheduling notifications for specific days/times, daily or weekly.  
+
+**Action Items:**  
+- [ ] Implement Jamie’s feedback on UI improvements.  
+- [ ] Begin development of the **Admin feature**.  
+- [ ] Plan the implementation of **notifications** and **like/rating algorithms** for user personalization.  
+
+
