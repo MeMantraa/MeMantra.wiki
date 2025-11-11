@@ -47,7 +47,7 @@
 
 ---
 
-## Iteration 3 (Release 1)
+## Retrospective – Iteration 3
 [Reetro board - I3](https://www.reetro.app/board/68dadf1e4a67569b41b6799e/69001b27e6e24d1fa329f6a2)
 ### Start
 - Improve coordination between front-end and back-end teams for smoother integration
