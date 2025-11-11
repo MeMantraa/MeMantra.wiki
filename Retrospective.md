@@ -64,3 +64,26 @@
 - Communicate effectively across smaller teams and update when tasks are completed
 - Stay active on GitHub discussions through comments, @mentions, and descriptive PRs
 - Keep the group chat updated with story progress and sprint updates
+
+## Retrospective – Iteration 4 (Release 1) 
+[Reetro board - I2](https://www.reetro.app/board/68dadf1e4a67569b41b6799e/6912764d479727fc0d1d3f02)
+
+### Start  
+- Keep the structure of documentation** and document continuously as we go  
+- Fully respect the naming conventions** across all repositories  
+- Transition to A/B testing instead of creating multiple branches  
+- Delete branches once merged to maintain repo cleanliness  
+- Coordinate better** on issues and features between team members  
+
+### Stop  
+- Not linking issues to PRs — always connect commits to related issues  
+- Inconsistency in assigning story points
+- Do not ignore naming conventions in commits or files  
+- Working on items without referencing the corresponding issue
+
+### Continue  
+- Maintain good communication across the team  
+- Keep refining app requirements with the stakeholder regularly  
+- Continue ensuring good test coverage throughout iterations  
+- Keep documentation and Wiki updated after each sprint  
+- Hold the **weekly meeting at the same consistent time**
