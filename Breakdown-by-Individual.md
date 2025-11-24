@@ -85,7 +85,7 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 | **Member** | **Contributions / Description** | **Issues** | **Commits** |
 |------------|---------------------------------|------------|-------------------|
 | **@SomiyaC** |  |  |  |
-| **@nicpuertas** |  |  |  |
+| **@nicpuertas** | - Researched Notification system implementation possibilities and evaluated pros and cons <br>- Implemented notification system building blocks<br> - Service, Controller, Validator, Routes, and Event Listeners setup for Notifications system  | [#175](https://github.com/MeMantraa/MeMantra/issues/175) | [424fb38](https://github.com/MeMantraa/MeMantra/commit/424fb38cf0cdfe4e507a423306dd33ff3e1cb987)<br>[438245e](https://github.com/MeMantraa/MeMantra/commit/438245e902a3de8eed704e0b75eea1fd8e1df6d9)<br>[815516e](https://github.com/MeMantraa/MeMantra/commit/815516e93543677ce0db3652079d28440f070816)<br>[5fb8286](https://github.com/MeMantraa/MeMantra/commit/5fb82864017bd12fb7a86f42b016c055ca422741)<br>[82e708b](https://github.com/MeMantraa/MeMantra/commit/82e708b7f13d02f044914c90e2f3a4bd1efd2b8b)<br>[c809d73](https://github.com/MeMantraa/MeMantra/commit/c809d738d16b952925fc74987b545c214ce80eb9)<br>[d732faf](https://github.com/MeMantraa/MeMantra/commit/d732faf8c98ea18129a1474fc64d9e36afc3626b) |
 | **@SoniaMarrocco** |  |  |  |
 | **@MCSTEVE1000** |  |  |  |
 | **@11aman11** |  |  |  |
