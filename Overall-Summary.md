@@ -12,7 +12,10 @@ Recent updates included the addition of a bottom tab navigator, the creation of 
 
 ## Iteration 4
 In Iteration 4, our team focused on solidifying the app’s architecture and user interface. Major backend progress included setting up RESTful API endpoints, integrating the Kysely ORM, and refining database schemas and models for categories, collections, and reminders. On the frontend, reusable UI components such as circular icon buttons and a splash screen were added, along with a refactored and animated search bar. Additionally, the team improved code quality through SonarQube fixes, unit test expansions, and finally integrated the Docker setup for future deployment.
+
 ## Iteration 5
+In this iteration we implemented end-to-end tests for core authentication and home page flows, and several design and typography upgrades to refine the user experience. Furthermore, the navigation system was refined. The flow after successful user sign-up now resets correctly to the main app interface. We also removed redundant Sentry error-tracking integrations from the codebase and resolving SonarQube code quality flags. Backend and admin functionalities were also implemented where the admin can now add and delete mantras as well as users
+
 ## Iteration 6
 ## Iteration 7
 ## Iteration 8
