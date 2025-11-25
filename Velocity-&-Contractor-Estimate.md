@@ -77,3 +77,22 @@ Velocity  =  53 story points/ 12 user story = 4.42
 Assuming a junior developer rate of $30/hour and an average of 5 hours per story point, the estimated cost of the sprint effort is calculated as follows:
 
 53 story points * 5 hours/story-points * 30$/hours = 7950$
+
+## Iteration 5
+- Planned Story Points: 35.5
+- Completed Story Points: 25.5
+- User Stories Completed: 10
+- Stories Slipped: #1, #175, #318
+- Stories Completed Early: None
+
+**Velocity**
+
+The team achieved a total of 25.5 story points across 10 user stories, resulting in an average story size of 2.55 story points per user story.
+
+Velocity  = 25.5 story points/ 10 user story = 2.55
+
+**Contractor Estimate:**  
+
+Assuming a junior developer rate of $30/hour and an average of 5 hours per story point, the estimated cost of the sprint effort is calculated as follows:
+
+25.5 story points * 5 hours/story-points * 30$/hours = 3825$
