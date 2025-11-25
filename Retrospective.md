@@ -87,3 +87,19 @@
 - Continue ensuring good test coverage throughout iterations  
 - Keep documentation and Wiki updated after each sprint  
 - Hold the **weekly meeting at the same consistent time**
+
+## Retrospective - Iteration 5
+[Reetro board - I5](https://www.reetro.app/board/68dadf1e4a67569b41b6799e/6924eb4362e2057257884e67)
+
+### Start
+- Uniformising our code conventions
+- Reporting bugs in github and label them
+- Documenting more as we go 
+### Stop
+- Leave PRs waiting to be approved for a long time 
+- Stop approving PR without leaving a comment 
+### Continue
+- Making sure that test coverage is at 80% for frontend and backend 
+- Clearly distributing tasks
+- Updating issues 
+- Adding tests to the PR's being published 
