@@ -92,7 +92,7 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 | **@Cheese5teak** | -Identified development environment bug for certain Windows users when installing dependencies with post-install husky scripts <br>-Researched how to fix husky for windows and mac environments <br>-Still ongoing attempts to resolve bug for my personal environment |[#355](https://github.com/MeMantraa/MeMantra/issues/355)  |  |
 | **@omar-haha** |  |  |  |
 | **@YFrancis10** |  |  |  |
-| **@mcndl13** |  |  |  |
+| **@mcndl13** | - Fixed missing redirection after user Signs Up.<br>- Fixed the CodeQL concurency issue causing the `Analyze (actions)` to auto-cancel.<br>- Wrote e2e tests with maestro displaying the Login, Sign up and homepage workflow<br>- Fixed some duplicate issues in the root `readme.md`.| [#351](https://github.com/MeMantraa/MeMantra/issues/351)<br>[#353](https://github.com/MeMantraa/MeMantra/issues/353)<br>[#354](https://github.com/MeMantraa/MeMantra/issues/354) | [Iteration1 commits](https://github.com/MeMantraa/MeMantra/commits/main/?since=2025-11-11&until=2025-11-24&author=mcndl13) |
 | **@MomoG221** |  |  |  |
 | **@Valentino514** |  |  |  |
 
