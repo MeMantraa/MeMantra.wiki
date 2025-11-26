@@ -94,7 +94,7 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 | **@YFrancis10** | - Organized meetings and coordinated task division and overseeing the project.<br>- Keeping constant communication with the stakeholder, getting feedback.<br>-Merging the admin frontend PR after having added the testing.<br>- Overseeing the submission of iteration 5|[Issue 320](https://github.com/MeMantraa/MeMantra/issues/320) |[PR #324](https://github.com/MeMantraa/MeMantra/pull/324)|
 | **@mcndl13** | - Fixed missing redirection after user Signs Up.<br>- Fixed the CodeQL concurency issue causing the `Analyze (actions)` to auto-cancel.<br>- Wrote e2e tests with maestro displaying the Login, Sign up and homepage workflow<br>- Fixed some duplicate issues in the root `readme.md`.<br>- Started working on rating feature.| [#351](https://github.com/MeMantraa/MeMantra/issues/351)<br>[#353](https://github.com/MeMantraa/MeMantra/issues/353)<br>[#354](https://github.com/MeMantraa/MeMantra/issues/354) | [Iteration 4 commits](https://github.com/MeMantraa/MeMantra/commits/main/?since=2025-11-11&until=2025-11-24&author=mcndl13) |
 | **@MomoG221** | - Edited release 1 presentation video <br>- Updated and added unit tests <br>- Remove all sentry initialization from main branch  | [#337](https://github.com/MeMantraa/MeMantra/issues/337)  | [Iteration 4 commits](https://github.com/MeMantraa/MeMantra/commits/main/?author=MomoG221&since=2025-11-11&until=2025-11-24) |
-| **@Valentino514** |  |  |  |
+| **@Valentino514** | -worked and implemented the "profile" page of the app, including the backend and the frontend | [story-349](https://github.com/MeMantraa/MeMantra/issues/348) | [commits](https://github.com/MeMantraa/MeMantra/pull/349)|
 
 ---
 
