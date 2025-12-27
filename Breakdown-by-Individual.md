@@ -106,7 +106,7 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 | **@nicpuertas** |  |  |  |
 | **@SoniaMarrocco** |  |  |  |
 | **@MCSTEVE1000** |  |  |  |
-| **@11aman11** |  |  |  |
+| **@11aman11** | - Enhanced test coverage for bookmark/collections feature <br>- Coordinated with design decisions for bookmark feature UI/UX implementation with **@SoniaMarrocco** and **@SomiyaC** <br>- Fixed timeout issues in homeScreen tests and added comprehensive test cases <br>- Increased overall branch and statement coverage to meet SonarQube quality gate (80%+ coverage) | [#367](https://github.com/MeMantraa/MeMantra/pull/367) | [3199f54](https://github.com/MeMantraa/MeMantra/pull/367/commits/3199f54b43a59db488dbee4b842f25db15be9599)<br>[868970b](https://github.com/MeMantraa/MeMantra/pull/367/commits/868970bd49ee6773722fc6caf511677cdb476eb1)<br>[50b3909](https://github.com/MeMantraa/MeMantra/pull/367/commits/50b390994cafd1fdb7303983dc4701f0da77248a)<br>[174662e](https://github.com/MeMantraa/MeMantra/pull/367/commits/174662e0a1ab662f3f82073f21088f8940aed77b)<br>[968df2b](https://github.com/MeMantraa/MeMantra/pull/367/commits/968df2bb8f477acd9ee5e124e6e7b21e5cf891bb)<br>[03f24f0](https://github.com/MeMantraa/MeMantra/pull/367/commits/03f24f05de645c16d871ddbfe7d3590b1fe2b51c)<br>[bfa3963](https://github.com/MeMantraa/MeMantra/pull/367/commits/bfa3963f902094cbf00ca82ea23ef6ac76a60a79)<br>[80f3b59](https://github.com/MeMantraa/MeMantra/pull/367/commits/80f3b59f4fe6ccf64b86fddf788b010b2246b320)<br>[0e2ac67](https://github.com/MeMantraa/MeMantra/pull/367/commits/0e2ac67bd37e091519902770ad239fe98fc64502) |
 | **@Cheese5teak** |  |  |  |
 | **@omar-haha** |  |  |  |
 | **@YFrancis10** |  |  |  |
