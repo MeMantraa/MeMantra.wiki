@@ -144,10 +144,7 @@ including the backend and the frontend | [story-349](https://github.com/MeMantra
 | **@SoniaMarrocco** |  |  |  |
 | **@MCSTEVE1000** |  |  |  |
 | **@11aman11** | - Enhanced test coverage for bookmark/collections feature <br>- Coordinated with design decisions for bookmark feature UI/UX implementation with **@SoniaMarrocco** and **@SomiyaC** <br>- Fixed timeout issues in homeScreen tests and added comprehensive test cases <br>- Increased overall branch and statement coverage to meet SonarQube quality gate (80%+ coverage) | [#367](https://github.com/MeMantraa/MeMantra/pull/367) | [3199f54](https://github.com/MeMantraa/MeMantra/pull/367/commits/3199f54b43a59db488dbee4b842f25db15be9599)<br>[868970b](https://github.com/MeMantraa/MeMantra/pull/367/commits/868970bd49ee6773722fc6caf511677cdb476eb1)<br>[50b3909](https://github.com/MeMantraa/MeMantra/pull/367/commits/50b390994cafd1fdb7303983dc4701f0da77248a)<br>[174662e](https://github.com/MeMantraa/MeMantra/pull/367/commits/174662e0a1ab662f3f82073f21088f8940aed77b)<br>[968df2b](https://github.com/MeMantraa/MeMantra/pull/367/commits/968df2bb8f477acd9ee5e124e6e7b21e5cf891bb)<br>[03f24f0](https://github.com/MeMantraa/MeMantra/pull/367/commits/03f24f05de645c16d871ddbfe7d3590b1fe2b51c)<br>[bfa3963](https://github.com/MeMantraa/MeMantra/pull/367/commits/bfa3963f902094cbf00ca82ea23ef6ac76a60a79)<br>[80f3b59](https://github.com/MeMantraa/MeMantra/pull/367/commits/80f3b59f4fe6ccf64b86fddf788b010b2246b320)<br>[0e2ac67](https://github.com/MeMantraa/MeMantra/pull/367/commits/0e2ac67bd37e091519902770ad239fe98fc64502) |
-| **@Cheese5teak** |-After attempting to identify the commit causing the bug I was experiencing in issue [#355](https://github.com/MeMantraa/MeMantra/issues/355), new version of main was pushed and the bug was no longer reproducible. 
--After researching with @mcndl13, I decided to close the issue and focus efforts on a new issue. 
--Reserached Feature Flags and assembled a research document containing an implementation plan. 
--Began implementation of feature Flag functionality |[#355](https://github.com/MeMantraa/MeMantra/issues/355) [#368](https://github.com/MeMantraa/MeMantra/issues/368) |  |
+| **@Cheese5teak** | | |  |
 | **@omar-haha** |  |  |  |
 | **@YFrancis10** |  |  |  |
 | **@mcndl13** |  |  |  |
@@ -219,6 +216,51 @@ d with design decisions for bookmark feature UI/UX implementation with **@SoniaM
 | **@MCSTEVE1000** |  |  |  |
 | **@11aman11** |  |  |  |
 | **@Cheese5teak** |  |  |  |
+| **@omar-haha** |  |  |  |
+| **@YFrancis10** |  |  |  |
+| **@mcndl13** |  |  |  |
+| **@MomoG221** |  |  |  |
+| **@Valentino514** |  |  |  |
+https://github.com/MeMantraa/MeMantra/commit/e787085eac4d20a44533d71f1c90ab4ffb807aef)<br>[6b81596](https://github.com/MeMantraa/MeMantra/commit/6b81596f5bd7b95124e299e55a31c39772bbf3e3)<br>[2ef8392](https://github.com/MeMantraa/MeMantra/commit/2ef839216cfa072bfe6f7ccac20c1b3c9037b1c5)<br>[ebfabfa](https://github.com/MeMantraa/MeMantra/commit/ebfabfa4fad03965808559d0df05d772da869e7c) |
+| **@nicpuertas** |  |  |  |
+| **@SoniaMarrocco** |  |  |  |
+| **@MCSTEVE1000** |  |  |  |
+| **@11aman11** |  |  |  |
+| **@Cheese5teak** |  |  |  |
+| **@omar-haha** |  |  |  |
+| **@YFrancis10** |  |  |  |
+| **@mcndl13** |  |  |  |
+| **@MomoG221** |  |  |  |
+| **@Valentino514** |  |  |  |
+|
+| **@MomoG221** |  |  |  |
+| **@Valentino514** |  |  |  |
+d with design decisions for bookmark feature UI/UX implementation with **@SoniaMarrocco** and **@SomiyaC** <br>- Fixed timeout issues in homeScreen tests and added comprehensive test cases <br>- Increased overall branch and statement coverage to meet SonarQube quality gate (80%+ coverage) | [#367](https://github.com/MeMantraa/MeMantra/pull/367) | [3199f54](https://github.com/MeMantraa/MeMantra/pull/367/commits/3199f54b43a59db488dbee4b842f25db15be9599)<br>[868970b](https://github.com/MeMantraa/MeMantra/pull/367/commits/868970bd49ee6773722fc6caf511677cdb476eb1)<br>[50b3909](https://github.com/MeMantraa/MeMantra/pull/367/commits/50b390994cafd1fdb7303983dc4701f0da77248a)<br>[174662e](https://github.com/MeMantraa/MeMantra/pull/367/commits/174662e0a1ab662f3f82073f21088f8940aed77b)<br>[968df2b](https://github.com/MeMantraa/MeMantra/pull/367/commits/968df2bb8f477acd9ee5e124e6e7b21e5cf891bb)<br>[03f24f0](https://github.com/MeMantraa/MeMantra/pull/367/commits/03f24f05de645c16d871ddbfe7d3590b1fe2b51c)<br>[bfa3963](https://github.com/MeMantraa/MeMantra/pull/367/commits/bfa3963f902094cbf00ca82ea23ef6ac76a60a79)<br>[80f3b59](https://github.com/MeMantraa/MeMantra/pull/367/commits/80f3b59f4fe6ccf64b86fddf788b010b2246b320)<br>[0e2ac67](https://github.com/MeMantraa/MeMantra/pull/367/commits/0e2ac67bd37e091519902770ad239fe98fc64502) |
+| **@Cheese5teak** | | |  |
+| **@omar-haha** |  |  |  |
+| **@YFrancis10** |  |  |  |
+| **@mcndl13** |  |  |  |
+| **@MomoG221** |  |  |  |
+| **@Valentino514** |  |  |  |
+
+---
+
+## Iteration 7
+
+| **Member** | **Contributions / Description** | **Issues** | **Commits** |
+|------------|---------------------------------|------------|-------------------|
+| **@SomiyaC** |  |  |  |
+| **@nicpuertas** |  |  |  |
+| **@SoniaMarrocco** |  |  |  |
+| **@MCSTEVE1000** |  |  |  |
+| **@11aman11** |  |  |  |
+| **@Cheese5teak** |  |  |  |
+| **@omar-haha** |  |  |  |
+| **@YFrancis10** |  |  |  |
+| **@mcndl13** |  |  |  |
+| **@MomoG221** |  |  |  |
+| **@Valentino514** |  |  |  |
+se5teak** |  |  |  |
 | **@omar-haha** |  |  |  |
 | **@YFrancis10** |  |  |  |
 | **@mcndl13** |  |  |  |
