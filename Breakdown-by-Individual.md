@@ -185,7 +185,7 @@ d with design decisions for bookmark feature UI/UX implementation with **@SoniaM
 
 | **Member** | **Contributions / Description** | **Issues** | **Commits** |
 |------------|---------------------------------|------------|-------------------|
-| **@SomiyaC** |  |  |  |
+| **@SomiyaC** | - Implemented the bookmark saving functionality on the main scroll page with **@11aman11** <br>- Implemented the individual bookmark page and functionality with **@11aman11** <br>- Discussed and helped **@SoniaMarrocco** implement the categories feature for the bookmark page | [#361](https://github.com/MeMantraa/MeMantra/issues/361)<br>[#364](https://github.com/MeMantraa/MeMantra/issues/364)<br>[#365](https://github.com/MeMantraa/MeMantra/issues/365)|[949de2f](https://github.com/MeMantraa/MeMantra/commit/949de2fc134989b096568fd4b179d3ae26bbb839)<br>[eec0f31](https://github.com/MeMantraa/MeMantra/commit/eec0f31d4e54dcfbe3f28b1235d6655d185aa330)<br>[93d60b5](https://github.com/MeMantraa/MeMantra/commit/93d60b56cf9c86f77fd713b5c04b874eb80970a2)<br>[c0ac2e5](https://github.com/MeMantraa/MeMantra/commit/c0ac2e57ec18f48eb0405dccb0f62f22b9268e45)<br>[e787085](https://github.com/MeMantraa/MeMantra/commit/e787085eac4d20a44533d71f1c90ab4ffb807aef)<br>[6b81596](https://github.com/MeMantraa/MeMantra/commit/6b81596f5bd7b95124e299e55a31c39772bbf3e3)<br>[2ef8392](https://github.com/MeMantraa/MeMantra/commit/2ef839216cfa072bfe6f7ccac20c1b3c9037b1c5)<br>[ebfabfa](https://github.com/MeMantraa/MeMantra/commit/ebfabfa4fad03965808559d0df05d772da869e7c) |
 | **@nicpuertas** |  |  |  |
 | **@SoniaMarrocco** |  |  |  |
 | **@MCSTEVE1000** |  |  |  |
