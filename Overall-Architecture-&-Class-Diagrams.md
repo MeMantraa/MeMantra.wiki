@@ -38,7 +38,14 @@
 #### Admin deletes Mantra
 ![Sequence3](https://github.com/user-attachments/assets/0a58dadd-89c1-420e-a516-5f29aa5edd8f)
 
-## JWT Authentication Justification
+## Architectural Design Decisions
+
+#### Service Layer Between Controllers and Database
+MeMantra uses a dedicated service layer between API controllers and the database to separate HTTP concerns from business logic. Controllers handle request validation, authentication, and response formatting, while services encapsulate domain rules and coordinate database operations.
+
+This separation improves maintainability, testability, and reusability, and allows database access to evolve independently of routing logic.
+
+#### JWT Authentication Justification
 The system uses JWT-based authentication to support a stateless, mobile-first architecture. JWTs allow the backend to remain scalable without server-side session storage and integrate naturally with the React Native client. Authorization data is embedded in token claims and enforced via middleware, enabling consistent access control across all protected endpoints.
 
 ### The Me Mantra database follows a relational design: 
