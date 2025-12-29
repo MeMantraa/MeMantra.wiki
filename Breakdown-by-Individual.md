@@ -110,7 +110,7 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 | **@Cheese5teak** |-After attempting to identify the commit causing the bug I was experiencing in issue [#355](https://github.com/MeMantraa/MeMantra/issues/355), new version of main was pushed and the bug was no longer reproducible.<br/> -After researching with **@mcndl13**, I decided to close the issue and focus efforts on a new issue.<br/> -Researched Feature Flags and assembled a research document containing a preliminary implementation plan.<br/> -Will discuss with backend and dB teams to determine the best implementation strategy for feature flags, as well as refactor plans to add them to existing code. |[#355](https://github.com/MeMantraa/MeMantra/issues/355) [#368](https://github.com/MeMantraa/MeMantra/issues/368)|  |
 | **@omar-haha** |  |  |  |
 | **@YFrancis10** |- Worked on the missing documentation items that were mentioned in the given feedback from the professor.<br/> -Made 3 sequence diagrams that describe the flow of data and interaction between components.<br/> - Justified the use of JWT and the architecture model we are using. |[#373](https://github.com/MeMantraa/MeMantra/issues/373) [#374](https://github.com/MeMantraa/MeMantra/issues/374)| |
-| **@mcndl13** |  |  |  |
+| **@mcndl13** |- Worked on fixing code. scanning issues flagged by codeQL. However its seems that the analysis was having a hard time to pick up on the sanitization. | [#371](https://github.com/MeMantraa/MeMantra/issues/371)  | [3fdea4](https://github.com/MeMantraa/MeMantra/commit/3fdea4e0c0ba0bf887ab1c8a016569fcb7a31b3c) |
 | **@MomoG221** |  |  |  |
 | **@Valentino514** |  |  |  |
 
