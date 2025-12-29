@@ -28,6 +28,11 @@
   />
 </p>
 
+## 4. Sequence Diagrams
+#### HomeScreen opening and loading mantras
+<img width="12792" height="5825" alt="Sequence1" src="https://github.com/user-attachments/assets/e561dc52-64ea-4ae7-9bcc-241bc2d117c6" />
+
+
 ### The Me Mantra database follows a relational design: 
 
 | **Table** | **Purpose** | **Key Relationships / Notes** |
