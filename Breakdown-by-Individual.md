@@ -112,7 +112,7 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 | **@YFrancis10** |- Worked on the missing documentation items that were mentioned in the given feedback from the professor.<br/> -Made 3 sequence diagrams that describe the flow of data and interaction between components.<br/> - Justified the use of JWT and the architecture model we are using. |[#373](https://github.com/MeMantraa/MeMantra/issues/373) [#374](https://github.com/MeMantraa/MeMantra/issues/374)| |
 | **@mcndl13** |- Worked on fixing code. scanning issues flagged by codeQL. However its seems that the analysis was having a hard time to pick up on the sanitization. | [#371](https://github.com/MeMantraa/MeMantra/issues/371)  | [3fdea4](https://github.com/MeMantraa/MeMantra/commit/3fdea4e0c0ba0bf887ab1c8a016569fcb7a31b3c) |
 | **@MomoG221** | - Implemented the Forgot Password workflow from the login screen. <br>- Enabled email delivery of password reset verification codes. <br>- Added validation logic to verify the reset code and handle errors.| #339 | [Iteration 6 commits](https://github.com/MeMantraa/MeMantra/commits/feature-339-forgot-password/?author=MomoG221&since=2025-12-22&until=2025-12-28) |
-| **@Valentino514** |  |  |  |
+| **@Valentino514** |Worked on supporting text messaging between users and implementing sharing mantras feature | [#370](https://github.com/MeMantraa/MeMantra/issues/370) | [907a17c](https://github.com/MeMantraa/MeMantra/commit/907a17cef2e50bc86d7f0f4f91eaa321ef074666) |
 
 ---
 
