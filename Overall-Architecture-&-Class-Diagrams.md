@@ -35,6 +35,8 @@
 #### Admin creates Mantra
 ![Sequence2](https://github.com/user-attachments/assets/e16acf34-3137-445d-bdd5-95614cc000c5)
 
+#### Admin deletes Mantra
+![Sequence3](https://github.com/user-attachments/assets/0a58dadd-89c1-420e-a516-5f29aa5edd8f)
 
 
 ### The Me Mantra database follows a relational design: 
