@@ -38,6 +38,8 @@
 #### Admin deletes Mantra
 ![Sequence3](https://github.com/user-attachments/assets/0a58dadd-89c1-420e-a516-5f29aa5edd8f)
 
+## JWT Authentication Justification
+The system uses JWT-based authentication to support a stateless, mobile-first architecture. JWTs allow the backend to remain scalable without server-side session storage and integrate naturally with the React Native client. Authorization data is embedded in token claims and enforced via middleware, enabling consistent access control across all protected endpoints.
 
 ### The Me Mantra database follows a relational design: 
 
