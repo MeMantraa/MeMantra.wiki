@@ -38,7 +38,7 @@
 #### Admin deletes Mantra
 ![Sequence3](https://github.com/user-attachments/assets/0a58dadd-89c1-420e-a516-5f29aa5edd8f)
 
-## Architectural Design Decisions
+## 5. Architectural Design Decisions
 
 #### Service Layer Between Controllers and Database
 MeMantra uses a dedicated service layer between API controllers and the database to separate HTTP concerns from business logic. Controllers handle request validation, authentication, and response formatting, while services encapsulate domain rules and coordinate database operations.
