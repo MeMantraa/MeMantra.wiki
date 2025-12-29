@@ -32,6 +32,9 @@
 #### HomeScreen opening and loading mantras
 ![Sequence1](https://github.com/user-attachments/assets/3a499a3e-9326-4c9e-81f0-bc0ec0738757)
 
+#### Admin creates Mantra
+![Sequence2](https://github.com/user-attachments/assets/e16acf34-3137-445d-bdd5-95614cc000c5)
+
 
 
 ### The Me Mantra database follows a relational design: 
