@@ -130,7 +130,7 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 | **@YFrancis10** |  |  |  |
 | **@mcndl13** |  |  |  |
 | **@MomoG221** |  |  |  |
-| **@Valentino514** |  |  |  |
+| **@Valentino514** |Finalized and pushed code for text messaging between users, updating the db and implementing sharing mantras feature | [#370](https://github.com/MeMantraa/MeMantra/issues/370) | [907a17c](https://github.com/MeMantraa/MeMantra/commit/907a17cef2e50bc86d7f0f4f91eaa321ef074666) |
 
 ---
 
@@ -148,7 +148,7 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 | **@YFrancis10** |  |  |  |
 | **@mcndl13** |  |  |  |
 | **@MomoG221** |  |  |  |
-| **@Valentino514** |Finalized and pushed code for text messaging between users, updating the db and implementing sharing mantras feature | [#370](https://github.com/MeMantraa/MeMantra/issues/370) | [907a17c](https://github.com/MeMantraa/MeMantra/commit/907a17cef2e50bc86d7f0f4f91eaa321ef074666) |
+| **@Valentino514** |  |  |  |
 
 ---
 
