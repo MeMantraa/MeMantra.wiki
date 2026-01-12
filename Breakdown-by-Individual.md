@@ -121,7 +121,7 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 | **Member** | **Contributions / Description** | **Issues** | **Commits** |
 |------------|---------------------------------|------------|-------------------|
 | **@SomiyaC** |  |  |  |
-| **@nicpuertas** |  |  |  |
+| **@nicpuertas** | - Continued to work and finished implementing the notification architecture<br>- Implemented the design of notification content with mantra text and CTA| [#175](https://github.com/MeMantraa/MeMantra/issues/175)<br>[#176](https://github.com/MeMantraa/MeMantra/issues/176) | [Commit log](https://github.com/MeMantraa/MeMantra/commits/feature-175-implement-push-notification-system?author=nicpuertas&since=2025-12-30&until=2026-01-12) |
 | **@SoniaMarrocco** |  |  |  |
 | **@MCSTEVE1000** |  |  |  |
 | **@11aman11** |  |  |  |
