@@ -63,5 +63,28 @@ The system uses JWT-based authentication to support a stateless, mobile-first ar
 | **Reminder** | Manages user-set reminders for specific mantras with scheduling and status options. | Links User and Mantra tables; supports daily or recurring reminders. |
 | **RecommendationLog** | Stores automatically generated mantra recommendations and their reasoning. | Connects User and Mantra tables; supports future Algorithm-based personalization. |
 
+## 6. CBT Integration Details
+
+**How CBT Differentiates MeMantra**
+
+Unlike simple affirmation apps, every mantra in MeMantra includes structured CBT components:
+
+| Component | Purpose |
+|-----------|---------|
+| **The Mantra** | Core affirmation statement |
+| **Negative Thought Replaced** | Identifies the cognitive distortion being challenged |
+| **CBT Principle** | Names the therapeutic technique (cognitive restructuring, thought challenging, etc.) |
+| **Background** | Context and research supporting effectiveness |
+| **Jamie's Take** | Founder's personal insight and practical application |
+| **References** | Academic or clinical sources |
+
+**Therapeutic Integration**
+
+MeMantra is designed to complement professional therapy, not replace it:
+- Users in therapy can use mantras as between-session reinforcement
+- Content aligns with established CBT practices taught by therapists
+- Clear disclaimers direct users to professional help when needed
+- Crisis resources (hotlines, mental health links) are accessible in-app
+
 
 Each table collectively supports key Me Mantra features such as user personalization, mantra categorization, reminders, and recommendations while maintaining modular and scalable relationships.
