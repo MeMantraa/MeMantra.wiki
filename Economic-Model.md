@@ -35,6 +35,26 @@ MeMantra's subscription pricing is competitive within the mental wellness app ma
 3. **Personalization Engine**: Recommendations based on user preferences and engagement history justify ongoing subscription value.
 4. **Accessibility**: Affordable entry point for students and individuals who cannot afford therapy ($200+/session) but want evidence-based mental health support.
 
+**User Acquisition Plan**
+
+| Channel | Strategy | Target Audience |
+|---------|----------|-----------------|
+| **Where I Thrive Partnership** | Cross-promotion through Jamie's existing platform | Students, young professionals |
+| **University Outreach** | Partner with student wellness centers, offer institutional discounts | College students experiencing academic stress |
+| **Social Media** | Short-form content (TikTok, Instagram Reels) demonstrating mantra practice | Mental health-conscious Gen Z/Millennials |
+| **Content Marketing** | Blog posts on CBT techniques, mantra benefits | Organic search traffic seeking mental health resources |
+| **App Store Optimization** | Keywords targeting "CBT app", "mental wellness", "affirmations" | Users actively searching for wellness apps |
+
+**Conversion Funnel**
+
+```
+Awareness → Interest → Trial → Subscription → Retention
+    ↓          ↓         ↓          ↓            ↓
+ Social     Free web   App       Paid        Reminders,
+ media     content    download  unlock      new content,
+            samples    + trial              personalization
+```
+
 **Conversion Strategy**
 
 The freemium model builds trust before purchase:
