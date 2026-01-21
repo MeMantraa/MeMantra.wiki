@@ -14,3 +14,39 @@
 - Users will experience decreased stress and increased well-being. 
 - User's will also learn how to maintain routine longterm.
 - User's will learn the positive impacts of daily affirmations and mantras and their potential impact on mental health, mental stability, and overall positive state of being
+
+### Section: Value Proposition & Pricing Justification
+
+**Why $20-25/Year is Justified**
+
+MeMantra's subscription pricing is competitive within the mental wellness app market:
+
+| App | Annual Price | Features |
+|-----|-------------|----------|
+| Headspace | $69.99 | Meditation, sleep |
+| Calm | $69.99 | Meditation, stories |
+| BetterHelp | $260-$400 | Therapy sessions |
+| **MeMantra** | **$20-25** | CBT-based mantras, personalization |
+
+**Our price point is 70% lower than competitors** while offering:
+
+1. **Clinically-Grounded Content**: Each mantra includes CBT explanations, not just affirmations
+2. **Depth Over Volume**: Quality therapeutic content with background, research references, and practical application
+3. **Personalization Engine**: Recommendations based on user preferences, mood tracking, and engagement history
+4. **Accessibility**: Affordable entry point for students and individuals seeking mental health support
+
+**Conversion Strategy**
+
+```
+Free Web Access → App Download → Freemium Trial → Paid Subscription
+      ↓                ↓               ↓                ↓
+  5 mantras      15 mantras      30-day full      Full library +
+  + limited      + basic         access           personalization
+  info           features                         + reminders
+```
+
+**Revenue Projections**
+
+- Target: 10,000 users in Year 1 at 10% conversion rate = 1,000 paid subscribers
+- Revenue: 1,000 x $22.50 (avg) = $22,500 ARR
+- Break-even: ~200 subscribers covers infrastructure costs
