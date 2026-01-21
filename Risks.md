@@ -2,23 +2,54 @@
 
 
 ## Top Risks and Societal Risks
-- Risk 1: Quality of CBT Content
+**Risk 1: Quality of CBT Content**
 
-  If CBT principles behind the mantras are oversimplified or too shallow, users will not use the app nor find it beneficial over competitor applications. 
+If CBT principles behind the mantras are oversimplified or too shallow, users will not use the app nor find it beneficial over competitor applications. 
 
-  Mitigation: 
+Mitigation: 
 User stories were prioritized to make sure each mantra includes CBT based explanations, making them more impactful that simply the mantra.
-- Risk 2: Content Scalability
 
-  If not enough mantras can be curated with high quality explanations, the library will lose value
+**Risk 2: Content Scalability**
 
-  Mitigation: This issue is addressed by creating a mantra template early on, making it easier for Jamie (or any allowed user) to generate in depth mantras. Each mantra is assured to include in depth explanations, background, CBT principles and more, to go beyond simple affirmations. We recognize that this is an app to understand few mantras in depth, rather than as many mantras read as possible.
-- Risk 3: Weak Personalized Recommendations
+If not enough mantras can be curated with high quality explanations, the library will lose value
 
-  If bookmarked and liked based recommendation algorithm suggests repetitive or irrelevant mantras, users may feel app is not personalized.
+Mitigation: This issue is addressed by creating a mantra template early on, making it easier for Jamie (or any allowed user) to generate in depth mantras. Each mantra is assured to include in depth explanations, background, CBT principles and more, to go beyond simple affirmations. We recognize that this is an app to understand few mantras in depth, rather than as many mantras read as possible.
+
+**Risk 3: Weak Personalized Recommendations**
+
+If bookmarked and liked based recommendation algorithm suggests repetitive or irrelevant mantras, users may feel app is not personalized.
   
-  Mitigation: The recommendation system combines user likes/scores with genre/category tags. This provides basic personalization while promoting related categories to the users, while preventing repetition.
+Mitigation: The recommendation system combines user likes/scores with genre/category tags. This provides basic personalization while promoting related categories to the users, while preventing repetition.
 
+**Risk 4: Subscription Value Perception**
+
+Users may question paying $20-25/year when free affirmation apps and AI chatbots exist.
+
+Mitigation:
+- Clear differentiation: MeMantra provides CBT-grounded therapeutic content, not generic affirmations
+- Each mantra includes background, cognitive distortion identification, and practical application—depth competitors lack
+- 30-day free trial allows users to experience value before committing
+- Testimonials and engagement metrics demonstrate outcomes
+
+**Risk 5 - Content Scalability Without User Generation**
+
+Relying solely on curated content limits library growth.
+
+Mitigation:
+- Current scope: Jamie creates all mantras ensuring quality and CBT alignment
+- Future possibility: A verified contributor program could allow mental health professionals or trained users to submit content with expert review
+- Verification would require: safety screening, CBT accuracy check, and editorial approval
+- User-generated content is not currently planned but remains a viable scaling option
+
+**Risk 6 - Competition from AI Tools**
+
+Concern: Free AI tools (ChatGPT, etc.) can generate affirmations on demand.
+
+Mitigation:
+- AI lacks consistent CBT grounding and clinical review
+- MeMantra content is curated and verified, not generated on-the-fly
+- Future benefit: AI could potentially assist with personalized mantra suggestions based on user context (life events, mood patterns), but would require careful implementation to maintain therapeutic accuracy
+- AI-assisted features are not currently planned but could enhance personalization if pursued
 ## Fatal Risks
 
 - Fatal Risk 1: No Demonstrable Differentiation
