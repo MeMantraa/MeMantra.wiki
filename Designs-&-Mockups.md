@@ -108,7 +108,7 @@ In this iteration, the profile screen was refined and mockups for the settings s
 
 This section presents the updated mockups and screen designs developed for Release 1. 
 <p align="center">
-<img width="1009" height="704" alt="image" src="https://github.com/user-attachments/assets/aa297c55-0de8-451c-9a7b-f9ab096eba9d" />
+<img  height="750" alt="image" src="https://github.com/user-attachments/assets/aa297c55-0de8-451c-9a7b-f9ab096eba9d" />
 <img height="450" alt="image" src="https://github.com/user-attachments/assets/d6d7f3f1-691e-4b71-ada9-c3dbea151c7a" />
 </p>
 .......
