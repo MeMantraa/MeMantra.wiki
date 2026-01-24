@@ -76,12 +76,12 @@ Major mockup design change: navbar now includes profile and messaging option.
 This iteration introduces mockups for the messaging experience, including the messages list and individual chat screens. The designs explore conversation hierarchy, message alignment, and visual distinction between sent and received messages, while maintaining consistency with the app’s color theme. A typing state is also shown to illustrate active conversation and input behavior within the chat flow.
 
 <p align="center">
-<img height="450" alt="image" src="https://github.com/user-attachments/assets/1e28d2fb-109e-433c-bfb9-cbfecb3d5e39" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/1e28d2fb-109e-433c-bfb9-cbfecb3d5e39" />
 </p>
 This iteration included brainstorming potential implementation of color themes. The stakeholder would like users to be able to choose from certain colour themes and images to customize app theme to user preference. Certain colour themes were designed, but further acceptance is still needed from stakeholder. 
 
 <p align="center">
-<img width="855" height="308" alt="image" src="https://github.com/user-attachments/assets/9af1f3e8-d4e1-48c3-941a-05fe1d6a1831" />
+<img width="855" alt="image" src="https://github.com/user-attachments/assets/9af1f3e8-d4e1-48c3-941a-05fe1d6a1831" />
 </p>
 
 ## Iteration 7:
@@ -108,7 +108,7 @@ In this iteration, the profile screen was refined and mockups for the settings s
 
 This section presents the updated mockups and screen designs developed for Release 1. 
 <p align="center">
-<img  height="750" alt="image" src="https://github.com/user-attachments/assets/aa297c55-0de8-451c-9a7b-f9ab096eba9d" />
-<img height="450" alt="image" src="https://github.com/user-attachments/assets/d6d7f3f1-691e-4b71-ada9-c3dbea151c7a" />
+<img  width="900" alt="image" src="https://github.com/user-attachments/assets/aa297c55-0de8-451c-9a7b-f9ab096eba9d" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/d6d7f3f1-691e-4b71-ada9-c3dbea151c7a" />
 </p>
 .......
