@@ -73,10 +73,42 @@ Major mockup design change: navbar now includes profile and messaging option.
 </p>
 
 ### Mockups
-The only mockup design that was brainstormed during these iterations were potential implementation of color themes. The stakeholder would like users to be able to choose from certain colour themes and images to customize app theme to user preference. Certain colour themes were designed, but further acceptance is still needed from stakeholder. 
+This iteration introduces mockups for the messaging experience, including the messages list and individual chat screens. The designs explore conversation hierarchy, message alignment, and visual distinction between sent and received messages, while maintaining consistency with the app’s color theme. A typing state is also shown to illustrate active conversation and input behavior within the chat flow.
+
+<p align="center">
+<img height="450" alt="image" src="https://github.com/user-attachments/assets/1e28d2fb-109e-433c-bfb9-cbfecb3d5e39" />
+</p>
+This iteration included brainstorming potential implementation of color themes. The stakeholder would like users to be able to choose from certain colour themes and images to customize app theme to user preference. Certain colour themes were designed, but further acceptance is still needed from stakeholder. 
 
 <p align="center">
 <img width="855" height="308" alt="image" src="https://github.com/user-attachments/assets/9af1f3e8-d4e1-48c3-941a-05fe1d6a1831" />
 </p>
+
 ## Iteration 7:
+
+### Mockups
+In this iteration, additional mockups were created for the notification settings, focusing on how users configure notification preferences and manage delivery options. The designs introduce controls to enable or disable all push notifications, allow users to schedule mantra reminders by selecting specific days and times, and support integration with smartwatch notifications to trigger prompts based on body signals. These mockups emphasize clarity, flexibility, and ease of customization for notification behavior.
+
+<p align="center">
+<img height="450" alt="image" src="https://github.com/user-attachments/assets/1f36ee49-cd9a-413d-bce6-777d42fc40d3" />
+<img height="450" alt="image" src="https://github.com/user-attachments/assets/0eef83d8-c5e3-4853-9c42-85e2c6f45bb8" />
+<img height="450" alt="image" src="https://github.com/user-attachments/assets/631bea70-96e6-483f-a0e0-d08e8760c7eb" />
+</p>
+
+## Iteration 8 (Release 2):
+
+### Mockups
+In this iteration, the profile screen was refined and mockups for the settings screens were created. The profile screen remains within the core app color theme to preserve visual consistency, while the settings screens use a white background with grey, theme-styled elements to visually separate configuration tasks from the main app experience.
+
+<p align="center">
+
+<img width="240" alt="image" src="https://github.com/user-attachments/assets/607d5a19-6eab-40ba-a4be-7c060cfa29af" />
+<img width="240" alt="image" src="https://github.com/user-attachments/assets/434dce76-dcd1-4aa1-9581-fd521a8dc52e" />
+</p>
+
+This section presents the updated mockups and screen designs developed for Release 1. 
+<p align="center">
+<img width="1009" height="704" alt="image" src="https://github.com/user-attachments/assets/aa297c55-0de8-451c-9a7b-f9ab096eba9d" />
+<img height="450" alt="image" src="https://github.com/user-attachments/assets/d6d7f3f1-691e-4b71-ada9-c3dbea151c7a" />
+</p>
 .......
