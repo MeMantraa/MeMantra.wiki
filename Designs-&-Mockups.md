@@ -62,4 +62,21 @@ This section presents the updated mockups and screen designs developed for Relea
 <img width="700"  alt="Screenshot 2025-11-08 at 3 28 53 PM" src="https://github.com/user-attachments/assets/be91cd02-b63f-41b8-9021-af5ebe8055e3" />
 
 </p>
+
+## Iteration 5 & 6:
+### Design 
+Release 1 solidified many of the design choices with the stakeholder. In iteration 5 and 6, the main focus was applying these choices to the app itself. This included the focus screen, applying typography, and designing and integrating certain reusable components. 
+
+Major mockup design change: navbar now includes profile and messaging option. 
+<p align="center">
+<img width="239" height="495" alt="image" src="https://github.com/user-attachments/assets/1e85133b-7b2f-4b6e-af94-5c59f5a3ff54" /> 
+</p>
+
+### Mockups
+The only mockup design that was brainstormed during these iterations were potential implementation of color themes. The stakeholder would like users to be able to choose from certain colour themes and images to customize app theme to user preference. Certain colour themes were designed, but further acceptance is still needed from stakeholder. 
+
+<p align="center">
+<img width="855" height="308" alt="image" src="https://github.com/user-attachments/assets/9af1f3e8-d4e1-48c3-941a-05fe1d6a1831" />
+</p>
+## Iteration 7:
 .......
