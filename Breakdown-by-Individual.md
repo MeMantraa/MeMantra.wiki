@@ -140,7 +140,7 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 |------------|---------------------------------|------------|-------------------|
 | **@SomiyaC** |  |  |  |
 | **@nicpuertas** |  |  |  |
-| **@SoniaMarrocco** |  |  |  |
+| **@SoniaMarrocco** | - Refactor existing code that used basic css to use native wind instead.<br> - Create and finalize mockups for notification page, messaging feature, and clarified profile options<br> -  Create tests for new profile page and improving coverage for low coverage frontend files.<br> - Documentation: Designs and Mockups and risks. | [#395](https://github.com/MeMantraa/MeMantra/issues/395) |[Iteration 8 Commit Log](https://github.com/MeMantraa/MeMantra/commits/main/?since=2026-01-12&until=2026-01-26&author=SoniaMarrocco) |
 | **@MCSTEVE1000** |  |  |  |
 | **@11aman11** |  |  |  |
 | **@Cheese5teak** |  |  |  |
