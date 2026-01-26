@@ -10,13 +10,13 @@ Our planned rollout strategy follows the required stages:
 5. **Full release** → Public deployment once the app meets stability, security, and feature completeness requirements.  
 
 ---
-## Infrastructure Deployment
+## 1. Infrastructure Deployment
 
 We will be deploying our technologies to hosted environments throughout the project’s development cycle.  
 While full deployment will be achieved later, some components, such as the database, are prioritized early to ensure a consistent and collaborative development process.  
 Certain deployments, like the **Database Deployment**, have been initialized from the start to support core backend functionalities, while others will be planned and deployed progressively as the project evolves or closer to the production release for stakeholders.  
 Further deployment strategies and release plans will be refined as the project moves into later iterations.
-## Database Deployment: On Neon
+## A. Database Deployment: On Neon
 
 The database is a critical component of the Me Mantra backend, responsible for storing and synchronizing all mantra, user, and collection data across the system.  
 To ensure consistency and shared access among all developers, we migrated from a local PostgreSQL setup to a **hosted PostgreSQL instance on [Neon](https://neon.tech/)**.
@@ -74,19 +74,3 @@ flowchart TD
     CI --> Docker
     Docker --> Hosting
     Hosting --> Backend
-
----
-## User Acquisition Strategy
-
-### A. Team and Stakeholder testing
-This release includes the deployment on google app store in order for team members to test out the application. This also includes stakeholder testing and feedback which is essential for understanding the current functionality of the application.
-
-### B. Small release to Public
-This will consist of a small population of 5 to 20 people to test the functionality of the application. This will reveal the weak points that must be fixed in order to ensure usability of the application.
-
-### C. Soft Launch + Controlled Exposure 
-The application will be lightly advertised on channels such as reddit and also talked about at University. The stakeholder also owns a fitness company which we will attempt to gain users from. This is a good strategy because the application will attract people who are well-being focused which is similar to what the stakeholders current company does. 
-
-### D. Free Trials and Sharing
-We will offer 1 week free trials to individuals and we will also include opportunities throughout the application to send Mantras to friends. This link will lead individuals to download the application.
-
