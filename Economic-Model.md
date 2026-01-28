@@ -31,7 +31,7 @@ MeMantra's subscription pricing is competitive within the mental wellness app ma
 **Our price point is 70% lower than competitors** while offering:
 
 1. **Clinically-Grounded Content**: Each mantra includes CBT explanations, not just affirmations. Users pay for therapeutic depth, not volume.
-2. **Expert Curation**: All mantras are created by Jamie and reviewed for CBT accuracy—this is professional content, not crowdsourced affirmations.
+2. **Expert Curation**: All mantras are created by Jamie and reviewed for CBT accuracy: this is professional content, not crowdsourced affirmations.
 3. **Personalization Engine**: Recommendations based on user preferences and engagement history justify ongoing subscription value.
 4. **Accessibility**: Affordable entry point for students and individuals who cannot afford therapy ($200+/session) but want evidence-based mental health support.
 
