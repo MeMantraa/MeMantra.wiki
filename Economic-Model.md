@@ -23,9 +23,9 @@ MeMantra's subscription pricing is competitive within the mental wellness app ma
 
 | App | Annual Price | Features |
 |-----|-------------|----------|
-| Headspace | $69.99 | Meditation, sleep |
-| Calm | $69.99 | Meditation, stories |
-| BetterHelp | $260-$400 | Therapy sessions |
+| Headspace | $89.99 | Meditation, sleep |
+| Calm | $99.99 | Meditation, stories |
+| BetterHelp | $260-$400/month | Therapy sessions |
 | **MeMantra** | **$20-25** | CBT-based mantras, personalization |
 
 **Our price point is 70% lower than competitors** while offering:
