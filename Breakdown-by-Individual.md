@@ -148,7 +148,7 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 | **@YFrancis10** |  |  |  |
 | **@mcndl13** |  |  |  |
 | **@MomoG221** |  |  |  |
-| **@Valentino514** |  |  |  |
+| **@Valentino514** | Updated the messaging feature, to only show users based on the search filter rather than all users of the app <br> fixed security issue showing emails of all the users of the app <br> Updated general class diagram to represent new features added over the last release <br> Updated sign in page by removing the google authentication <br> updated tests to reflect changes made | [#420](https://github.com/MeMantraa/MeMantra/issues/420) <br>  [#407](https://github.com/MeMantraa/MeMantra/issues/407) <br>  [#406](https://github.com/MeMantraa/MeMantra/issues/406)  | [22bfad2](https://github.com/MeMantraa/MeMantra/pull/421/commits/22bfad2953de14bdf2c1e1e0e29796c2b838cb5c) <br> [33b266a](https://github.com/MeMantraa/MeMantra/pull/414/commits/33b266a9f9faabc08a2f6877b30807a31be9b8fd) <br> [176b014](https://github.com/MeMantraa/MeMantra/pull/408/commits/176b01406d38f2fb66e88f6c374ae76aa9c218e2) <br> [d03e028](https://github.com/MeMantraa/MeMantra/pull/408/commits/d03e0287aa183874f9ee5ee04a873b43a7df7d34) <br> [9a763b3](https://github.com/MeMantraa/MeMantra/pull/408/commits/9a763b3860585d027924b75cd17a28ef661f1eb0) |
 
 ---
 
