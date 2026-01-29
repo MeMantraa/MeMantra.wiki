@@ -36,7 +36,7 @@ The database has been **initialized and pre-populated with some data**, ensuring
 This shared setup also makes it easy to extend or migrate to production infrastructure in the future.
 ## Deployment Diagram
 
-![Deployment](https://github.com/user-attachments/assets/c42c5ae0-896b-40a7-8bc6-4d976be40944)
+![Deployment](https://github.com/user-attachments/assets/0682ea3a-f98a-4a17-ba21-24f180005bea)
 
 ---
 ## User Acquisition Strategy
