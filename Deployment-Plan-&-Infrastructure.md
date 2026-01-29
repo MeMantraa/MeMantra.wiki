@@ -36,46 +36,7 @@ The database has been **initialized and pre-populated with some data**, ensuring
 This shared setup also makes it easy to extend or migrate to production infrastructure in the future.
 ## Deployment Diagram
 
-```mermaid
-flowchart TD
-    subgraph MobileApp["Mobile App: React Native + Expo"]
-        UI["UI: Tailwind (NativeWind)"]
-        State["Redux Toolkit + React Query"]
-        Forms["React Hook Form + Zod"]
-        Notifications["Expo Notifications + FCM"]
-    end
-
-    subgraph Backend["Backend: Node.js 22 + Express"]
-        Routes["Zod-validated routes"]
-        Auth["Clerk / Auth0"]
-        API["REST API"]
-        Jobs["BullMQ workers"]
-    end
-
-    subgraph Infra["Infrastructure"]
-        DB["PostgreSQL (Neon / Supabase)"]
-        Cache["Redis (Upstash)"]
-        Storage["S3 (Cloudflare R2)"]
-    end
-
-    subgraph DevOps["DevEx, CI/CD & Security"]
-        CI["GitHub Actions"]
-        Build["EAS Build & OTA Updates"]
-        Docker["Docker (API + worker)"]
-        Hosting["Fly.io / Railway"]
-        Analytics["Firebase Analytics + Sentry"]
-    end
-
-    MobileApp --> Backend
-    Backend --> DB
-    Backend --> Cache
-    Backend --> Storage
-    CI --> Build
-    CI --> Docker
-    Docker --> Hosting
-    Hosting --> Backend
-
-```
+![Deployment](https://github.com/user-attachments/assets/c42c5ae0-896b-40a7-8bc6-4d976be40944)
 
 ---
 ## User Acquisition Strategy
