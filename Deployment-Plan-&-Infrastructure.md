@@ -69,4 +69,4 @@ The feedback indicated strong exploratory engagement but highlighted several key
 This feedback directly informed the priorities for post–Release 2, which include completing in-progress features, improving UI consistency and readability, and emphasizing onboarding and sharing improvements ahead of the final release.
 
 Here is proof of the release 2 feedback.
-<img width="1153" height="646" alt="image" src="https://github.com/user-attachments/assets/549e8cdb-7304-46d2-a48b-98b5d5e40580" />
+<img width="1553" height="646" alt="image" src="https://github.com/user-attachments/assets/549e8cdb-7304-46d2-a48b-98b5d5e40580" />
