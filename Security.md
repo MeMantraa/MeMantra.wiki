@@ -78,6 +78,7 @@ In contrast to the closed issues:
 
 As it can be observed we focused more and fixing any High severity issues.
 
+### Release 2
 <img width="1069" height="388" alt="image" src="https://github.com/user-attachments/assets/b8b6f6e9-64a1-482e-a250-0f91decbcfde" />
 
 <img width="1091" height="521" alt="image" src="https://github.com/user-attachments/assets/4bf28043-0a66-49a2-ba89-fdc76bcbfc5c" />
