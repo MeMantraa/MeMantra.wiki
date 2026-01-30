@@ -51,6 +51,11 @@
 
 ## Analytics
 - **PostHog** – Open-source product analytics tool for engagement tracking, funnels, and retention.  
+<img width="774" height="334" alt="image" src="https://github.com/user-attachments/assets/8380858f-8c21-418d-9a89-c172d174fb00" />
+<img width="983" height="419" alt="image" src="https://github.com/user-attachments/assets/89c874a6-430b-40a7-88e9-b00a4a2dc93f" />
+<img width="684" height="376" alt="image" src="https://github.com/user-attachments/assets/89dd899e-1e1e-4159-89be-4a5ad4a5e6a2" />
+
+
 - **Postgres event logging (user_events table)** – Custom lightweight tracking of user actions.  
 - **Jest Coverage Reports** – Ensures test quality and code coverage metrics.
 - **Sentry** - Error tracking.  
