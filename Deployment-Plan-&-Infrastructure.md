@@ -52,3 +52,21 @@ The application will be lightly advertised on channels such as reddit and also t
 
 ### D. Free Trials and Sharing
 We will offer 1 week free trials to individuals and we will also include opportunities throughout the application to send Mantras to friends. This link will lead individuals to download the application.
+
+
+---
+## Release 2 User Feedback Summary
+
+As part of Release 2, user feedback was gathered to validate the deployed build and assess usability, feature completeness, and overall user engagement. Testing was conducted with a small group of peers, family members, students, and a stakeholder through guided task-based sessions, followed by in-app [surveys](https://us.posthog.com/external_surveys/019c0636-ab6a-0000-8d35-bcc638155211).
+
+Analytics collected via PostHog revealed:
+- **Total users:** 20 (with 17 valid survey responses)
+- **Average session duration:** Approximately 8 minutes and 29 seconds
+- **Average events per session:** Approximately 236 events
+
+The feedback indicated strong exploratory engagement but highlighted several key issues affecting usability. Users reported incomplete features, problems with UI visibility, and inconsistent styling across different screens. While users had a positive response to the overall concept and visual design, they expressed frustration regarding missing or partially implemented functionality.
+
+This feedback directly informed the priorities for post–Release 2, which include completing in-progress features, improving UI consistency and readability, and emphasizing onboarding and sharing improvements ahead of the final release.
+
+Here is proof of the release 2 feedback.
+<img width="1153" height="646" alt="image" src="https://github.com/user-attachments/assets/549e8cdb-7304-46d2-a48b-98b5d5e40580" />
