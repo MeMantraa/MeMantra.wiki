@@ -1,6 +1,6 @@
 # Overall Architecture & Class Diagrams
 
-## 1. High-Level System Architecture diagram [Issue #21](https://github.com/YFrancis10/MeMantra/issues/21)
+## 1. High-Level System Architecture diagram (MVC) [Issue #21](https://github.com/YFrancis10/MeMantra/issues/21)
 <img width="492" height="760" alt="image" src="https://github.com/user-attachments/assets/383878b3-a2c9-409c-b76b-51abf3089158" />
 
 #### Data Flow
@@ -23,11 +23,7 @@ link: https://drive.google.com/file/d/1XJfxJ_K3LmPttFLHFSPUb7TDt1W84-1x/view?usp
 
 ## 3. Database Schema
 
-<p align="center">
-  <img 
-    src="https://github.com/user-attachments/assets/4f19dc04-e23f-4445-a81e-5f3ae90f801f" style="width:100%; max-width:1100px; height:auto; border-radius:10px;"
-  />
-</p>
+<img width="1371" height="986" alt="Screenshot 2026-01-29 111033" src="https://github.com/user-attachments/assets/8d6e40ac-3e4d-4234-bbfe-f1dfd3aefe5d" />
 
 ## 4. Sequence Diagrams
 #### HomeScreen opening and loading mantras
