@@ -83,6 +83,15 @@ This ensures that only code that passes **lint, typecheck, tests, and build** ca
 
 <img width="2853" alt="image" src="https://github.com/user-attachments/assets/482ced6c-9cc6-4000-87e9-415c0c714947" />
 
+
+### Release 2
+Despite having 3 times the amount of lines we were still able to keep our the code coverage high only dropping by around 2% We were also able to reduce the amount of duplication.
+
+<img width="931" height="653" alt="image" src="https://github.com/user-attachments/assets/6b0fcdca-4b4b-4bd9-b3f2-469ba342ac57" />
+
+***
 [SonarQube Analysis](https://sonarcloud.io/summary/overall?id=MeMantraa_MeMantra&branch=main )
+
+
 
 
