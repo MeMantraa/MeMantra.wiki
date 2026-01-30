@@ -1,7 +1,7 @@
 # Overall Architecture & Class Diagrams
 
 ## 1. High-Level System Architecture diagram [Issue #21](https://github.com/YFrancis10/MeMantra/issues/21)
-<img width="602" height="982" alt="image" src="https://github.com/user-attachments/assets/dc750d50-b81e-4ef9-ac01-fdcf23211874" />
+<img width="492" height="760" alt="image" src="https://github.com/user-attachments/assets/383878b3-a2c9-409c-b76b-51abf3089158" />
 
 #### Data Flow
 1. Users interact with the React Native app
