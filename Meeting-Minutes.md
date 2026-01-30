@@ -317,4 +317,177 @@ Aman Singh
 - [ ] Begin development of the **Admin feature**.  
 - [ ] Plan the implementation of **notifications** and **like/rating algorithms** for user personalization.  
 
+## Meeting 7 – 2025-11-20
+
+**Attendance:**  
+Youssef Francis 40246559  
+Steven Gourgy 40213440  
+Mouhamed Kairson Coundoul 40248237  
+Somiya Amoroso-Colatosti 40190025  
+Sonia Marrocco 40250575  
+Aman Singh 40190387  
+Mohamed Gueye 40247476  
+Valentin Gornostaev 40211600  
+Harun Slahaldin Omar 40250981  
+Nicolas Puertas 40226395  
+Philippe Rebeiro  
+
+**Absent:** –  
+**Note taker:** Youssef Francis  
+
+**Notes:**
+- **Rating feature (5 stars):**
+  - Users can rate a mantra using a five-star system.
+  - Rated mantras are added to a dedicated collection of top-rated mantras.
+  - This allows users to quickly access mantras they use most often.
+- **Notifications for specific mantras:**
+  - Users can choose a specific mantra to receive as a notification.
+  - Notification settings are accessed from the mantra’s page.
+  - Scheduling can be daily or weekly at different times of the day.
+- **Saved feature:**
+  - Saving a mantra adds it to user collections.
+  - Collections can be organized by custom categories (e.g., morning, sad, happy).
+- **Like feature:**
+  - Liked mantras are added to a liked collection.
+  - Likes are visible to other users and contribute to a total like count.
+
+**Action Items:**
+- [ ] Design and implement notifications algorithm (Nic).
+- [ ] Implement saved/collections feature (Somiya, Aman).
+- [ ] Implement liked feature (Harun).
+
+
+## Meeting 8 – 2025-11-27
+
+**Attendance:**  
+Youssef Francis 40246559  
+Steven Gourgy 40213440  
+Mouhamed Kairson Coundoul 40248237  
+Somiya Amoroso-Colatosti 40190025  
+Sonia Marrocco 40250575  
+Aman Singh 40190387  
+Mohamed Gueye 40247476  
+Valentin Gornostaev 40211600  
+Harun Slahaldin Omar 40250981  
+Nicolas Puertas 40226395  
+Philippe Rebeiro  
+
+**Absent:** –  
+**Note taker:** Youssef Francis  
+
+**Notes:**
+- Reviewed Iteration 6 requirements and remaining features.
+- Evaluated progress on ongoing features.
+- Discussed task division among team members.
+- Continued discussion on notifications implementation strategy.
+
+**Action Items:**
+- [ ] Continue development of rating feature.
+- [ ] Continue development of liked feature.
+- [ ] Start admin features for stakeholder access.
+- [ ] Begin notifications feature implementation due to complexity.
+
+
+## Meeting 9 – 2026-01-07
+
+**Attendance:**  
+Youssef Francis 40246559  
+Steven Gourgy 40213440  
+Mouhamed Kairson Coundoul 40248237  
+Somiya Amoroso-Colatosti 40190025  
+Aman Singh 40190387  
+Valentin Gornostaev 40211600  
+Harun Slahaldin Omar 40250981  
+Nicolas Puertas 40226395  
+
+**Absent:**  
+Sonia Marrocco  
+Mohamed Gueye  
+Philippe Rebeiro  
+
+**Note taker:** Youssef Francis  
+
+**Notes:**
+- Acknowledged reduced team availability during finals.
+- Identified need to catch up on capstone tasks.
+- Discussed schedule changes across team members.
+- Monday nights identified as best recurring meeting time.
+
+**Action Items:**
+- [ ] Schedule weekly meetings on Monday nights.
+- [ ] Start deployment preparation for Release 2.
+- [ ] Request a Concordia machine for deployment.
+
+
+## Meeting 10 – 2026-01-19
+
+**Attendance:**  
+Youssef Francis 40246559  
+Steven Gourgy 40213440  
+Mouhamed Kairson Coundoul 40248237  
+Sonia Marrocco  
+Aman Singh 40190387  
+Valentin Gornostaev 40211600  
+Harun Slahaldin Omar 40250981  
+Nicolas Puertas 40226395  
+
+**Absent:**  
+Somiya Amoroso-Colatosti  
+Mohamed Gueye  
+Philippe Rebeiro  
+
+**Note taker:** Youssef Francis  
+
+**Notes:**
+- Notifications feature progressing well.
+- Saved feature completed.
+- Chat feature in progress and requires adjustments.
+- Backend deployment facing issues.
+- Frontend deployment solution still under discussion.
+- Port access has not yet been granted by technical team.
+
+**Action Items:**
+- [ ] Continue planned features for the upcoming release.
+- [ ] Focus on resolving deployment issues.
+- [ ] Ensure deployment steps are well documented.
+
+
+## Meeting with Jamie – 2026-01-26
+
+**Attendance:**  
+Youssef Francis 40246559  
+Steven Gourgy 40213440  
+Mouhamed Kairson Coundoul 40248237  
+Somiya Amoroso-Colatosti 40190025  
+Sonia Marrocco 40250575  
+Aman Singh 40190387  
+Valentin Gornostaev 40211600  
+Harun Slahaldin Omar 40250981  
+Nicolas Puertas 40226395  
+Philippe Rebeiro  
+
+**Absent:** – 
+**Note taker:** Youssef Francis  
+
+**Notes:**
+- Stakeholder feedback provided by Jamie.
+- Collections should remain unchanged.
+- Main feed should include a search bar with filters.
+- Admin functionality needed to add and delete mantras.
+- Notifications should support multiple scheduling rates.
+- Notifications should include mantra content.
+- Notifications can be sent for:
+  - A specific mantra
+  - A collection/category of mantras
+- Introduced concept of “Mantra as notification.”
+- Discussed automated daily collection suggestions.
+
+**Action Items:**
+- [ ] Maintain current collections structure.
+- [ ] Enhance main feed filtering and search behavior.
+- [ ] Implement admin add/delete mantra functionality.
+- [ ] Expand notifications to support mantra and collection scheduling.
+- [ ] Define notification content format.
+
+
 
