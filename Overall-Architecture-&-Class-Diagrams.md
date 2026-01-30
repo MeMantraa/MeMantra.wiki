@@ -18,7 +18,8 @@
 - **Recommendation Algorithm**: Implemented as a service in the backend
 
 ## 2. Class Diagram [Issue #20](https://github.com/YFrancis10/MeMantra/issues/20)
-<img width="977" height="825" alt="image" src="https://github.com/user-attachments/assets/e1038ac8-0e12-4c7d-8153-b5a964e9efac" />
+link: https://drive.google.com/file/d/1XJfxJ_K3LmPttFLHFSPUb7TDt1W84-1x/view?usp=sharing
+<img width="1087" height="777" alt="image" src="https://github.com/user-attachments/assets/ec65dbed-11f2-43a7-94b3-7774e2daa514" />
 
 ## 3. Database Schema
 
