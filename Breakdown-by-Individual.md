@@ -157,7 +157,7 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 | **Member** | **Contributions / Description** | **Issues** | **Commits** |
 |------------|---------------------------------|------------|-------------------|
 | **@SomiyaC** |  |  |  |
-| **@nicpuertas** |  |  |  |
+| **@nicpuertas** | - Implemented the Reminders feature fullstack <br>-Added tests for the Reminders feature <br>-Implemented the Reminders feature to other components | [#202](https://github.com/MeMantraa/MeMantra/issues/202)<br>[#196](https://github.com/MeMantraa/MeMantra/issues/196)<br>[#186](https://github.com/MeMantraa/MeMantra/issues/186) | [Commit Log](https://github.com/MeMantraa/MeMantra/commits/feature-45-reminders?author=nicpuertas&since=2026-01-26&until=2026-02-09) |
 | **@SoniaMarrocco** |  |  |  |
 | **@MCSTEVE1000** |  |  |  |
 | **@11aman11** |  |  |  |
