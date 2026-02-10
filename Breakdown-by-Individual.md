@@ -164,7 +164,7 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 | **@Cheese5teak** |  |  |  |
 | **@omar-haha** |  |  |  |
 | **@YFrancis10** |  |  |  |
-| **@mcndl13** |  |  |  |
+| **@mcndl13** |- Enhanced the user tracking in application screens, event tracking and tested it with some users.<br>- Reviewed the figma designs to address user feedback | Continued [#423](https://github.com/MeMantraa/MeMantra/issues/423)  | [Enhanced Analytics PR](https://github.com/MeMantraa/MeMantra/pull/424/changes/d7e18db1494348d358c8c039d6cc6bff8febe5ce) |
 | **@MomoG221** |  |  |  |
 | **@Valentino514** |  |  |  |
 
