@@ -166,7 +166,8 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 | **@YFrancis10** |  |  |  |
 | **@mcndl13** |- Enhanced the user tracking in application screens, event tracking and tested it with some users.<br>- Reviewed the figma designs to address user feedback | Continued [#423](https://github.com/MeMantraa/MeMantra/issues/423)  | [Enhanced Analytics PR](https://github.com/MeMantraa/MeMantra/pull/424/changes/d7e18db1494348d358c8c039d6cc6bff8febe5ce) |
 | **@MomoG221** |  |  |  |
-| **@Valentino514** | Updated Admin page screen to manage users, making them dynamically appear instead of loading them all <br> Improved security by forcing users to input their previous password before updating to a new one as well as entering the old email to update to a new one <br> added more tests for better code coverage  |  |  |
+| **@Valentino514** | Updated Admin page screen to manage users, making them dynamically appear instead of loading them all <br> Improved security by forcing users to input their previous password before updating to a new one as well as entering the old email to update to a new one <br> added more tests for better code coverage  | [#437](https://github.com/MeMantraa/MeMantra/issues/437) <br> [#436](https://github.com/MeMantraa/MeMantra/issues/436)|
+[a33d3fe](https://github.com/MeMantraa/MeMantra/pull/439/commits/a33d3fe025b3cf98597215025ce3486f8a45af6c) <br> [1ee346f](https://github.com/MeMantraa/MeMantra/pull/439/commits/1ee346f641a846e9fb711e16ac2a269be33fcd9c) <br> [fc3ebf0](https://github.com/MeMantraa/MeMantra/pull/438/commits/fc3ebf0a8a8052aaf494832b92aaa393377c45dd) <br> [759f3c0](https://github.com/MeMantraa/MeMantra/pull/438/commits/759f3c07b6f28f5c584ef6a1a2a8598f76af4d72) <br> [9a5b8b3](https://github.com/MeMantraa/MeMantra/pull/438/commits/9a5b8b3ae2b3ce4d900c23d27dea73382c68ad50)  |
 
 ---
 
