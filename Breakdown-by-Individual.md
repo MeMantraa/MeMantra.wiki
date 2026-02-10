@@ -166,7 +166,7 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 | **@YFrancis10** |  |  |  |
 | **@mcndl13** |- Enhanced the user tracking in application screens, event tracking and tested it with some users.<br>- Reviewed the figma designs to address user feedback | Continued [#423](https://github.com/MeMantraa/MeMantra/issues/423)  | [Enhanced Analytics PR](https://github.com/MeMantraa/MeMantra/pull/424/changes/d7e18db1494348d358c8c039d6cc6bff8febe5ce) |
 | **@MomoG221** |  |  |  |
-| **@Valentino514** |  |  |  |
+| **@Valentino514** | Updated Admin page screen to manage users, making them dynamically appear instead of loading them all <br> Improved security by forcing users to input their previous password before updating to a new one as well as entering the old email to update to a new one <br> added more tests for better code coverage  |  |  |
 
 ---
 
