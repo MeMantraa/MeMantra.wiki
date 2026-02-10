@@ -159,7 +159,7 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 | **@SomiyaC** |  |  |  |
 | **@nicpuertas** | - Implemented the Reminders feature fullstack <br>-Added tests for the Reminders feature <br>-Implemented the Reminders feature to other components | [#202](https://github.com/MeMantraa/MeMantra/issues/202)<br>[#196](https://github.com/MeMantraa/MeMantra/issues/196)<br>[#186](https://github.com/MeMantraa/MeMantra/issues/186) | [Commit Log](https://github.com/MeMantraa/MeMantra/commits/feature-45-reminders?author=nicpuertas&since=2026-01-26&until=2026-02-09) |
 | **@SoniaMarrocco** |  |  |  |
-| **@MCSTEVE1000** |  |  |  |
+| **@MCSTEVE1000** | -Implemented a fullstack journaling feature for MeMantra. Users can create, edit, view, and delete personal journal entries linked to mantras, select moods, and add tags. The backend provides RESTful endpoints and the mobile app includes a dedicated Journal tab, editor, and detail screens. <br>-Improved test coverage  | [#429](https://github.com/MeMantraa/MeMantra/issues/429)  | [Commit Log](https://github.com/MeMantraa/MeMantra/commits/main/?author=MCSTEVE1000&since=2026-01-26&until=2026-02-09) |
 | **@11aman11** |  |  |  |
 | **@Cheese5teak** |  |  |  |
 | **@omar-haha** |  |  |  |
