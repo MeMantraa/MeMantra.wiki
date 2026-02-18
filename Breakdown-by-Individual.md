@@ -175,7 +175,7 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 | **Member** | **Contributions / Description** | **Issues** | **Commits** |
 |------------|---------------------------------|------------|-------------------|
 | **@SomiyaC** |  |  |  |
-| **@nicpuertas** |  |  |  |
+| **@nicpuertas** | - Implemented Routine reminders feature allowing users to create customizable reminders fitting their schedule<br>- Includes templates, recurring, multiple daily reminders, and timezone handling<br>- Worked on fixing failing tests on main with @YFrancis10 | [#47](https://github.com/MeMantraa/MeMantra/issues/47)<br>[#197](https://github.com/MeMantraa/MeMantra/issues/197)<br>[#198](https://github.com/MeMantraa/MeMantra/issues/198)<br>[#199](https://github.com/MeMantraa/MeMantra/issues/199)<br>[#200](https://github.com/MeMantraa/MeMantra/issues/200)<br>[#201](https://github.com/MeMantraa/MeMantra/issues/201) | [Commit Log](https://github.com/MeMantraa/MeMantra/commits/main?author=nicpuertas&since=2026-02-09&until=2026-02-23) |
 | **@SoniaMarrocco** |  |  |  |
 | **@MCSTEVE1000** |  |  |  |
 | **@11aman11** |  |  |  |
