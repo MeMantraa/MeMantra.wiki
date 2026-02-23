@@ -184,7 +184,7 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 | **@YFrancis10** |  |  |  |
 | **@mcndl13** |  |  |  |
 | **@MomoG221** |  |  |  |
-| **@Valentino514** | -Updated designs and discussed with team members on different possible main page designs <br> -Adjusted scrolling logic and optimization for a smoother feeling when swiping through mantras <br> -Implemented infinite scrolling <br> -implemented tests for all the above | #444 <br> [#460](https://github.com/MeMantraa/MeMantra/issues/460) <br> [#444](https://github.com/MeMantraa/MeMantra/issues/444) | [845e62c](https://github.com/MeMantraa/MeMantra/pull/445/commits/845e62c317a5d8537cd6d826e4e21b1754030639) <br> [312dd0b](https://github.com/MeMantraa/MeMantra/pull/445/commits/312dd0b39e71281722e7b6b11bed6b384398e89b) |
+| **@Valentino514** | -Updated designs and discussed with team members on different possible main page designs <br> -Adjusted scrolling logic and optimization for a smoother feeling when swiping through mantras <br> -Implemented infinite scrolling <br> -implemented tests for all the above | [#460](https://github.com/MeMantraa/MeMantra/issues/460) <br> [#444](https://github.com/MeMantraa/MeMantra/issues/444) | [845e62c](https://github.com/MeMantraa/MeMantra/pull/445/commits/845e62c317a5d8537cd6d826e4e21b1754030639) <br> [312dd0b](https://github.com/MeMantraa/MeMantra/pull/445/commits/312dd0b39e71281722e7b6b11bed6b384398e89b) |
 
 ---
 
