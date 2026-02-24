@@ -183,7 +183,7 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 | **@omar-haha** |  |  |  |
 | **@YFrancis10** |  |  |  |
 | **@mcndl13** |  |  |  |
-| **@MomoG221** |  |  |  |
+| **@MomoG221** | - Implemented backend email verification signup flow, including verification token persistence, validators, and email delivery templates <br>- Added email verification API endpoints and supporting data models for code generation, validation, and expiration handling <br>- Increased test coverage across backend and mobile layers for the email verification flow to meet SonarQube requirements <br>- Enhanced test suites and reduced code duplication across backend and mobile applications, addressing static analysis findings | [#338](https://github.com/MeMantraa/MeMantra/issues/338)  | [Iteration 10 commits](https://github.com/MeMantraa/MeMantra/commits/main/?author=MomoG221&since=2026-02-10&until=2026-02-23) |
 | **@Valentino514** | -Updated designs and discussed with team members on different possible main page designs <br> -Adjusted scrolling logic and optimization for a smoother feeling when swiping through mantras <br> -Implemented infinite scrolling <br> -implemented tests for all the above | [#460](https://github.com/MeMantraa/MeMantra/issues/460) <br> [#444](https://github.com/MeMantraa/MeMantra/issues/444) | [845e62c](https://github.com/MeMantraa/MeMantra/pull/445/commits/845e62c317a5d8537cd6d826e4e21b1754030639) <br> [312dd0b](https://github.com/MeMantraa/MeMantra/pull/445/commits/312dd0b39e71281722e7b6b11bed6b384398e89b) |
 
 ---
