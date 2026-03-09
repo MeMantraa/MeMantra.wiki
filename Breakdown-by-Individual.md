@@ -200,7 +200,7 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 | **@Cheese5teak** |  |  |  |
 | **@omar-haha** |  |  |  |
 | **@YFrancis10** |  |  |  |
-| **@mcndl13** |- Worked on approved Redesigned homepage by stakeholder<br>- Fixing UI issues and redesigning app pages  | [#444](https://github.com/MeMantraa/MeMantra/issues/444)  | [f28dd67](https://github.com/MeMantraa/MeMantra/commit/f28dd673c30fc8fd6cc069a94f6699d58471a478) |
+| **@mcndl13** |- Worked on approved Redesigned homepage by stakeholder<br>- Fixing UI issues and redesigning app pages (more changes were already made but couldn't be pushed since they aren't completed)  | [#444](https://github.com/MeMantraa/MeMantra/issues/444)  | [f28dd67](https://github.com/MeMantraa/MeMantra/commit/f28dd673c30fc8fd6cc069a94f6699d58471a478) |
 | **@MomoG221** |  |  |  |
 | **@Valentino514** |  |  |  |
 
