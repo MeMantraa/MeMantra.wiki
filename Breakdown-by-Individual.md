@@ -193,7 +193,7 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 | **Member** | **Contributions / Description** | **Issues** | **Commits** |
 |------------|---------------------------------|------------|-------------------|
 | **@SomiyaC** | - Continued working on profile photo implementation<br>- Worked with @11aman11 to link the frontend with the backend for profile photo<br>- Reviewed PR's<br>- Started looking into poster for app demo | [#454](https://github.com/MeMantraa/MeMantra/issues/454) | [Commit Log](https://github.com/MeMantraa/MeMantra/commits/profile-photo?author=somiyaC&since=2026-02-23&until=2026-03-08) |
-| **@nicpuertas** |  |  |  |
+| **@nicpuertas** | - Bug fixes on device token registration<br>- Investigating causes of push notification issues<br>- Implemented potential fixes for notifications<br>- Added robustness to notifications<br>- Added additional logging to identify notification issues | [#464](https://github.com/MeMantraa/MeMantra/issues/464) | [Commit Log](https://github.com/MeMantraa/MeMantra/commits/main/?since=2026-02-23&until=2026-03-09&author=nicpuertas) |
 | **@SoniaMarrocco** |  |  |  |
 | **@MCSTEVE1000** | -Implemented frontend category filter for filtering mantras <br> -Improved overall test coverage | [#472](https://github.com/MeMantraa/MeMantra/issues/472) | [Commit Log](https://github.com/MeMantraa/MeMantra/commits/main/?author=MCSTEVE1000&since=2026-02-23&until=2026-03-09) |
 | **@11aman11** |  |  |  |
