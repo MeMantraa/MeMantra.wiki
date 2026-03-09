@@ -195,7 +195,7 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 | **@SomiyaC** |  |  |  |
 | **@nicpuertas** |  |  |  |
 | **@SoniaMarrocco** |  |  |  |
-| **@MCSTEVE1000** |  |  |  |
+| **@MCSTEVE1000** | -Implemented frontend category filter for filtering mantras <br> -Improved overall test coverage | [#472](https://github.com/MeMantraa/MeMantra/issues/472) | [Commit Log](https://github.com/MeMantraa/MeMantra/commits/main/?author=MCSTEVE1000&since=2026-02-23&until=2026-03-09) |
 | **@11aman11** |  |  |  |
 | **@Cheese5teak** |  |  |  |
 | **@omar-haha** |  |  |  |
