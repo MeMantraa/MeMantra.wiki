@@ -199,7 +199,7 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 | **@11aman11** |  |  |  |
 | **@Cheese5teak** |  |  |  |
 | **@omar-haha** |  |  |  |
-| **@YFrancis10** |  |  |  |
+| **@YFrancis10** | -Conducted team meetings as well as getting stakeholder 1on1 feedback of the current app so far.<br>- Decided on a backend hosting service as well as got a xCode account to be able to publish to ios devices.<br>- Made more internal releases for testing. |  | [Commit Log](https://github.com/MeMantraa/MeMantra/commits/main/?since=2026-02-23&until=2026-03-09&author=YFrancis10) |
 | **@mcndl13** |- Worked on approved Redesigned homepage by stakeholder<br>- Fixing UI issues and redesigning app pages (more changes were already made but couldn't be pushed since they aren't completed. Expected the iteration to follow 2 weeks length but that wasn't the case for this one)  | [#444](https://github.com/MeMantraa/MeMantra/issues/444)  | [f28dd67](https://github.com/MeMantraa/MeMantra/commit/f28dd673c30fc8fd6cc069a94f6699d58471a478) |
 | **@MomoG221** |  |  |  |
 | **@Valentino514** |  |  |  |
