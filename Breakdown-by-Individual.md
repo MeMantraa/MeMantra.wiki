@@ -201,7 +201,7 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 | **@omar-haha** |  |  |  |
 | **@YFrancis10** | -Conducted team meetings as well as getting stakeholder 1on1 feedback of the current app so far.<br>- Decided on a backend hosting service as well as got a xCode account to be able to publish to ios devices.<br>- Made more internal releases for testing. |  | [Commit Log](https://github.com/MeMantraa/MeMantra/commits/main/?since=2026-02-23&until=2026-03-09&author=YFrancis10) |
 | **@mcndl13** |- Worked on approved Redesigned homepage by stakeholder<br>- Fixing UI issues and redesigning app pages | [#444](https://github.com/MeMantraa/MeMantra/issues/444)  | [f28dd67](https://github.com/MeMantraa/MeMantra/commit/f28dd673c30fc8fd6cc069a94f6699d58471a478) |
-| **@MomoG221** |  |  |  |
+| **@MomoG221** | - Worked on adding Zod validation to auth reset and password endpoints <br>- Worked on hashing password reset codes with bcrypt before storing |[#480](https://github.com/MeMantraa/MeMantra/issues/480) | [Iteration 11 commits](https://github.com/MeMantraa/MeMantra/commits/main/?author=MomoG221&since=2026-02-24&until=2026-03-09) |
 | **@Valentino514** | -Implemented new screen for searching mantras using keywords, with detailed search results <br> -Added necessary new tests  | [#472](https://github.com/MeMantraa/MeMantra/issues/477)  | [ced6884](https://github.com/MeMantraa/MeMantra/pull/478/commits/ced6884571bd81985b65b8e3cf1befcc070d7f18) <br> [69e910e](https://github.com/MeMantraa/MeMantra/pull/478/commits/69e910e178fdbb94c65c356ffdafe6b47c1a3982) |
 
 ---
