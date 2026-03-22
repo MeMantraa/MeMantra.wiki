@@ -211,7 +211,7 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 | **Member** | **Contributions / Description** | **Issues** | **Commits** |
 |------------|---------------------------------|------------|-------------------|
 | **@SomiyaC** | - Completed profile photo issue<br>- Worked with @11aman11 to resolve jest bugs<br>- Made poster for presentation with @SoniaMarrocco | [#454](https://github.com/MeMantraa/MeMantra/issues/454)<br>[#492](https://github.com/MeMantraa/MeMantra/issues/492) | [Commit Log](https://github.com/MeMantraa/MeMantra/commits/profile-photo?author=somiyaC&since=2026-03-09&until=2026-03-21) |
-| **@nicpuertas** | - Refactored n+1 queries<br>- Added error logging<br>- Corrected timezone math<br>- Deduped email template and reminders<br>- Batched user processing | [#493] | [Commit Log](https://github.com/MeMantraa/MeMantra/commits/refactoring-complexity?author=nicpuertas&since=2026-03-09&until=2026-03-23) |
+| **@nicpuertas** | - Refactored n+1 queries<br>- Added error logging<br>- Corrected timezone math<br>- Deduped email template and reminders<br>- Batched user processing | [#493](https://github.com/MeMantraa/MeMantra/issues/493) | [Commit Log](https://github.com/MeMantraa/MeMantra/commits/refactoring-complexity?author=nicpuertas&since=2026-03-09&until=2026-03-23) |
 | **@SoniaMarrocco** |  |  |  |
 | **@MCSTEVE1000** |  |  |  |
 | **@11aman11** |  |  |  |
