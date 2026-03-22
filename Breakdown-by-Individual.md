@@ -210,7 +210,7 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 
 | **Member** | **Contributions / Description** | **Issues** | **Commits** |
 |------------|---------------------------------|------------|-------------------|
-| **@SomiyaC** |  |  |  |
+| **@SomiyaC** | - Completed profile photo issue<br>- Worked with @11aman11 to resolve jest bugs<br>- Made poster for presentation with @SoniaMarrocco | [#454](https://github.com/MeMantraa/MeMantra/issues/454) | [Commit Log](https://github.com/MeMantraa/MeMantra/commits/profile-photo?author=somiyaC&since=2026-03-09&until=2026-03-21) |
 | **@nicpuertas** |  |  |  |
 | **@SoniaMarrocco** |  |  |  |
 | **@MCSTEVE1000** |  |  |  |
