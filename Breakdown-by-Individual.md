@@ -214,7 +214,7 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 | **@nicpuertas** | - Refactored n+1 queries<br>- Added error logging<br>- Corrected timezone math<br>- Deduped email template and reminders<br>- Batched user processing | [#493](https://github.com/MeMantraa/MeMantra/issues/493) | [Commit Log](https://github.com/MeMantraa/MeMantra/commits/refactoring-complexity?author=nicpuertas&since=2026-03-09&until=2026-03-23) |
 | **@SoniaMarrocco** |  |  |  |
 | **@MCSTEVE1000** |  |  |  |
-| **@11aman11** |  |  |  |
+| **@11aman11** | - Fixed failing backend and mobile test suites after team merge conflicts<br>- Updated mobile tests (ChatList, ProfileScreen, ShareMantraScreen) to align with new profile photo UI implementation<br>- Improved backend test coverage for user.model.ts to 98%+ by adding comprehensive CRUD and theme method tests<br>- Increased test pass rate across both backend and mobile with 80%+ code coverage for SonarQube | [#454](https://github.com/MeMantraa/MeMantra/issues/454) | [Commit log](https://github.com/MeMantraa/MeMantra/commits/profile-photo?since=2026-03-09&until=2026-03-21&author=11aman11) |
 | **@Cheese5teak** |  |  |  |
 | **@omar-haha** |  |  |  |
 | **@YFrancis10** |  |  |  |
