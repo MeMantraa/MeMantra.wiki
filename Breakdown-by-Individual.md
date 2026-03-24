@@ -220,7 +220,7 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 | **@YFrancis10** |  |  |  |
 | @mcndl13 | - Enhanced Search screen UX (expanded search bar, transitions, animated dots, compact mode)<br>- Integrated `DeepDiveReader` and `DeepDiveCard` into carousel flow<br>- Refactored mobile Jest/CI setup and updated UI tests to keep pipelines stable | [#444](https://github.com/MeMantraa/MeMantra/issues/444) | [Commit log](https://github.com/MeMantraa/MeMantra/commits/444-ui-overhaul/?author=mcndl13&since=2026-03-10&until=2026-03-23) |
 | **@MomoG221** |  |  |  |
-| **@Valentino514** |  |  |  |
+| **@Valentino514** | -Fixed bugs with search bar displaying the same mantra more than once <br> -Adjusted homescreen scrolling logic by dynamically loading mantras and make the scrolling smoother <br> added the themes to missing pages <> -added continuous scrolling   | [#498]  | [commits](https://github.com/MeMantraa/MeMantra/pull/497)  |
 
 ---
 
