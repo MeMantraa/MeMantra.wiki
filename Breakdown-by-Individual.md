@@ -218,7 +218,7 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 | **@Cheese5teak** |  |  |  |
 | **@omar-haha** |  |  |  |
 | **@YFrancis10** |  |  |  |
-| **@mcndl13** |  |  |  |
+| @mcndl13 | - Enhanced Search screen UX (expanded search bar, transitions, animated dots, compact mode)<br>- Integrated `DeepDiveReader` and `DeepDiveCard` into carousel flow<br>- Refactored mobile Jest/CI setup and updated UI tests to keep pipelines stable | [#444](https://github.com/MeMantraa/MeMantra/issues/444) | [Commit log](https://github.com/MeMantraa/MeMantra/commits/444-ui-overhaul/?author=mcndl13&since=2026-03-10&until=2026-03-23) |
 | **@MomoG221** |  |  |  |
 | **@Valentino514** |  |  |  |
 
