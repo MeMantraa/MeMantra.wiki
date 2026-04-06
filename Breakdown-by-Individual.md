@@ -238,6 +238,10 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 | **@YFrancis10** |  |  |  |
 | **@mcndl13** |  |  |  |
 | **@MomoG221** |  |  |  |
-| **@Valentino514** |  |  |  |
+| **@Valentino514** | - Worked on the presentation <br> fixed a set of bugs and UI improvements noticed by stakeholder and QA including: <br>-text being<br>- occasionally cut-off at the login screen
+<br>-back button is set too high when sharing a mantra
+<br>-Error message saying mantra's can't be fetched when first starting the app
+<br>-Password typing does not show the "black dots" correctly
+<br>-Unable to scroll up/down in the user tab, causing buttons being cut-off   | [#519](https://github.com/MeMantraa/MeMantra/issues/519) | [c31163e](https://github.com/MeMantraa/MeMantra/pull/520/commits/c31163ea0449fb6500434ce1f00bf5d39b826bce) <br> [2df68d3](https://github.com/MeMantraa/MeMantra/pull/520/commits/2df68d3f9921261dcabe0f85330f31af5b60721a)   |
 
 ---
