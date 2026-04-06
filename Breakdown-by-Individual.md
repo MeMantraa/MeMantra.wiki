@@ -229,7 +229,7 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 | **Member** | **Contributions / Description** | **Issues** | **Commits** |
 |------------|---------------------------------|------------|-------------------|
 | **@SomiyaC** |  |  |  |
-| **@nicpuertas** |  |  |  |
+| **@nicpuertas** | - Create database migration for journal_id on Reminder table<br>- Update database types (ReminderTable) with journal_id<br>- Update reminder validator to accept journal_id<br>- Update reminder model with journal query methods<br>- Update reminder model with journal query methods<br>- Update reminder controller for journal reminders<br>- Update notification service for journal reminders<br>- Update reminder scheduler for journal reminders<br>- Update mobile reminder service types for journal_id<br>- Update CreateReminderScreen with journal option<br>- Update RemindersScreen to display journal reminders<br>- Update navigation types for journal reminder param| [#526](https://github.com/MeMantraa/MeMantra/issues/526) |  |
 | **@SoniaMarrocco** |  |  |  |
 | **@MCSTEVE1000** |  |  |  |
 | **@11aman11** |  |  |  |
