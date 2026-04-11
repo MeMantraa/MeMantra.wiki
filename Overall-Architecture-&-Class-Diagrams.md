@@ -2,8 +2,7 @@
                                                                                                                                                          
   ## High-Level Architecture                                                                                                                             
                                                                                                                                                        
-  MeMantra follows a layered **MVC (Model-View-Controller)** architecture. The React Native mobile app communicates with an Express REST API, which      
-  persists data in PostgreSQL (Neon) and uses Redis + BullMQ for background jobs and scheduled push notifications.
+MeMantra follows a layered **MVC (Model-View-Controller)** architecture. The React Native mobile app communicates with an Express REST API, which persists data in PostgreSQL (Neon) and uses Redis + BullMQ for background jobs and scheduled push notifications.
 
   ```mermaid
   flowchart TB
