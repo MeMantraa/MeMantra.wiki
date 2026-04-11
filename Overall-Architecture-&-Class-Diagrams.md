@@ -1,87 +1,95 @@
-# Overall Architecture & Class Diagrams
+ # Overall Architecture & Class Diagrams
 
-## 1. High-Level System Architecture diagram (MVC) [Issue #21](https://github.com/YFrancis10/MeMantra/issues/21)
-<img width="492" height="760" alt="image" src="https://github.com/user-attachments/assets/383878b3-a2c9-409c-b76b-51abf3089158" />
+  ## System Architecture Overview
 
-#### Data Flow
-1. Users interact with the React Native app
-2. The app communicates with the Node.js backend through REST API calls
-3. The backend processes requests, interacts with the PostgreSQL database via Kysely ORM
-4. The backend returns responses to the client app
-5. Push notifications are sent to users based on their preferences
+  MeMantra follows an **MVC (Model-View-Controller) architecture** with a React Native (Expo) mobile frontend communicating with a Node.js + Express backend via a
+  REST API. The backend uses PostgreSQL (hosted on Neon) accessed through the Kysely type-safe query builder, with Redis + BullMQ handling background jobs,
+  scheduled notifications, and caching.
 
-#### Key Features Implementation
-- **Mantra Library**: Stored in PostgreSQL with categories and tags
-- **User Accounts**: Authentication and profile management
-- **Bookmarking**: User-specific records stored in the database
-- **Notifications**: Scheduled through backend services
-- **Recommendation Algorithm**: Implemented as a service in the backend
+  **Data Flow:**
+  1. Users interact with the React Native (Expo) app
+  2. The app sends authenticated REST calls to the Express backend
+  3. Controllers delegate to services that enforce domain rules
+  4. Services use Kysely to query PostgreSQL
+  5. BullMQ workers process reminders, recommendations, and engagement optimization in the background
+  6. Push notifications are delivered via APNs (iOS) and FCM (Android)
 
-## 2. Class Diagram [Issue #20](https://github.com/YFrancis10/MeMantra/issues/20)
-link: https://drive.google.com/file/d/1XJfxJ_K3LmPttFLHFSPUb7TDt1W84-1x/view?usp=sharing
-<img width="1087" height="777" alt="image" src="https://github.com/user-attachments/assets/ec65dbed-11f2-43a7-94b3-7774e2daa514" />
+  ## Core Technology Stack
 
-## 3. Database Schema
+  - **Frontend:** React Native 0.81 + Expo SDK 54 (TypeScript), NativeWind, React Query, React Navigation
+  - **Backend:** Node.js 22 + Express 5 (TypeScript)
+  - **Database:** PostgreSQL (Neon) via Kysely
+  - **Queue / Cache:** Redis + BullMQ
+  - **Authentication:** JWT + Google OAuth
 
-<img width="1371" height="986" alt="Screenshot 2026-01-29 111033" src="https://github.com/user-attachments/assets/8d6e40ac-3e4d-4234-bbfe-f1dfd3aefe5d" />
+  ## Architectural Design Principles
 
-## 4. Sequence Diagrams
-#### HomeScreen opening and loading mantras
-![Sequence1](https://github.com/user-attachments/assets/3a499a3e-9326-4c9e-81f0-bc0ec0738757)
+  - **Service Layer Pattern:** Controllers handle request validation, auth, and response formatting; services contain domain logic and database operations.
+  - **Stateless JWT Authentication:** Supports a mobile-first architecture without server-side sessions.
+  - **Type Safety End-to-End:** Zod validates request bodies; Kysely provides compile-time type-safe queries.
+  - **Background Jobs:** BullMQ workers decouple long-running tasks (notifications, recommendations) from HTTP requests.
 
-#### Admin creates Mantra
-![Sequence2](https://github.com/user-attachments/assets/e16acf34-3137-445d-bdd5-95614cc000c5)
+  ## Database Schema
 
-#### Admin deletes Mantra
-![Sequence3](https://github.com/user-attachments/assets/0a58dadd-89c1-420e-a516-5f29aa5edd8f)
+  The PostgreSQL schema contains **22 tables** grouped by domain:
 
-## 5. Architectural Design Decisions
+  ### Users & Auth
+  | Table | Purpose |
+  |-------|---------|
+  | User | Core profile + authentication |
+  | Admin | Elevated roles for mantra management |
+  | PasswordResetToken | One-time password reset codes |
+  | EmailVerificationToken | Email verification codes |
 
-#### Service Layer Between Controllers and Database
-MeMantra uses a dedicated service layer between API controllers and the database to separate HTTP concerns from business logic. Controllers handle request validation, authentication, and response formatting, while services encapsulate domain rules and coordinate database operations.
+  ### Mantras & Content
+  | Table | Purpose |
+  |-------|---------|
+  | Mantra | Core content with CBT metadata |
+  | Category | Mantra grouping and filtering |
+  | MantraCategory | Many-to-many junction |
+  | Like | User likes on mantras |
+  | Rating | User ratings and reviews |
+  | Collection | User-created folders |
+  | CollectionMantra | Collections ↔ mantras junction |
 
-This separation improves maintainability, testability, and reusability, and allows database access to evolve independently of routing logic.
+  ### Journaling & Engagement
+  | Table | Purpose |
+  |-------|---------|
+  | JournalEntry | Private journal entries linked to mantras |
+  | Reminder | Scheduled mantra/journal notifications |
+  | RecommendationLog | Algorithmic recommendation history |
+  | UserCategoryScore | Per-user category affinity scores |
+  | EngagementEvent | Event stream for engagement analysis |
 
-#### JWT Authentication Justification
-The system uses JWT-based authentication to support a stateless, mobile-first architecture. JWTs allow the backend to remain scalable without server-side session storage and integrate naturally with the React Native client. Authorization data is embedded in token claims and enforced via middleware, enabling consistent access control across all protected endpoints.
+  ### Messaging & Safety
+  | Table | Purpose |
+  |-------|---------|
+  | Conversation | 1-on-1 user conversations |
+  | Message | Individual chat messages |
+  | MessageReaction | Emoji reactions on messages |
+  | MessageReport | User reports on messages |
+  | UserBlock | User-to-user blocking |
 
-### The Me Mantra database follows a relational design: 
+  ### Performance Monitoring
+  | Table | Purpose |
+  |-------|---------|
+  | PerformanceEvent | Custom API / query / screen metrics |
 
-| **Table** | **Purpose** | **Key Relationships / Notes** |
-|------------|-------------|-------------------------------|
-| **User** | Stores all registered users and their authentication details. | Linked with Admin, Like, Collection, Reminder, and RecommendationLog tables. |
-| **Admin** | Represents admin users with elevated privileges to create and manage mantras. | References User table through `admin_id`. |
-| **Mantra** | Core content of the application includes title, CBT principles, background, Jamie’s take, and references. | Linked to multiple tables: MantraCategory, Like, CollectionMantra, Reminder, and RecommendationLog. |
-| **Category** | Defines how mantras are grouped and filtered (e.g., by emotion, CBT principle, context, or reference). | Connected to Mantra through the MantraCategory table. |
-| **MantraCategory** | Junction table connecting Mantras and Categories (many-to-many). | Allows each mantra to belong to multiple categories for flexible filtering. |
-| **Like** | Tracks which users liked which mantras. | Links User and Mantra tables; supports engagement analytics. |
-| **Collection** | Represents a user-created folder or playlist of saved mantras. | Linked to User and Mantra via the CollectionMantra junction table. |
-| **CollectionMantra** | Junction table linking Collections and Mantras, tracking when and by whom each mantra was added. | Enables personalized and collaborative collections. |
-| **Reminder** | Manages user-set reminders for specific mantras with scheduling and status options. | Links User and Mantra tables; supports daily or recurring reminders. |
-| **RecommendationLog** | Stores automatically generated mantra recommendations and their reasoning. | Connects User and Mantra tables; supports future Algorithm-based personalization. |
+  ## CBT Integration
 
-## 6. CBT Integration Details
+  Each mantra includes structured Cognitive Behavioral Therapy components:
+  - Title and key takeaway
+  - Negative thoughts being reframed
+  - CBT principle applied
+  - Background description and author insight
+  - Academic references
 
-**How CBT Differentiates MeMantra**
+  ## Key Features
 
-Unlike simple affirmation apps, every mantra in MeMantra includes structured CBT components:
-
-| Component | Purpose |
-|-----------|---------|
-| **The Mantra** | Core affirmation statement |
-| **Negative Thought Replaced** | Identifies the cognitive distortion being challenged |
-| **CBT Principle** | Names the therapeutic technique (cognitive restructuring, thought challenging, etc.) |
-| **Background** | Context and research supporting effectiveness |
-| **Jamie's Take** | Founder's personal insight and practical application |
-| **References** | Academic or clinical sources |
-
-**Therapeutic Integration**
-
-MeMantra is designed to complement professional therapy, not replace it:
-- Users in therapy can use mantras as between-session reinforcement
-- Content aligns with established CBT practices taught by therapists
-- Clear disclaimers direct users to professional help when needed
-- Crisis resources (hotlines, mental health links) are accessible in-app
-
-
-Each table collectively supports key Me Mantra features such as user personalization, mantra categorization, reminders, and recommendations while maintaining modular and scalable relationships.
+  - Personalized mantra recommendations with per-category affinity scoring
+  - Mantra library with categories, likes, ratings, and collections
+  - Private journaling linked to mantras
+  - User-to-user direct messaging with reactions, reporting, and blocking
+  - Scheduled push notifications with optimal-time send algorithm
+  - Custom performance monitoring (API latency, query timing, screen load)
+  - Google Sign-In + email/password authentication
