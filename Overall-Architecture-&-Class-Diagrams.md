@@ -247,5 +247,3 @@ MeMantra follows a layered **MVC (Model-View-Controller)** architecture. The Rea
   - Stateless JWT Auth — mobile-first, no server-side sessions
   - End-to-end Type Safety — Zod at the edges, Kysely in the data layer
   - Background Jobs — BullMQ decouples long-running work from HTTP
-
-  ---
