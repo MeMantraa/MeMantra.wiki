@@ -1,81 +1,239 @@
- # Overall Architecture & Class Diagrams
+# Overall Architecture & Class Diagrams                                                                                                                
+                                                                                                                                                         
+  ## High-Level Architecture                                                                                                                             
+                                                                                                                                                       
+  MeMantra follows a layered **MVC (Model-View-Controller)** architecture. The React Native mobile app communicates with an Express REST API, which      
+  persists data in PostgreSQL (Neon) and uses Redis + BullMQ for background jobs and scheduled push notifications.
 
-  ## System Architecture Overview
+  ```mermaid
+  flowchart TB
+      subgraph Client["Mobile Client (React Native + Expo)"]
+          UI[Screens & Components]
+          State[React Query Cache]
+          SecureStore[expo-secure-store]
+          UI --> State
+          UI --> SecureStore
+      end
 
-  MeMantra follows an **MVC (Model-View-Controller) architecture** with a React Native (Expo) mobile frontend communicating with a Node.js + Express backend via a
-  REST API. The backend uses PostgreSQL (hosted on Neon) accessed through the Kysely type-safe query builder, with Redis + BullMQ handling background jobs,
-  scheduled notifications, and caching.
+      subgraph Backend["Backend (Node.js + Express)"]
+          Routes[Routes]
+          Controllers[Controllers]
+          Services[Services]
+          Models[Models / Kysely]
+          Middleware[Auth / Zod / Helmet / CORS]
+          Workers[BullMQ Workers]
+          Schedulers[Cron Schedulers]
+          Routes --> Middleware --> Controllers --> Services --> Models
+          Schedulers --> Workers --> Services
+      end
 
-  **Data Flow:**
-  1. Users interact with the React Native (Expo) app
-  2. The app sends authenticated REST calls to the Express backend
-  3. Controllers delegate to services that enforce domain rules
-  4. Services use Kysely to query PostgreSQL
-  5. BullMQ workers process reminders, recommendations, and engagement optimization in the background
-  6. Push notifications are delivered via APNs (iOS) and FCM (Android)
+      subgraph Data["Data Layer"]
+          PG[(PostgreSQL - Neon)]
+          Redis[(Redis - BullMQ)]
+      end
 
-  ## Core Technology Stack
+      subgraph External["External Services"]
+          Expo[Expo Push / APNs / FCM]
+          Google[Google OAuth]
+      end
 
-  - **Frontend:** React Native 0.81 + Expo SDK 54 (TypeScript), NativeWind, React Query, React Navigation
-  - **Backend:** Node.js 22 + Express 5 (TypeScript)
-  - **Database:** PostgreSQL (Neon) via Kysely
-  - **Queue / Cache:** Redis + BullMQ
-  - **Authentication:** JWT + Google OAuth
+      Client -- HTTPS / REST --> Backend
+      Models --> PG
+      Workers --> Redis
+      Backend --> Expo
+      Backend --> Google
 
-  ## Architectural Design Principles
+  Layered Design
 
-  - **Service Layer Pattern:** Controllers handle request validation, auth, and response formatting; services contain domain logic and database operations.
-  - **Stateless JWT Authentication:** Supports a mobile-first architecture without server-side sessions.
-  - **Type Safety End-to-End:** Zod validates request bodies; Kysely provides compile-time type-safe queries.
-  - **Background Jobs:** BullMQ workers decouple long-running tasks (notifications, recommendations) from HTTP requests.
+  ┌──────────────────────────────────────────────────┬────────────────────────────────────────────────────────────────────┐
+  │                      Layer                       │                           Responsibility                           │
+  ├──────────────────────────────────────────────────┼────────────────────────────────────────────────────────────────────┤
+  │ Presentation (Mobile screens, React Query hooks) │ User interaction, local state, optimistic updates                  │
+  ├──────────────────────────────────────────────────┼────────────────────────────────────────────────────────────────────┤
+  │ API Layer (Express routes + middleware)          │ Request parsing, auth, rate-limiting, validation                   │
+  ├──────────────────────────────────────────────────┼────────────────────────────────────────────────────────────────────┤
+  │ Controller Layer                                 │ Translates HTTP into service calls, formats responses              │
+  ├──────────────────────────────────────────────────┼────────────────────────────────────────────────────────────────────┤
+  │ Service Layer                                    │ Domain rules, orchestration, transactions                          │
+  ├──────────────────────────────────────────────────┼────────────────────────────────────────────────────────────────────┤
+  │ Model / Data Layer (Kysely)                      │ Type-safe SQL queries against PostgreSQL                           │
+  ├──────────────────────────────────────────────────┼────────────────────────────────────────────────────────────────────┤
+  │ Background Layer (BullMQ workers + cron)         │ Scheduled notifications, recommendation jobs, engagement analytics │
+  └──────────────────────────────────────────────────┴────────────────────────────────────────────────────────────────────┘
 
-  ## Database Schema
+  Domain Class Diagram
 
-  The PostgreSQL schema contains **22 tables** grouped by domain:
+  The PostgreSQL schema holds 22 tables grouped into five domains. Simplified entity relationships:
 
-  ### Users & Auth
-  | Table | Purpose |
-  |-------|---------|
-  | User | Core profile + authentication |
-  | Admin | Elevated roles for mantra management |
-  | PasswordResetToken | One-time password reset codes |
-  | EmailVerificationToken | Email verification codes |
+  classDiagram
+      class User {
+          user_id PK
+          username
+          email
+          password_hash
+          auth_provider
+          profile_photo
+          timezone
+      }
+      class Mantra {
+          mantra_id PK
+          title
+          key_takeaway
+          negative_thoughts
+          cbt_principles
+      }
+      class Category {
+          category_id PK
+          name
+          parent_id
+      }
+      class Collection {
+          collection_id PK
+          user_id FK
+          name
+      }
+      class JournalEntry {
+          journal_id PK
+          user_id FK
+          mantra_id FK
+          content
+          mood
+      }
+      class Rating {
+          rating_id PK
+          user_id FK
+          mantra_id FK
+          rating
+      }
+      class Like {
+          like_id PK
+          user_id FK
+          mantra_id FK
+      }
+      class Conversation {
+          conversation_id PK
+          user1_id FK
+          user2_id FK
+      }
+      class Message {
+          message_id PK
+          conversation_id FK
+          sender_id FK
+          content
+      }
+      class MessageReport {
+          report_id PK
+          message_id FK
+          reported_by_id FK
+          reason
+          status
+      }
+      class UserBlock {
+          block_id PK
+          blocker_id FK
+          blocked_id FK
+      }
+      class Reminder {
+          reminder_id PK
+          user_id FK
+          mantra_id FK
+          schedule_times
+          schedule_days
+      }
 
-  ### Mantras & Content
-  | Table | Purpose |
-  |-------|---------|
-  | Mantra | Core content with CBT metadata |
-  | Category | Mantra grouping and filtering |
-  | MantraCategory | Many-to-many junction |
-  | Like | User likes on mantras |
-  | Rating | User ratings and reviews |
-  | Collection | User-created folders |
-  | CollectionMantra | Collections ↔ mantras junction |
+      User "1" -- "many" Collection
+      User "1" -- "many" JournalEntry
+      User "1" -- "many" Rating
+      User "1" -- "many" Like
+      User "1" -- "many" Reminder
+      User "1" -- "many" Message : sends
+      User "1" -- "many" MessageReport : reports
+      User "1" -- "many" UserBlock : blocks
+      Mantra "many" -- "many" Category
+      Mantra "1" -- "many" JournalEntry
+      Mantra "1" -- "many" Rating
+      Mantra "1" -- "many" Like
+      Collection "many" -- "many" Mantra
+      Conversation "1" -- "many" Message
+      Message "1" -- "many" MessageReport
 
-  ### Journaling & Engagement
-  | Table | Purpose |
-  |-------|---------|
-  | JournalEntry | Private journal entries linked to mantras |
-  | Reminder | Scheduled mantra/journal notifications |
-  | RecommendationLog | Algorithmic recommendation history |
-  | UserCategoryScore | Per-user category affinity scores |
-  | EngagementEvent | Event stream for engagement analysis |
+  Full Database Schema (22 tables)
 
-  ### Messaging & Safety
-  | Table | Purpose |
-  |-------|---------|
-  | Conversation | 1-on-1 user conversations |
-  | Message | Individual chat messages |
-  | MessageReaction | Emoji reactions on messages |
-  | MessageReport | User reports on messages |
-  | UserBlock | User-to-user blocking |
+  Users & Auth
 
-  ### Performance Monitoring
-  | Table | Purpose |
-  |-------|---------|
-  | PerformanceEvent | Custom API / query / screen metrics |
+  ┌────────────────────────┬──────────────────────────────────────┐
+  │         Table          │               Purpose                │
+  ├────────────────────────┼──────────────────────────────────────┤
+  │ User                   │ Core profile + authentication        │
+  ├────────────────────────┼──────────────────────────────────────┤
+  │ Admin                  │ Elevated roles for mantra management │
+  ├────────────────────────┼──────────────────────────────────────┤
+  │ PasswordResetToken     │ One-time password reset codes        │
+  ├────────────────────────┼──────────────────────────────────────┤
+  │ EmailVerificationToken │ Email verification codes             │
+  └────────────────────────┴──────────────────────────────────────┘
 
-  ## CBT Integration
+  Mantras & Content
+
+  ┌──────────────────┬────────────────────────────────┐
+  │      Table       │            Purpose             │
+  ├──────────────────┼────────────────────────────────┤
+  │ Mantra           │ Core content with CBT metadata │
+  ├──────────────────┼────────────────────────────────┤
+  │ Category         │ Mantra grouping and filtering  │
+  ├──────────────────┼────────────────────────────────┤
+  │ MantraCategory   │ Many-to-many junction          │
+  ├──────────────────┼────────────────────────────────┤
+  │ Like             │ User likes on mantras          │
+  ├──────────────────┼────────────────────────────────┤
+  │ Rating           │ User ratings and reviews       │
+  ├──────────────────┼────────────────────────────────┤
+  │ Collection       │ User-created folders           │
+  ├──────────────────┼────────────────────────────────┤
+  │ CollectionMantra │ Collections ↔ mantras junction │
+  └──────────────────┴────────────────────────────────┘
+
+  Journaling & Engagement
+
+  ┌───────────────────┬───────────────────────────────────────────┐
+  │       Table       │                  Purpose                  │
+  ├───────────────────┼───────────────────────────────────────────┤
+  │ JournalEntry      │ Private journal entries linked to mantras │
+  ├───────────────────┼───────────────────────────────────────────┤
+  │ Reminder          │ Scheduled mantra/journal notifications    │
+  ├───────────────────┼───────────────────────────────────────────┤
+  │ RecommendationLog │ Algorithmic recommendation history        │
+  ├───────────────────┼───────────────────────────────────────────┤
+  │ UserCategoryScore │ Per-user category affinity scores         │
+  ├───────────────────┼───────────────────────────────────────────┤
+  │ EngagementEvent   │ Event stream for engagement analysis      │
+  └───────────────────┴───────────────────────────────────────────┘
+
+  Messaging & Safety
+
+  ┌─────────────────┬─────────────────────────────┐
+  │      Table      │           Purpose           │
+  ├─────────────────┼─────────────────────────────┤
+  │ Conversation    │ 1-on-1 user conversations   │
+  ├─────────────────┼─────────────────────────────┤
+  │ Message         │ Individual chat messages    │
+  ├─────────────────┼─────────────────────────────┤
+  │ MessageReaction │ Emoji reactions on messages │
+  ├─────────────────┼─────────────────────────────┤
+  │ MessageReport   │ User reports on messages    │
+  ├─────────────────┼─────────────────────────────┤
+  │ UserBlock       │ User-to-user blocking       │
+  └─────────────────┴─────────────────────────────┘
+
+  Performance Monitoring
+
+  ┌──────────────────┬─────────────────────────────────────┐
+  │      Table       │               Purpose               │
+  ├──────────────────┼─────────────────────────────────────┤
+  │ PerformanceEvent │ Custom API / query / screen metrics │
+  └──────────────────┴─────────────────────────────────────┘
+
+  CBT Integration
 
   Each mantra includes structured Cognitive Behavioral Therapy components:
   - Title and key takeaway
@@ -84,12 +242,11 @@
   - Background description and author insight
   - Academic references
 
-  ## Key Features
+  Architectural Principles
 
-  - Personalized mantra recommendations with per-category affinity scoring
-  - Mantra library with categories, likes, ratings, and collections
-  - Private journaling linked to mantras
-  - User-to-user direct messaging with reactions, reporting, and blocking
-  - Scheduled push notifications with optimal-time send algorithm
-  - Custom performance monitoring (API latency, query timing, screen load)
-  - Google Sign-In + email/password authentication
+  - Service Layer Pattern — keeps domain logic out of controllers
+  - Stateless JWT Auth — mobile-first, no server-side sessions
+  - End-to-end Type Safety — Zod at the edges, Kysely in the data layer
+  - Background Jobs — BullMQ decouples long-running work from HTTP
+
+  ---
