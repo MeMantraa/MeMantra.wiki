@@ -1,17 +1,43 @@
-Our app is designed to be fast and responsive on all devices. We want users to open it, see content quickly, and interact without delays. 
+# Performance
 
-**Frontend**
+## Plan
 
-We must keep in mind that the frontend can be slow and experience delays if it continuously does unnecessary work. For example, if a screen re-renders every time something changes, the app can freeze for a moment. The solution to prevent this is to use React.memo, which prevents components from re-rendering when it is not needed. Hooks like useCallback and useMemo will ensure that functions and values are reused instead of recreated. For large lists of items, such as when the carousel gets longer, we can use FlatList. This ensures that only what is visible is rendered. Heavy animations or calculations will be handled by native modules, so the main JavaScript thread stays free.
+MeMantra prioritizes fast, responsive UX on mid-range mobile devices and minimal latency at the API layer. Our plan combines **client-side caching**, **server-side caching**, **background job offloading**, and **custom monitoring** to keep perceived latency low.
 
-**Handling of Data**
+## Frontend Optimization
 
-The handling of data is another part that we must think about when talking about performance. We need to focus on where data fetching can cause slowdowns. If there are places where the app needs to make several or similar requests at the same time, those requests must be optimized so they don’t waste time or network. A solution to this is to implement React Query on the client side (mobile folder) and Redis on the server side (backend folder). React Query will be used to cache the responses, and Redis will store the data that is frequently requested. This should ensure that the app will load information instantly without waiting for the backend every time.
+- **React.memo** prevents unnecessary re-renders of pure components
+- **useCallback / useMemo** stabilize function and value identities to avoid render churn
+- **FlatList** handles large lists efficiently by windowing only visible rows
+- **Image caching** via `expo-image-manipulator` to resize before upload
+- **Screen load tracking** reports first-paint timing to the backend
 
-**Background Task**
+## Data Handling
 
-Notifications, remainders, etc should be running in the background. For that we will use BullMQ queues. By using that, the app and the server can stay responsive, and the background task will not block anything.
+- **React Query** caches API responses on the client with configurable staleness
+- **Redis** caches frequently accessed data on the backend
+- **Optimistic updates** for likes, ratings, and message reactions
 
-**Performance Tracking**
+## Background Processing
 
-We also want to know exactly how fast the app loads and if any errors happen. For this, we built a custom performance monitoring system directly into MeMantra. The backend automatically tracks API response times, database query durations, and service operations through a middleware layer that records every request. On the mobile side, screen load times and API call durations are captured and sent to the backend as performance events. All of this data is accessible through an analytics page in the admin panel, which displays key metrics like p50, p95, and p99 response times, error rates, and slow request counts. This lets us identify bottlenecks, monitor error trends, and optimize the app without relying on any third-party tools.
+- **BullMQ queues** handle reminders, recommendations, and engagement-optimizer jobs so HTTP requests stay responsive
+- **node-cron** schedules recurring jobs (every minute, hourly, daily)
+
+## Custom Performance Monitoring
+
+Rather than rely on a third-party SaaS, we built an in-house monitoring system:
+
+- **Backend middleware** measures every request's total duration and status
+- **`db.query` wrapper** measures every SQL query's duration and row count
+- **Mobile-side hooks** measure screen load time and API call duration
+- Data is streamed to the `PerformanceEvent` table and rendered in an **admin dashboard** with **p50, p95, and p99** percentiles
+- **Error rate** and **slow request** thresholds trigger alerts
+
+## Targets
+
+| Metric | Target |
+|--------|--------|
+| API p95 latency | < 300 ms |
+| DB query p95 | < 150 ms |
+| Mobile screen load p95 | < 800 ms |
+| Error rate | < 1% |
