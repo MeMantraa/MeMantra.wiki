@@ -8,7 +8,7 @@
   ```mermaid
   flowchart TB
       subgraph Client["Mobile Client (React Native + Expo)"]
-          UI[Screens & Components]
+          UI[Screens and Components]
           State[React Query Cache]
           SecureStore[expo-secure-store]
           UI --> State
