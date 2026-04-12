@@ -111,4 +111,29 @@ This section presents the updated mockups and screen designs developed for Relea
 <img  width="900" alt="image" src="https://github.com/user-attachments/assets/aa297c55-0de8-451c-9a7b-f9ab096eba9d" />
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/d6d7f3f1-691e-4b71-ada9-c3dbea151c7a" />
 </p>
-.......
+
+## Iteration 13 (Release 3):
+This iteration presents the final mockups for the complete MeMantra application. New features introduced include reminders, notifications, theme customization, chat system, and journaling, all aimed at improving user engagement and personalization. The reminder and notification designs allow users to schedule and manage prompts effectively. Theme customization provides users with flexibility in adjusting the app’s visual appearance. The chat system was refined to enhance communication flow and consistency with the app’s design. Additionally, a journaling feature was introduced to support reflection and mindfulness. The focus page was also updated, with description content now separated into clear sections to improve readability and user experience.
+
+<p align="center">
+  <img width="600" alt="Screenshot 2026-04-10 at 3 25 17 PM" src="https://github.com/user-attachments/assets/af38f321-756f-47a8-ad97-cfa0f122fc4f" />
+  <img width="600" alt="Screenshot 2026-04-10 at 3 26 08 PM" src="https://github.com/user-attachments/assets/13ca0d0d-407a-44f7-b84b-edf23a2f5943" />
+</p>
+
+<p align="center">
+  <img width="700" alt="Screenshot 2026-04-10 at 3 26 33 PM" src="https://github.com/user-attachments/assets/b0fd603b-e7db-4e9c-aa3f-9e46eda84c9c" />
+</p>
+
+### Styleguide
+The style guide establishes a cohesive visual identity through the use of the Libre Baskerville font, chosen for its elegance and readability across the app. A soft, muted primary color palette is used to promote a calming and supportive user experience, while maintaining sufficient contrast for accessibility. Additional theme variations provide users with personalization options, allowing them to select color schemes that best match their preferences while preserving overall design consistency.
+<p align="center">
+  <img width="600" alt="Screenshot 2026-04-10 at 3 27 38 PM" src="https://github.com/user-attachments/assets/cc4f8b3c-8ac7-4672-8cbd-35fb3d8c2ea0" />
+  <img width="500" alt="Screenshot 2026-04-10 at 3 27 32 PM" src="https://github.com/user-attachments/assets/d283c615-1de4-4c5d-8559-12d8aca6a420" />
+</p>
+
+### Logo
+The MeMantra logo features a minimal and calming design that reflects the app’s focus on mindfulness, using soft curves and a handwritten-style “Me” to create a personal and approachable identity.
+
+<p align="center">
+  <img width="600" alt="logo" src="https://github.com/user-attachments/assets/f040f03e-d83a-4d1c-932b-7b66d3439a9c" />
+</p>
