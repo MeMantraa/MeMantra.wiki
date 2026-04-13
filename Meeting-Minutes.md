@@ -489,5 +489,113 @@ Philippe Rebeiro
 - [ ] Expand notifications to support mantra and collection scheduling.
 - [ ] Define notification content format.
 
+## Meeting with Peter Rigby – 2026-03-03                               
+                                                                         
+  **Attendance:**                                             
+  Youssef Francis 40246559                                               
+                                                                         
+  **Absent:**                                                            
+  Steven Gourgy 40213440                                                 
+  Mouhamed Kairson Coundoul 40248237                                     
+  Somiya Amoroso-Colatosti 40190025                                      
+  Sonia Marrocco 40250575                                                
+  Aman Singh 40190387                                                    
+  Valentin Gornostaev 40211600                                           
+  Harun Slahaldin Omar 40250981                                          
+  Nicolas Puertas 40226395
+  Philippe Rebeiro
+
+  **Note taker:** Youssef Francis
+
+  **Notes:**
+  - Met with Prof. Peter Rigby to discuss how to improve our project
+  grade.
+  - Points are being lost mainly because our system is too simple.
+  - He would like us to go above and beyond the stakeholder requirements
+  since the app is fairly straightforward.
+  - Example given: AI-generated mantras based on user preferences.
+  - He wants us to find an innovative way to reach a large user base.
+  - He noted the app could impact many people, but there are better
+  options on the market right now.
+  - We need to use user feedback and try to make the app competitive.
+  - He emphasized that it is extremely hard to get "exceptional" on many
+  categories (which is what increases the grade).
+  - Since our app is simple and not very scalable compared to other
+  projects he has graded, we need to find design and engineering ways to
+  go above and beyond.
+
+  **Action Items:**
+  - [ ] Identify features that go beyond stakeholder requirements.
+  - [ ] Explore innovative approaches to grow the user base.
+  - [ ] Incorporate user feedback to make the app more competitive.
+  - [ ] Focus on design and engineering excellence to achieve higher
+  marks.
+
+  ## Meeting with Jamie – 2026-02-26
+
+  **Attendance:**
+  Youssef Francis 40246559
+
+  **Absent:**
+  Steven Gourgy 40213440
+  Mouhamed Kairson Coundoul 40248237
+  Somiya Amoroso-Colatosti 40190025
+  Sonia Marrocco 40250575
+  Aman Singh 40190387
+  Valentin Gornostaev 40211600
+  Harun Slahaldin Omar 40250981
+  Nicolas Puertas 40226395
+  Philippe Rebeiro
+
+  **Note taker:** Youssef Francis
+
+  **Notes:**
+  - Received app feedback from Jamie. He likes the app and all the new
+  features.
+  - Keep only Reminder, Like, and Save buttons on the side of mantras.
+  - Compress Journal and Send buttons into a "..." button that expands.
+  - Search feature: ability to search a mantra by word content, with a
+  dropdown menu showing all mantras containing that word.
+  - Filter mantras by categories (next to search feature). Options to
+  select all, select one, or select multiple categories.
+  - When filtering, the mantras displayed in the home feed must update to
+   show only the filtered results.
+
+  **Action Items:**
+  - [ ] Simplify mantra action buttons; move Journal and Send into an
+  expandable "..." menu.
+  - [ ] Implement word-content search with dropdown suggestions.
+  - [ ] Add category filter next to search with multi-select support.
+  - [ ] Update home feed to reflect active category filters.
+
+  ## Team Meeting – 2026-03-16
+
+  **Attendance:**
+  Sonia Marrocco 40250575
+  Youssef Francis 40246559
+  Steven Gourgy 40213440
+  Valentin Gornostaev 40211600
+  Harun Slahaldin Omar 40250981
+
+  **Absent:**
+  Mouhamed Kairson Coundoul 40248237
+  Somiya Amoroso-Colatosti 40190025
+  Aman Singh 40190387
+  Nicolas Puertas 40226395
+  Philippe Rebeiro
+
+  **Note taker:** Youssef Francis
+
+  **Notes:**
+  - Deployment for internal testing is still in progress.
+  - Discussed new features to implement due to the simplicity of the app.
+  - Cannot use AI since it is not very ethical for this context.
+  - Must implement password authentication for the production build since
+   real emails will be used.
+
+  **Action Items:**
+  - [ ] Continue working on internal testing deployment.
+  - [ ] Implement password authentication for production.
+  - [ ] Plan additional features to increase app complexity.
 
 
