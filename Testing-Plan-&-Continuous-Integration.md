@@ -90,6 +90,19 @@ Despite having 3 times the amount of lines we were still able to keep our the co
 <img width="931" height="653" alt="image" src="https://github.com/user-attachments/assets/6b0fcdca-4b4b-4bd9-b3f2-469ba342ac57" />
 
 ***
+
+### Release 3
+From release 2 to 3, the number of lines more than doubled, increasing from 13k to 28k. Despite this, we were able to maintain a high coverage of 90.9%. While the number of maintainability issues also increased, these were mostly low-severity issues that were not addressed due to time constraints and the app deployment schedule. Considering the scale of our project, we were still able to maintain elevated code quality, as shown in the following image.
+
+<img width="1231" height="653" alt="image" src="https://github.com/user-attachments/assets/b25d1c03-4749-42b3-8c25-9e36f71e9ac6" />
+
+
+With regards to e2e testing we were able to cover all of our majour features as shown in the the following [directory](https://github.com/MeMantraa/MeMantra/tree/main/maestro). The unit tests numbers
+
+We added unit tests for the mobile app to validate core component behavior and navigation flows. These tests verify startup stability, provide basic regression coverage via one snapshot test, and exercise key authentication and navigation branches (loading state, logged-in vs logged-out, and storage-failure handling). In total, 12 test cases provide a lightweight safety net for critical user paths in this release.
+
+
+***
 [SonarQube Analysis](https://sonarcloud.io/summary/overall?id=MeMantraa_MeMantra&branch=main )
 
 
