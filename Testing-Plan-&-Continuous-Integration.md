@@ -27,7 +27,13 @@
 ### Usability Testing
 - We conduct usability testing sessions with a small group of target users to evaluate how intuitive the app feels.  
 - We use online surveys or in-person sessions to gather feedback.  
-- Feedback on design, navigation, and workflows is collected and used to improve the overall user experience.  
+- Feedback on design, navigation, and workflows is collected and used to improve the overall user experience.
+
+
+* Release 2 (24 users) revealed recurring issues with navigation, text visibility, and inconsistent styling. Users requested mantra personalization, search, onboarding, streaks, an explore page, and external sharing. Overall sentiment was mixed-positive: the app’s visuals were praised, but key features felt incomplete.
+
+
+* Release 3 – 43 users used the app; 19 completed the survey. Most reported no difficulties, and feedback was clearly positive (e.g., “Super smooth user experience!”, “Excellent”). The main feature requests were more languages and better onboarding, indicating that core usability issues from release 2 were largely resolved.
 
 ### Quality Gate
 - To ensure code quality, the CI will run each time a commit is made to the working branch.
