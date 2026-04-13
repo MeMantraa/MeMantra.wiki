@@ -233,7 +233,7 @@ Note: If you do not have commits or links here, you will get **zero** for that i
 | **@SoniaMarrocco** |  |  |  |
 | **@MCSTEVE1000** |  |  |  |
 | **@11aman11** | - Implemented profile photo upload feature (backend API + mobile UI with camera/library picker)<br>- Refactored photo upload logic into photoUpload.ts utility module achieving 100% test coverage<br>- Improved user.model.ts test coverage from 8% to 98% with comprehensive CRUD and theme tests<br>- Removed duplicate files reducing code duplication<br>- Added profile_photo field to Conversation type and fixed TypeScript errors across 10+ files<br>- Added profile photo display to ProfileScreen and ChatList components<br>- Got all CI/CD checks passing and resolved merge conflicts with main and synced lockfile dependencies | [#454](https://github.com/MeMantraa/MeMantra/issues/454) | [Commit Log](https://github.com/MeMantraa/MeMantra/commits/main/?since=2026-03-23&until=2026-04-06&author=11aman11) |
-| **@Cheese5teak** |  |  |  |
+| **@Cheese5teak** |-worked on slides for release 3 demo+ recorded part of it<br>-WOrked quite a bit on toggling session recordings with feature flags but the issue was deemed not critical and out of scope, now closed.<br>-Helped record demo for Live Capstone Presentations |[#510](https://github.com/MeMantraa/MeMantra/issues/510) |[Commit Log](https://github.com/MeMantraa/MeMantra/commits/feedback-posthog/?author=Cheese5teak&since=2026-03-31&until=2026-04-13) |
 | **@omar-haha** |  |  |  |
 | **@YFrancis10** |  |  |  |
 | **@mcndl13** |  |  |  |
